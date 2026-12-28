@@ -1,6 +1,6 @@
-# One city, two apps
+# rideshare-simulator-nyc
 
-[Open the interactive website](https://psuresh139.github.io/one-city-two-apps/)
+[Open the interactive website](https://psuresh139.github.io/rideshare-simulator-nyc/)
 
 What does Manhattan lose because its ride-hail drivers are split between two apps?
 

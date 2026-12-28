@@ -1,4 +1,4 @@
-# One city, two apps
+# rideshare-simulator-nyc
 
 The public face of the study. Open `index.html` in a browser. No server, build step or network needed.
 

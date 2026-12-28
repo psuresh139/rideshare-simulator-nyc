@@ -37,7 +37,7 @@
       <div class="sh-top">
         <header class="sh-title glass">
           <button class="sh-back" type="button" hidden>${icon('<path d="M14.5 5.5 8 12l6.5 6.5"/>')}Back</button>
-          <h1><a href="index.html" style="color:inherit;text-underline-offset:3px">One city, two apps</a></h1>
+          <h1><a href="index.html" style="color:inherit;text-underline-offset:3px">rideshare-simulator-nyc</a></h1>
           <button class="sh-about" type="button">Simulated from recorded trips</button>
         </header>
         <nav class="sh-nav glass" aria-label="Views">
