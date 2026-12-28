@@ -1,5 +1,7 @@
 # One city, two apps
 
+[Open the interactive website](https://psuresh139.github.io/one-city-two-apps/)
+
 What does Manhattan lose because its ride-hail drivers are split between two apps?
 
 This project replays 118 real weekday evenings, using every Uber and Lyft trip on public record, under different rules. Riders, times, places, trip lengths and driver pay come from the records. The number of cars and where they wait do not exist in any public record, so they are modelled and then varied.
