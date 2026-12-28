@@ -1,0 +1,54 @@
+{
+ "stay": {
+  "mean_requests": 71867.52173913043,
+  "saved_rider_hours": 0.0,
+  "wait": 233.53148507308737,
+  "early": 96.06816899553536,
+  "hours": 0.0,
+  "misplaced": 0.6818053401546273,
+  "zero": 0,
+  "saving_vs_stay": 0.0,
+  "replan_saving": 12.433263281925274,
+  "replan_wins": 21,
+  "ties": 0
+ },
+ "once100": {
+  "mean_requests": 71867.52173913043,
+  "saved_rider_hours": 70.65026570048309,
+  "wait": 229.92870946859296,
+  "early": 96.17393218806316,
+  "hours": 91.28961352657005,
+  "misplaced": 0.6577383231066921,
+  "zero": 0,
+  "saving_vs_stay": 3.6027756044944113,
+  "replan_saving": 8.830487677430858,
+  "replan_wins": 21,
+  "ties": 0
+ },
+ "simple": {
+  "mean_requests": 71867.52173913043,
+  "saved_rider_hours": 299.5130555555556,
+  "wait": 217.70340872663652,
+  "early": 96.31936545511071,
+  "hours": 774.2403985507246,
+  "misplaced": 0.41785564134186337,
+  "zero": 0,
+  "saving_vs_stay": 15.828076346450842,
+  "replan_saving": -3.394813064525564,
+  "replan_wins": 6,
+  "ties": 0
+ },
+ "replan100": {
+  "mean_requests": 71867.52173913043,
+  "saved_rider_hours": 238.41742753623188,
+  "wait": 221.09822179116208,
+  "early": 96.2780255406694,
+  "hours": 323.951847826087,
+  "misplaced": 0.4488829139274915,
+  "zero": 0,
+  "saving_vs_stay": 12.433263281925292,
+  "replan_saving": 0.0,
+  "replan_wins": 0,
+  "ties": 23
+ }
+}

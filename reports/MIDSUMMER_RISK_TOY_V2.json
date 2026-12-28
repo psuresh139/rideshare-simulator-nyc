@@ -1,0 +1,43 @@
+{
+  "interpretation": "Mean and risk prefer young; urgency can rescue old. Old-first improves expected completions but increases capped wait: the toy demonstrates ranking myopia and the objective tradeoff, not joint dominance in the full world.",
+  "model": "Two-step one-car model; rounded independent lognormal approach, strict deadlines, failed approach finishes, no new requests.",
+  "outcomes": {
+    "old_first": {
+      "capped_all_request_wait_seconds": 358.15266814644457,
+      "expected_completed": 1.939591213921746
+    },
+    "young_first": {
+      "capped_all_request_wait_seconds": 315.00000000000045,
+      "expected_completed": 1.0
+    }
+  },
+  "parameters": {
+    "cv": 0.25,
+    "old_age": 500,
+    "old_mean_pickup": 70,
+    "old_occupied": 50,
+    "old_slack": 100,
+    "young_mean_pickup": 30,
+    "young_occupied": 90,
+    "young_slack": 600
+  },
+  "public_scores": {
+    "mean": {
+      "old": 0.979,
+      "young": 0.991
+    },
+    "risk": {
+      "old": 0.9487956069608766,
+      "young": 0.991
+    },
+    "urgency-.15": {
+      "old": 1.0737956069608767,
+      "young": 0.991
+    },
+    "urgency-.30": {
+      "old": 1.1987956069608767,
+      "young": 0.991
+    }
+  },
+  "quadrature": "Discrete rounded probability masses summed through 5000s; no realized future draws."
+}

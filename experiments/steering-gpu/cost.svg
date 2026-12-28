@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" width="840" height="370" role="img" aria-label="Exact cost of the GPU choice on six Fridays in 2023">
+<rect width="840" height="370" fill="#fafaf7"/>
+<g font-family="Arial, sans-serif" fill="#193247" font-size="16">
+<text x="26" y="36" font-size="24" font-weight="bold">Extra wait from the 18:00 choice</text>
+<text x="26" y="64" >Seconds per request above the best exact action on eight futures</text>
+<text x="26" y="105" >Sep 1</text>
+<rect x="110" y="91" width="0.0" height="17" fill="#507994"/>
+<text x="120.0" y="105" >0.000</text>
+<text x="26" y="139" >Sep 8</text>
+<rect x="110" y="125" width="108.75439807120912" height="17" fill="#507994"/>
+<text x="228.75439807120912" y="139" >0.254</text>
+<text x="26" y="173" >Sep 15</text>
+<rect x="110" y="159" width="68.51078063116948" height="17" fill="#507994"/>
+<text x="188.5107806311695" y="173" >0.160</text>
+<text x="26" y="207" >Sep 22</text>
+<rect x="110" y="193" width="0.0" height="17" fill="#507994"/>
+<text x="120.0" y="207" >0.000</text>
+<text x="26" y="241" >Sep 29</text>
+<rect x="110" y="227" width="368.0427640859321" height="17" fill="#507994"/>
+<text x="488.0427640859321" y="241" >0.860</text>
+<text x="26" y="275" >Oct 6</text>
+<rect x="110" y="261" width="234.6234178365869" height="17" fill="#507994"/>
+<text x="354.6234178365869" y="275" >0.548</text>
+<text x="26" y="309" >Mean</text>
+<rect x="110" y="295" width="129.9885601041496" height="17" fill="#155c54"/>
+<text x="249.9885601041496" y="309" >0.304</text>
+<path d="M538.0 79v240" stroke="#b54925" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="26" y="350" fill="#993919">The rule stops the study only if the six-date mean exceeds 1 second.</text>
+</g></svg>

@@ -1,0 +1,17 @@
+{
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "host": "pbs",
+  "python": "3.12.3",
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.1.2",
+    "pyarrow": "27.0.0",
+    "shapely": "2.2.0",
+    "pyproj": "3.7.2"
+  },
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+  "cuda": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Tue_Jun_09_02:43:40_PM_PDT_2026\nCuda compilation tools, release 13.3, V13.3.73\nBuild cuda_13.3.r13.3/compiler.38244171_0",
+  "gpu": "name, memory.total [MiB], driver_version\nNVIDIA GeForce RTX 3060, 12288 MiB, 610.88",
+  "cache_bytes": 239757882
+}

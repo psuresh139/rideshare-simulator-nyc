@@ -1,0 +1,131 @@
+{
+  "authorized_scope": "User requested all next priorities: duration/static/full ablations, score versus timing, frozen transfer and conditional learned-value consideration.",
+  "configs": {
+    "controls": {
+      "hash": "181af77055efc8f204948f88e3e0b181dc946b687e6fd2fcdd988c46f3c90020",
+      "path": "configs/scenarios/midsummer_controls_v3.toml"
+    },
+    "controls_transfer": {
+      "hash": "a1c7da4c9e1985f32208df7723dce6507f38239411887db789f07cfcd41a2f39",
+      "path": "configs/scenarios/midsummer_controls_transfer_v3.toml"
+    }
+  },
+  "confirmation": {
+    "methods": "Chosen common base x all four controls, adaptive0, CV.25; 20 independent seeds x2 fleets x4 methods",
+    "runs": 160
+  },
+  "confirmation_seeds": [
+    8001,
+    8002,
+    8003,
+    8004,
+    8005,
+    8006,
+    8007,
+    8008,
+    8009,
+    8010,
+    8011,
+    8012,
+    8013,
+    8014,
+    8015,
+    8016,
+    8017,
+    8018,
+    8019,
+    8020
+  ],
+  "development": {
+    "methods": "Both mean and urgency .30 bases crossed with baseline/duration/static/full, adaptive0 only; 10 seeds x2 fleets x8 methods",
+    "runs": 160,
+    "selection": "Common base chosen by completion-first, capped-wait-second averaged over baseline episodes from both fleets. Nonzero mode chosen by the same rule on that base across fleets. No coefficient tuning."
+  },
+  "development_seeds": [
+    7001,
+    7002,
+    7003,
+    7004,
+    7005,
+    7006,
+    7007,
+    7008,
+    7009,
+    7010
+  ],
+  "expected_runs": 800,
+  "fleets": [
+    30,
+    40
+  ],
+  "historical_april": "reserved",
+  "joint_gate": "Pointwise paired Student-t 95%: completion lower>0 and wait upper<=0 OR wait upper<0 and completion lower>=-.002. Episode unit; exploratory multiplicity.",
+  "learning_gate": "Full control must jointly beat BOTH duration and static controls in BOTH confirmation fleet regimes. If not, close learned pilot gate and prefer stronger cheap controls. If yes, specify independent compact learned-value protocol before training; no automatic learned-model claim.",
+  "limits": {
+    "max_candidate_edges": 250000,
+    "max_events": 150000,
+    "max_memory_bytes": 768000000,
+    "max_output_bytes": 150000000,
+    "max_requests": 20000,
+    "max_runs": 8,
+    "wall_seconds": 240
+  },
+  "minimum_free_bytes": 4000000000,
+  "modes": [
+    "baseline",
+    "duration",
+    "static",
+    "full"
+  ],
+  "orchestration_sha256": "e0dbda94120cb4181a6967b3e84d3993fbed70034b62c69ad0e097af68a08342",
+  "original_heldout": [
+    9001,
+    9040
+  ],
+  "output_limit_bytes": 4000000000,
+  "preflight": {
+    "comparison_id": "2b2653f2ed038997a7a9e789bac7c83694c5839611c95409621d680f448b6435",
+    "peak_rss": 121372672,
+    "wall_seconds": 14.914607291808352
+  },
+  "retention": "All physical/event/decision ledgers retained as deterministic lossless gzip; original campaigns immutable; all hashes and complete run counts reconciled.",
+  "schema": "continuation-controls-campaign-v3",
+  "source_hash": "5f0ea755ac7b80bc7a83f26bdd5d4706f2e958a0531009621e7f34ba47b41f93",
+  "total_wall_limit_seconds": 5400,
+  "transfer": {
+    "methods": "Frozen common base and selected nonzero mode x fixed5/adaptive0/immediate x CV.25/.50 x2 fleets x20 entirely fresh seeds; no confirmation-based reselection",
+    "runs": 480
+  },
+  "transfer_seeds": [
+    11001,
+    11002,
+    11003,
+    11004,
+    11005,
+    11006,
+    11007,
+    11008,
+    11009,
+    11010,
+    11011,
+    11012,
+    11013,
+    11014,
+    11015,
+    11016,
+    11017,
+    11018,
+    11019,
+    11020
+  ],
+  "value_contract": {
+    "duration": "V(z,t)=1; pure pickup-plus-occupied duration discount minus the same 15-second staying discount",
+    "full": "Exact v2 known-mean horizon demand plus surviving current pending divided by 8*(1+current idle); same duration discount",
+    "horizon_seconds": 900,
+    "interpretation": "Same coefficient and upper bound; static amplitudes can be lower than unit duration value. Differences do not isolate spatial shape from scale.",
+    "scarcity_scale": 8,
+    "static": "V(z)=min(1,whole-scoring-window expected origin requests / (24 windows * 8)); no current time, pending queue or idle supply",
+    "weight": 0.2
+  },
+  "workers": 2
+}

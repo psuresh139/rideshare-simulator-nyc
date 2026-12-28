@@ -1,0 +1,17 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pytest
+      - name: Every number on the site matches its source
+        run: python site/tools/check.py
+      - name: One evening replays to the published row
+        run: python replay.py
+      - name: The Python referee agrees with the C++ engine
+        run: python -m pytest -q tests

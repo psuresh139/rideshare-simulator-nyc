@@ -1,0 +1,5 @@
+# Exploratory fit-only check of cars already on the way
+
+28 December 2026, 05:17 box time. Written after both later reports and after the reviewer tried this idea on 15 December and 19 January. The reviewer found about 17% fewer empty hours on those dates. This is a post hoc description, excluded from every verdict and from the one-time evaluation.
+
+Apply the simple rival unchanged to the 23 fit Fridays at 7,000 cars, except that an accepted drive in progress counts once at its known destination when calculating the current layout and scaling the target. The time is known and the car remains unavailable until arrival. Count all such drives, including a drive scheduled to arrive late. Only idle cars can fill any remaining deficit. Keep the exact engine, historical speed tables, 80% feasibility test and full acceptance. Pair the per-date wait, empty hours, early service and misplaced share with the original simple rule. Report overall means and the count of evenings improved, and show the result excluding the two dates that motivated the idea.

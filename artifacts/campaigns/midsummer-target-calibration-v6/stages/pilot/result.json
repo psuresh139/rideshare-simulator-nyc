@@ -1,0 +1,3790 @@
+{
+  "active_seconds": 264.0743964170106,
+  "analysis": {
+    "adoption": {
+      "30:A": {
+        "components": {
+          "all_neighborhood": 1.0,
+          "background_neighborhood": 1.0,
+          "passenger_duration:long>900": 1.0,
+          "passenger_duration:medium301-900": 1.0,
+          "passenger_duration:short<=300": 1.0,
+          "total": 1.5995299520503132e-07,
+          "wait": 5.008636532719524e-07
+        },
+        "holm_p": 1.0,
+        "p": 1.0,
+        "passed": false,
+        "practical_gain": true,
+        "sufficient_group_episodes": false
+      },
+      "30:FR": {
+        "components": {
+          "all_neighborhood": 1.0,
+          "background_neighborhood": 1.0,
+          "passenger_duration:long>900": 1.0,
+          "passenger_duration:medium301-900": 1.0,
+          "passenger_duration:short<=300": 1.0,
+          "total": 8.974537155669522e-06,
+          "wait": 1.7923620389243198e-07
+        },
+        "holm_p": 1.0,
+        "p": 1.0,
+        "passed": false,
+        "practical_gain": true,
+        "sufficient_group_episodes": false
+      },
+      "40:A": {
+        "components": {
+          "all_neighborhood": 1.0,
+          "background_neighborhood": 1.0,
+          "passenger_duration:long>900": 1.0,
+          "passenger_duration:medium301-900": 1.0,
+          "passenger_duration:short<=300": 1.0,
+          "total": 2.829699533107721e-07,
+          "wait": 3.891307072820237e-06
+        },
+        "holm_p": 1.0,
+        "p": 1.0,
+        "passed": false,
+        "practical_gain": true,
+        "sufficient_group_episodes": false
+      },
+      "40:FR": {
+        "components": {
+          "all_neighborhood": 1.0,
+          "background_neighborhood": 1.0,
+          "passenger_duration:long>900": 1.0,
+          "passenger_duration:medium301-900": 1.0,
+          "passenger_duration:short<=300": 1.0,
+          "total": 6.0374515919880935e-05,
+          "wait": 1.4964556297494567e-06
+        },
+        "holm_p": 1.0,
+        "p": 1.0,
+        "passed": false,
+        "practical_gain": true,
+        "sufficient_group_episodes": false
+      }
+    },
+    "decision": {
+      "30": "retain_baseline_anchor_no_eligible_candidate",
+      "40": "retain_baseline_anchor_no_eligible_candidate"
+    },
+    "effects": {
+      "30:A-B": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.0036894619122919315,
+          "lower": 0.054440443617398825,
+          "mean": 0.06638059180808215,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.014282116489869174,
+          "upper": 0.07832073999876546
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.003476076648210251,
+          "lower": -0.014382361425418919,
+          "mean": -0.003132788645300172,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.013456090020078932,
+          "upper": 0.008116784134818575
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.009245365440305263,
+          "lower": 0.0094267691085749,
+          "mean": 0.039347401455119696,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.035789334420266085,
+          "upper": 0.06926803380166449
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.003872094451002254,
+          "lower": -0.04737319851793723,
+          "mean": -0.03484199948339595,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.014989097414109429,
+          "upper": -0.02231080044885466
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.008831810414672958,
+          "lower": 0.1952228272934672,
+          "mean": 0.22380507794413373,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.034188439441143706,
+          "upper": 0.2523873285948003
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.0010781482990009955,
+          "lower": 0.023985035265632722,
+          "mean": 0.027474229833197195,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.00417357326508379,
+          "upper": 0.030963424400761667
+        },
+        "wait": {
+          "forecast_60_halfwidth": 1.195546057264159,
+          "lower": -24.661448883295378,
+          "mean": -20.792321776992374,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 4.628026651247742,
+          "upper": -16.92319467068937
+        }
+      },
+      "30:F90-B": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.005092823374010718,
+          "lower": 0.07523694966546364,
+          "mean": 0.09171877472295246,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.01971460836812518,
+          "upper": 0.10820059978044129
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.003019497809599983,
+          "lower": 0.011614290942245553,
+          "mean": 0.021386244729856507,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.011688647418729468,
+          "upper": 0.031158198517467463
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.005452696862708558,
+          "lower": 0.10497433669040135,
+          "mean": 0.12262081472089813,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.021107699070613366,
+          "upper": 0.1402672927513949
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.004016328825806438,
+          "lower": -0.0990795771309783,
+          "mean": -0.08608159463307753,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.015547436866248437,
+          "upper": -0.07308361213517676
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.0111333253953054,
+          "lower": 0.056008426372776365,
+          "mean": 0.0920390341511515,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.04309773457360167,
+          "upper": 0.12806964192952663
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.0018955591478511406,
+          "lower": -0.012740213642369949,
+          "mean": -0.006605645060934723,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.007337817060219863,
+          "upper": -0.0004710764794994956
+        },
+        "wait": {
+          "forecast_60_halfwidth": 1.5298159560415312,
+          "lower": -22.73943097970107,
+          "mean": -17.788511400140862,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 5.9220044038001465,
+          "upper": -12.837591820580656
+        }
+      },
+      "30:FR-A": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.004384955080124789,
+          "lower": -0.006938895213410418,
+          "mean": 0.007252066696711301,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.016974410021292692,
+          "upper": 0.02144302860683302
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.004323302853795112,
+          "lower": -0.005390364725196575,
+          "mean": 0.008601073043963195,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.016735750753564073,
+          "upper": 0.022592510813122964
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.00964788333420633,
+          "lower": -0.09804421815194146,
+          "mean": -0.0668209234072382,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.037347504035948775,
+          "upper": -0.03559762866253495
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.005304306610236204,
+          "lower": 0.021775917590933946,
+          "mean": 0.038942162555825735,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.020533271980118017,
+          "upper": 0.056108407520717524
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.006075760333120883,
+          "lower": -0.05140324350781825,
+          "mean": -0.03174035486087384,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.023519613131946778,
+          "upper": -0.012077466213929439
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.0014502950030457356,
+          "lower": -0.002406123025249717,
+          "mean": 0.0022874441312184385,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.0056141742808525335,
+          "upper": 0.006981011287686594
+        },
+        "wait": {
+          "forecast_60_halfwidth": 1.3715169085359227,
+          "lower": -15.526009821702136,
+          "mean": -11.087390986964316,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 5.30921980527153,
+          "upper": -6.6487721522264955
+        }
+      },
+      "30:FR-B": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.004857132068897693,
+          "lower": 0.057913597551449245,
+          "mean": 0.07363265850479345,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.01880223394732992,
+          "upper": 0.08935171945813765
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.004425500287515508,
+          "lower": -0.00885389333538529,
+          "mean": 0.005468284398663023,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.01713136282059681,
+          "upper": 0.019790462132711337
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.006822321614876449,
+          "lower": -0.049552495261135074,
+          "mean": -0.02747352195211851,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.026409594231178512,
+          "upper": -0.005394548643101946
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.004048918993693722,
+          "lower": -0.009003290478807232,
+          "mean": 0.004100163072429788,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.015673595256077547,
+          "upper": 0.01720361662366681
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.010651392332583021,
+          "lower": 0.15759378777845706,
+          "mean": 0.1920647230832599,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.04123214433151549,
+          "upper": 0.22653565838806272
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.0021174994497271055,
+          "lower": 0.02290884343669084,
+          "mean": 0.029761673964415633,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.008196960566927095,
+          "upper": 0.036614504492140425
+        },
+        "wait": {
+          "forecast_60_halfwidth": 1.4714009914685116,
+          "lower": -36.64158490241672,
+          "mean": -31.87971276395669,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 5.695876760090395,
+          "upper": -27.117840625496665
+        }
+      },
+      "30:FR-F90": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.00587242750049844,
+          "lower": -0.03709096198208713,
+          "mean": -0.018086116218159018,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.02273250019494812,
+          "upper": 0.0009187295457690967
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.0049724126915154255,
+          "lower": -0.03201010217012268,
+          "mean": -0.015917960331193484,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.019248491781234025,
+          "upper": 0.0001741815077357066
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.004839393808577654,
+          "lower": -0.1657559915704369,
+          "mean": -0.15009433667301664,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.01873356813474235,
+          "upper": -0.13443268177559636
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.0038391535282024792,
+          "lower": 0.07775716486696897,
+          "mean": 0.09018175770550732,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.01486158123210393,
+          "upper": 0.10260635054404567
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.012384676944675026,
+          "lower": 0.05994535160148187,
+          "mean": 0.10002568893210838,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.04794178745251404,
+          "upper": 0.14010602626273488
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.0023771551338243615,
+          "lower": 0.02867416884658232,
+          "mean": 0.036367319025350356,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.00920210245907634,
+          "upper": 0.04406046920411839
+        },
+        "wait": {
+          "forecast_60_halfwidth": 0.9923739578437603,
+          "lower": -17.30280576546383,
+          "mean": -14.091201363815827,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 3.8415359215980005,
+          "upper": -10.879596962167824
+        }
+      },
+      "40:A-B": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.002580150859773198,
+          "lower": 0.021846863981560886,
+          "mean": 0.030196966070261705,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.00998791043700606,
+          "upper": 0.03854706815896253
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.0015016622159993865,
+          "lower": -0.013943381000427888,
+          "mean": -0.009083574931785146,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.005813019677987482,
+          "upper": -0.004223768863142405
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.002587097393260342,
+          "lower": 0.027207272758967477,
+          "mean": 0.035579855805927194,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.010014800862445506,
+          "upper": 0.04395243885288691
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.0009721516902822164,
+          "lower": -0.025794900107300747,
+          "mean": -0.022648740715569243,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.003763254375977203,
+          "upper": -0.01950258132383774
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.004735060134656836,
+          "lower": 0.0924482851610199,
+          "mean": 0.10777228661262399,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.018329686560632948,
+          "upper": 0.12309628806422808
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.0005805798115961182,
+          "lower": 0.011736363693457518,
+          "mean": 0.01361528510578626,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.00224745740652762,
+          "upper": 0.015494206518115
+        },
+        "wait": {
+          "forecast_60_halfwidth": 1.0568582797296477,
+          "lower": -15.261996095584422,
+          "mean": -11.841702086184128,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 4.09115839198484,
+          "upper": -8.421408076783834
+        }
+      },
+      "40:F90-B": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.003918330221729316,
+          "lower": 0.014353229959890626,
+          "mean": 0.027034061099957193,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.015168078707105775,
+          "upper": 0.03971489224002376
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.0033124693290068415,
+          "lower": -0.027966566260422328,
+          "mean": -0.017246473302242063,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.01282275680049116,
+          "upper": -0.0065263803440617964
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.0031034832332021384,
+          "lower": 0.006581134276284649,
+          "mean": 0.016624888783758326,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.012013759760814023,
+          "upper": 0.026668643291232003
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.001569400953676338,
+          "lower": -0.019378816690428735,
+          "mean": -0.01429978879883724,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.006075240176634105,
+          "upper": -0.009220760907245747
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.007384293150557452,
+          "lower": 0.06720440395716966,
+          "mean": 0.09110207700465532,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.028585017945364742,
+          "upper": 0.11499975005214098
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.0015219032878063424,
+          "lower": 0.006309514516001551,
+          "mean": 0.011234826450447682,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.005891374015909666,
+          "upper": 0.016160138384893816
+        },
+        "wait": {
+          "forecast_60_halfwidth": 1.2392166101818511,
+          "lower": -18.769850370082523,
+          "mean": -14.759392932744227,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 4.797077840492849,
+          "upper": -10.74893549540593
+        }
+      },
+      "40:FR-A": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.00247928968506395,
+          "lower": -0.0020722945813493616,
+          "mean": 0.005951392056712829,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.009597471104456435,
+          "upper": 0.013975078694775019
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.0028547368893328128,
+          "lower": -0.009428144545707302,
+          "mean": -0.00018940396121118475,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.011050848543941252,
+          "upper": 0.009049336623284932
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.004075195997753911,
+          "lower": -0.07315605826187575,
+          "mean": -0.05996756485118375,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.015775315030373646,
+          "upper": -0.04677907144049174
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.0025952020505699246,
+          "lower": 0.02046351504978454,
+          "mean": 0.028862327073113064,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.01004617445094097,
+          "upper": 0.03726113909644159
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.0031418479593107646,
+          "lower": -0.02027927090181338,
+          "mean": -0.010111357228065124,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.012162271793303049,
+          "upper": 5.6556445683132034e-05
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.001446812323996779,
+          "lower": -0.003183523584575145,
+          "mean": 0.0014987726318660688,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.005600692632564389,
+          "upper": 0.0061810688483072826
+        },
+        "wait": {
+          "forecast_60_halfwidth": 1.5459823503455314,
+          "lower": -11.123174751498073,
+          "mean": -6.11993612154852,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 5.984585433814753,
+          "upper": -1.1166974915989654
+        }
+      },
+      "40:FR-B": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.0027343622707811824,
+          "lower": 0.027299184047858218,
+          "mean": 0.036148358126974534,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.010584871562623136,
+          "upper": 0.044997532206090846
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.0028581003834767787,
+          "lower": -0.018522604701265502,
+          "mean": -0.00927297889299633,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.011063868820696805,
+          "upper": -2.3353084727161313e-05
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.003435258927834643,
+          "lower": -0.03550518407191513,
+          "mean": -0.024387709045256556,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.01329808230754147,
+          "upper": -0.013270234018597981
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.002028511110386532,
+          "lower": -0.00035125259194315316,
+          "mean": 0.006213586357543821,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.00785248165403528,
+          "upper": 0.012778425307030796
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.00571024225679201,
+          "lower": 0.07918096120176124,
+          "mean": 0.09766092938455886,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.022104671910331376,
+          "upper": 0.11614089756735649
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.0014428102943888116,
+          "lower": 0.010444713227372775,
+          "mean": 0.015114057737652328,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.00558520054878207,
+          "upper": 0.019783402247931882
+        },
+        "wait": {
+          "forecast_60_halfwidth": 1.2502148010133889,
+          "lower": -22.007688918962852,
+          "mean": -17.961638207732648,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 4.839652461499373,
+          "upper": -13.915587496502443
+        }
+      },
+      "40:FR-F90": {
+        "all_neighborhood": {
+          "forecast_60_halfwidth": 0.002975985066138121,
+          "lower": -0.0005168371458452222,
+          "mean": 0.00911429702701734,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.011520207118845724,
+          "upper": 0.018745431199879904
+        },
+        "background_neighborhood": {
+          "forecast_60_halfwidth": 0.003656620179191183,
+          "lower": -0.00386036859151454,
+          "mean": 0.007973494409245732,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.014154984276818978,
+          "upper": 0.019807357410006006
+        },
+        "passenger_duration:long>900": {
+          "forecast_60_halfwidth": 0.001633241613589999,
+          "lower": -0.046298232255131244,
+          "mean": -0.04101259782901488,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.006322370994989842,
+          "upper": -0.03572696340289852
+        },
+        "passenger_duration:medium301-900": {
+          "forecast_60_halfwidth": 0.0011215180667357122,
+          "lower": 0.016883823684189718,
+          "mean": 0.02051337515638106,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.004341460097811928,
+          "upper": 0.024142926628572405
+        },
+        "passenger_duration:short<=300": {
+          "forecast_60_halfwidth": 0.003978875651455098,
+          "lower": -0.006317920992493958,
+          "mean": 0.006558852379903543,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.015402453502354882,
+          "upper": 0.019435625752301046
+        },
+        "total": {
+          "forecast_60_halfwidth": 0.0011820391210116523,
+          "lower": 5.3816468571487534e-05,
+          "mean": 0.003879231287204646,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 0.004575740534311059,
+          "upper": 0.0077046461058378046
+        },
+        "wait": {
+          "forecast_60_halfwidth": 1.3693593623900575,
+          "lower": -7.633881676698801,
+          "mean": -3.202245274988421,
+          "n": 8,
+          "omitted_seeds": [],
+          "sd": 5.300867821670654,
+          "upper": 1.2293911267219588
+        }
+      }
+    },
+    "inference": "conditional on frozen targets; descriptive 95% intervals are not simultaneous",
+    "mechanism": {
+      "30": {
+        "effect": {
+          "lower": 0.02867416884658232,
+          "mean": 0.036367319025350356,
+          "n": 8,
+          "sd": 0.00920210245907634,
+          "upper": 0.04406046920411839
+        },
+        "holm_p": 2.0442336236518207e-05,
+        "p": 1.0221168118259103e-05,
+        "passed": false
+      },
+      "40": {
+        "effect": {
+          "lower": 5.3816468571487534e-05,
+          "mean": 0.003879231287204646,
+          "n": 8,
+          "sd": 0.004575740534311059,
+          "upper": 0.0077046461058378046
+        },
+        "holm_p": 0.04761352643641535,
+        "p": 0.04761352643641535,
+        "passed": false
+      }
+    },
+    "sensitivity_unadjusted_not_adoption": {
+      "30:A": {
+        "all_neighborhood": 1.0516749138075038e-06,
+        "background_neighborhood": 0.3531894984334801
+      },
+      "30:FR": {
+        "all_neighborhood": 3.5009310345412544e-06,
+        "background_neighborhood": 0.06377929779958023
+      },
+      "40:A": {
+        "all_neighborhood": 1.093086719123097e-05,
+        "background_neighborhood": 0.9563576101730602
+      },
+      "40:FR": {
+        "all_neighborhood": 5.703864042332326e-06,
+        "background_neighborhood": 0.8445826106934576
+      }
+    },
+    "stage": "pilot"
+  },
+  "artifact_hash": "17d902e06400843e9483cbda5a0fa3afa4688d6eff6afbb963c6d7d641fbe8ad",
+  "pilot_review_acknowledged": false,
+  "plan_hash": "ab1a5ccefff96a75941e7e1177e17b0f14fa122c21706fd93a878691368db134",
+  "replayed_assignments": 72508,
+  "rows": [
+    {
+      "arm": "B",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 406.5738893925657,
+        "completed": 770,
+        "completion_fraction": 0.6980961015412511,
+        "scored_arrivals": 1103,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 403.47159090909093,
+            "completed": 391,
+            "completion_fraction": 0.740530303030303,
+            "scored_arrivals": 528
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 377.0892857142857,
+            "completed": 326,
+            "completion_fraction": 0.8316326530612245,
+            "scored_arrivals": 392
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 411.5494071146245,
+            "completed": 179,
+            "completion_fraction": 0.7075098814229249,
+            "scored_arrivals": 253
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 404.14414414414415,
+            "completed": 464,
+            "completion_fraction": 0.6966966966966966,
+            "scored_arrivals": 666
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 408.5271739130435,
+            "completed": 127,
+            "completion_fraction": 0.6902173913043478,
+            "scored_arrivals": 184
+          }
+        }
+      },
+      "run_id": "68ac57f92a5b23c042c4973d80d4348cc86c41c4d3e92b89b96308000da5b050",
+      "seed": 23001,
+      "status": "complete",
+      "tape_hash": "e60235d03428d9a5c13b790c1ad106a2edbdd28f79f7a378c375ef3f305ed2df"
+    },
+    {
+      "arm": "A",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 385.70353581142336,
+        "completed": 807,
+        "completion_fraction": 0.7316409791477788,
+        "scored_arrivals": 1103,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 357.5625,
+            "completed": 431,
+            "completion_fraction": 0.8162878787878788,
+            "scored_arrivals": 528
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 352.19642857142856,
+            "completed": 328,
+            "completion_fraction": 0.8367346938775511,
+            "scored_arrivals": 392
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 441.9604743083004,
+            "completed": 186,
+            "completion_fraction": 0.7351778656126482,
+            "scored_arrivals": 253
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 394.3138138138138,
+            "completed": 444,
+            "completion_fraction": 0.6666666666666666,
+            "scored_arrivals": 666
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 277.1847826086956,
+            "completed": 177,
+            "completion_fraction": 0.9619565217391305,
+            "scored_arrivals": 184
+          }
+        }
+      },
+      "run_id": "c95c399ce0a325285f302f0916517be1e60b1e699f5647ecc0122880faac0e81",
+      "seed": 23001,
+      "status": "complete",
+      "tape_hash": "e60235d03428d9a5c13b790c1ad106a2edbdd28f79f7a378c375ef3f305ed2df"
+    },
+    {
+      "arm": "F90",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 381.20036264732545,
+        "completed": 780,
+        "completion_fraction": 0.7071622846781505,
+        "scored_arrivals": 1103,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 342.88257575757575,
+            "completed": 446,
+            "completion_fraction": 0.8446969696969697,
+            "scored_arrivals": 528
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 342.2933673469388,
+            "completed": 337,
+            "completion_fraction": 0.8596938775510204,
+            "scored_arrivals": 392
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 355.32411067193675,
+            "completed": 201,
+            "completion_fraction": 0.7944664031620553,
+            "scored_arrivals": 253
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 409.8048048048048,
+            "completed": 421,
+            "completion_fraction": 0.6321321321321322,
+            "scored_arrivals": 666
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 313.2445652173913,
+            "completed": 158,
+            "completion_fraction": 0.8586956521739131,
+            "scored_arrivals": 184
+          }
+        }
+      },
+      "run_id": "11e656e0d8f66a235f6a57aa52a5e1836a4414a11760493f927e79d6c83e3950",
+      "seed": 23001,
+      "status": "complete",
+      "tape_hash": "e60235d03428d9a5c13b790c1ad106a2edbdd28f79f7a378c375ef3f305ed2df"
+    },
+    {
+      "arm": "FR",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-ee5cabb06e46ac0488e95ca34eff5a6db52c6be52a1f4dd745a83d2ec40168ed",
+      "metrics": {
+        "capped_all_request_wait_seconds": 370.6019945602901,
+        "completed": 818,
+        "completion_fraction": 0.7416137805983681,
+        "scored_arrivals": 1103,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 342.36742424242425,
+            "completed": 449,
+            "completion_fraction": 0.8503787878787878,
+            "scored_arrivals": 528
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 341.26020408163265,
+            "completed": 336,
+            "completion_fraction": 0.8571428571428571,
+            "scored_arrivals": 392
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 419.2845849802371,
+            "completed": 159,
+            "completion_fraction": 0.6284584980237155,
+            "scored_arrivals": 253
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 375.3123123123123,
+            "completed": 487,
+            "completion_fraction": 0.7312312312312312,
+            "scored_arrivals": 666
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 286.6141304347826,
+            "completed": 172,
+            "completion_fraction": 0.9347826086956522,
+            "scored_arrivals": 184
+          }
+        }
+      },
+      "run_id": "4c44bf55538a7dc60a17050aacce168d9c08d9d775e8c05cc3b29d706a391a0e",
+      "seed": 23001,
+      "status": "complete",
+      "tape_hash": "e60235d03428d9a5c13b790c1ad106a2edbdd28f79f7a378c375ef3f305ed2df"
+    },
+    {
+      "arm": "B",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 324.8295557570263,
+        "completed": 953,
+        "completion_fraction": 0.8640072529465095,
+        "scored_arrivals": 1103,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 327.4375,
+            "completed": 477,
+            "completion_fraction": 0.9034090909090909,
+            "scored_arrivals": 528
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 304.6454081632653,
+            "completed": 374,
+            "completion_fraction": 0.9540816326530612,
+            "scored_arrivals": 392
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 323.60869565217394,
+            "completed": 217,
+            "completion_fraction": 0.857707509881423,
+            "scored_arrivals": 253
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 323.6126126126126,
+            "completed": 577,
+            "completion_fraction": 0.8663663663663663,
+            "scored_arrivals": 666
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 330.9130434782609,
+            "completed": 159,
+            "completion_fraction": 0.8641304347826086,
+            "scored_arrivals": 184
+          }
+        }
+      },
+      "run_id": "2d7a478192403c02b50aad0b428e624eba431d765143f24ddf2453f2d8513032",
+      "seed": 23001,
+      "status": "complete",
+      "tape_hash": "ba765101016c527294dcd7ed973f63b2974f7da6283b0ff71a1daddcb4fa5798"
+    },
+    {
+      "arm": "A",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 315.9900271985494,
+        "completed": 967,
+        "completion_fraction": 0.8766999093381687,
+        "scored_arrivals": 1103,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 294.34090909090907,
+            "completed": 491,
+            "completion_fraction": 0.9299242424242424,
+            "scored_arrivals": 528
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 289.15561224489795,
+            "completed": 366,
+            "completion_fraction": 0.9336734693877551,
+            "scored_arrivals": 392
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 341.9881422924901,
+            "completed": 228,
+            "completion_fraction": 0.9011857707509882,
+            "scored_arrivals": 253
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 321.9054054054054,
+            "completed": 558,
+            "completion_fraction": 0.8378378378378378,
+            "scored_arrivals": 666
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 258.83152173913044,
+            "completed": 181,
+            "completion_fraction": 0.9836956521739131,
+            "scored_arrivals": 184
+          }
+        }
+      },
+      "run_id": "9240c90c0de03cabf0150f0d9642318dd1374b0a6c869383efc311b5d466e722",
+      "seed": 23001,
+      "status": "complete",
+      "tape_hash": "ba765101016c527294dcd7ed973f63b2974f7da6283b0ff71a1daddcb4fa5798"
+    },
+    {
+      "arm": "F90",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 307.1087941976428,
+        "completed": 969,
+        "completion_fraction": 0.8785131459655485,
+        "scored_arrivals": 1103,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 296.1439393939394,
+            "completed": 492,
+            "completion_fraction": 0.9318181818181818,
+            "scored_arrivals": 528
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 292.8392857142857,
+            "completed": 364,
+            "completion_fraction": 0.9285714285714286,
+            "scored_arrivals": 392
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 326.7786561264822,
+            "completed": 216,
+            "completion_fraction": 0.8537549407114624,
+            "scored_arrivals": 253
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 314.35285285285283,
+            "completed": 575,
+            "completion_fraction": 0.8633633633633634,
+            "scored_arrivals": 666
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 253.8423913043478,
+            "completed": 178,
+            "completion_fraction": 0.967391304347826,
+            "scored_arrivals": 184
+          }
+        }
+      },
+      "run_id": "a5f1acd5ac22d2ab405988e0afdf53ca8b08144356f411d41134c012a7be5a7d",
+      "seed": 23001,
+      "status": "complete",
+      "tape_hash": "ba765101016c527294dcd7ed973f63b2974f7da6283b0ff71a1daddcb4fa5798"
+    },
+    {
+      "arm": "FR",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-2e2ee4585b8025aee9da90b451dcc86e8c3e495d816df8ecb86c68ac19fe9e6a",
+      "metrics": {
+        "capped_all_request_wait_seconds": 300.7388939256573,
+        "completed": 976,
+        "completion_fraction": 0.8848594741613781,
+        "scored_arrivals": 1103,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 290.42045454545456,
+            "completed": 498,
+            "completion_fraction": 0.9431818181818182,
+            "scored_arrivals": 528
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 285.07397959183675,
+            "completed": 371,
+            "completion_fraction": 0.9464285714285714,
+            "scored_arrivals": 392
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 324.798418972332,
+            "completed": 207,
+            "completion_fraction": 0.8181818181818182,
+            "scored_arrivals": 253
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 305.1786786786787,
+            "completed": 588,
+            "completion_fraction": 0.8828828828828829,
+            "scored_arrivals": 666
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 251.58695652173913,
+            "completed": 181,
+            "completion_fraction": 0.9836956521739131,
+            "scored_arrivals": 184
+          }
+        }
+      },
+      "run_id": "475f9320adfbbc04ce766f3de609846a1121039754e7da53c95306417c4a5ab5",
+      "seed": 23001,
+      "status": "complete",
+      "tape_hash": "ba765101016c527294dcd7ed973f63b2974f7da6283b0ff71a1daddcb4fa5798"
+    },
+    {
+      "arm": "B",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 399.68611111111113,
+        "completed": 779,
+        "completion_fraction": 0.7212962962962963,
+        "scored_arrivals": 1080,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 397.1493123772102,
+            "completed": 386,
+            "completion_fraction": 0.7583497053045186,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 377.21774193548384,
+            "completed": 312,
+            "completion_fraction": 0.8387096774193549,
+            "scored_arrivals": 372
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 413.7857142857143,
+            "completed": 161,
+            "completion_fraction": 0.6764705882352942,
+            "scored_arrivals": 238
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 399.03225806451616,
+            "completed": 473,
+            "completion_fraction": 0.7265745007680492,
+            "scored_arrivals": 651
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 384.3455497382199,
+            "completed": 145,
+            "completion_fraction": 0.7591623036649214,
+            "scored_arrivals": 191
+          }
+        }
+      },
+      "run_id": "bbba63657c17f85eac415cd2d2ee9f2443ec0fa45f0d460da5b755736eaecd1d",
+      "seed": 23002,
+      "status": "complete",
+      "tape_hash": "ad63669918975c3c31ced1661c954db6cbcad988ffa23913bf736ed920a68720"
+    },
+    {
+      "arm": "A",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 377.09814814814814,
+        "completed": 808,
+        "completion_fraction": 0.7481481481481481,
+        "scored_arrivals": 1080,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 361.1375245579568,
+            "completed": 412,
+            "completion_fraction": 0.8094302554027505,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 348.5806451612903,
+            "completed": 314,
+            "completion_fraction": 0.8440860215053764,
+            "scored_arrivals": 372
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 442.4957983193277,
+            "completed": 159,
+            "completion_fraction": 0.6680672268907563,
+            "scored_arrivals": 238
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 387.0168970814132,
+            "completed": 463,
+            "completion_fraction": 0.7112135176651305,
+            "scored_arrivals": 651
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 261.80104712041884,
+            "completed": 186,
+            "completion_fraction": 0.9738219895287958,
+            "scored_arrivals": 191
+          }
+        }
+      },
+      "run_id": "10e1620307ca80971329cf7e1192dda051cdc8d891cbc1a9b31ca7cf06343343",
+      "seed": 23002,
+      "status": "complete",
+      "tape_hash": "ad63669918975c3c31ced1661c954db6cbcad988ffa23913bf736ed920a68720"
+    },
+    {
+      "arm": "F90",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 384.85092592592594,
+        "completed": 767,
+        "completion_fraction": 0.7101851851851851,
+        "scored_arrivals": 1080,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 348.18074656188605,
+            "completed": 434,
+            "completion_fraction": 0.8526522593320236,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 342.69086021505376,
+            "completed": 323,
+            "completion_fraction": 0.8682795698924731,
+            "scored_arrivals": 372
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 349.79411764705884,
+            "completed": 188,
+            "completion_fraction": 0.7899159663865546,
+            "scored_arrivals": 238
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 408.49923195084483,
+            "completed": 426,
+            "completion_fraction": 0.6543778801843319,
+            "scored_arrivals": 651
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 347.9319371727749,
+            "completed": 153,
+            "completion_fraction": 0.8010471204188482,
+            "scored_arrivals": 191
+          }
+        }
+      },
+      "run_id": "2820197bcc4ee603b38d3cd8451624f85b17da007ebd1ce111c7b1f2edd6337e",
+      "seed": 23002,
+      "status": "complete",
+      "tape_hash": "ad63669918975c3c31ced1661c954db6cbcad988ffa23913bf736ed920a68720"
+    },
+    {
+      "arm": "FR",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-ee5cabb06e46ac0488e95ca34eff5a6db52c6be52a1f4dd745a83d2ec40168ed",
+      "metrics": {
+        "capped_all_request_wait_seconds": 373.05833333333334,
+        "completed": 807,
+        "completion_fraction": 0.7472222222222222,
+        "scored_arrivals": 1080,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 358.6247544204322,
+            "completed": 409,
+            "completion_fraction": 0.8035363457760314,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 353.38978494623655,
+            "completed": 307,
+            "completion_fraction": 0.8252688172043011,
+            "scored_arrivals": 372
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 407.06302521008405,
+            "completed": 156,
+            "completion_fraction": 0.6554621848739496,
+            "scored_arrivals": 238
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 388.5883256528418,
+            "completed": 470,
+            "completion_fraction": 0.7219662058371735,
+            "scored_arrivals": 651
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 277.75392670157066,
+            "completed": 181,
+            "completion_fraction": 0.9476439790575916,
+            "scored_arrivals": 191
+          }
+        }
+      },
+      "run_id": "15b346a5b78fc30fb1933e2fae32be6e2350a12041f998fdfdd62d09e98d786a",
+      "seed": 23002,
+      "status": "complete",
+      "tape_hash": "ad63669918975c3c31ced1661c954db6cbcad988ffa23913bf736ed920a68720"
+    },
+    {
+      "arm": "B",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 320.22407407407405,
+        "completed": 925,
+        "completion_fraction": 0.8564814814814815,
+        "scored_arrivals": 1080,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 332.4459724950884,
+            "completed": 439,
+            "completion_fraction": 0.862475442043222,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 314.0537634408602,
+            "completed": 343,
+            "completion_fraction": 0.9220430107526881,
+            "scored_arrivals": 372
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 319.9579831932773,
+            "completed": 196,
+            "completion_fraction": 0.8235294117647058,
+            "scored_arrivals": 238
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 326.34715821812597,
+            "completed": 558,
+            "completion_fraction": 0.8571428571428571,
+            "scored_arrivals": 651
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 299.68586387434556,
+            "completed": 171,
+            "completion_fraction": 0.8952879581151832,
+            "scored_arrivals": 191
+          }
+        }
+      },
+      "run_id": "68f1b14e176c0271ac6c2947271ea1f15ae46170bbb5af8e513619c70e6a96e8",
+      "seed": 23002,
+      "status": "complete",
+      "tape_hash": "f640d08d24874d6621fabd1c996229a2e62d72ad97b5dd2627a0973386e0bdc9"
+    },
+    {
+      "arm": "A",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 311.7916666666667,
+        "completed": 939,
+        "completion_fraction": 0.8694444444444445,
+        "scored_arrivals": 1080,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 305.31434184675834,
+            "completed": 456,
+            "completion_fraction": 0.8958742632612967,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 294.1720430107527,
+            "completed": 339,
+            "completion_fraction": 0.9112903225806451,
+            "scored_arrivals": 372
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 330.83193277310926,
+            "completed": 205,
+            "completion_fraction": 0.8613445378151261,
+            "scored_arrivals": 238
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 325.0414746543779,
+            "completed": 544,
+            "completion_fraction": 0.8356374807987711,
+            "scored_arrivals": 651
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 242.90575916230367,
+            "completed": 190,
+            "completion_fraction": 0.9947643979057592,
+            "scored_arrivals": 191
+          }
+        }
+      },
+      "run_id": "1847c46a2927cda6d59da4e7fc66db8f4ec663b8e9269799a6ff0e32aa755856",
+      "seed": 23002,
+      "status": "complete",
+      "tape_hash": "f640d08d24874d6621fabd1c996229a2e62d72ad97b5dd2627a0973386e0bdc9"
+    },
+    {
+      "arm": "F90",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 311.5712962962963,
+        "completed": 935,
+        "completion_fraction": 0.8657407407407407,
+        "scored_arrivals": 1080,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 309.89390962671905,
+            "completed": 455,
+            "completion_fraction": 0.8939096267190569,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 308.0376344086022,
+            "completed": 336,
+            "completion_fraction": 0.9032258064516129,
+            "scored_arrivals": 372
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 311.2436974789916,
+            "completed": 203,
+            "completion_fraction": 0.8529411764705882,
+            "scored_arrivals": 238
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 328.31029185867897,
+            "completed": 544,
+            "completion_fraction": 0.8356374807987711,
+            "scored_arrivals": 651
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 254.92670157068062,
+            "completed": 188,
+            "completion_fraction": 0.9842931937172775,
+            "scored_arrivals": 191
+          }
+        }
+      },
+      "run_id": "8db24ce5117673809f6eb9f78b69a9facf70ac0d9931f5a361a378df84103cc3",
+      "seed": 23002,
+      "status": "complete",
+      "tape_hash": "f640d08d24874d6621fabd1c996229a2e62d72ad97b5dd2627a0973386e0bdc9"
+    },
+    {
+      "arm": "FR",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-2e2ee4585b8025aee9da90b451dcc86e8c3e495d816df8ecb86c68ac19fe9e6a",
+      "metrics": {
+        "capped_all_request_wait_seconds": 308.5740740740741,
+        "completed": 941,
+        "completion_fraction": 0.8712962962962963,
+        "scored_arrivals": 1080,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 302.3614931237721,
+            "completed": 459,
+            "completion_fraction": 0.9017681728880157,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 301.9516129032258,
+            "completed": 341,
+            "completion_fraction": 0.9166666666666666,
+            "scored_arrivals": 372
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 328.65546218487395,
+            "completed": 194,
+            "completion_fraction": 0.8151260504201681,
+            "scored_arrivals": 238
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 317.0675883256528,
+            "completed": 559,
+            "completion_fraction": 0.858678955453149,
+            "scored_arrivals": 651
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 254.6020942408377,
+            "completed": 188,
+            "completion_fraction": 0.9842931937172775,
+            "scored_arrivals": 191
+          }
+        }
+      },
+      "run_id": "e873d20d6c7263b3238a3516e93117e87cfc1a110270bf1de584f476035f2d6e",
+      "seed": 23002,
+      "status": "complete",
+      "tape_hash": "f640d08d24874d6621fabd1c996229a2e62d72ad97b5dd2627a0973386e0bdc9"
+    },
+    {
+      "arm": "B",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 397.02619270346116,
+        "completed": 772,
+        "completion_fraction": 0.7221702525724977,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 398.08251473477407,
+            "completed": 396,
+            "completion_fraction": 0.7779960707269156,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 375.994708994709,
+            "completed": 323,
+            "completion_fraction": 0.8544973544973545,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 388.5472440944882,
+            "completed": 181,
+            "completion_fraction": 0.7125984251968503,
+            "scored_arrivals": 254
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 399.2439807383628,
+            "completed": 449,
+            "completion_fraction": 0.7207062600321027,
+            "scored_arrivals": 623
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 401.046875,
+            "completed": 142,
+            "completion_fraction": 0.7395833333333334,
+            "scored_arrivals": 192
+          }
+        }
+      },
+      "run_id": "c68313e93ebb67c91ae2d3ad01b5f118420d175d0a5a88898963f27f264fee0c",
+      "seed": 23003,
+      "status": "complete",
+      "tape_hash": "341023f2c48c5d7055a5a32dcd0548a6601ac1ebbc7d97146ae0404c8365d517"
+    },
+    {
+      "arm": "A",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 378.9756782039289,
+        "completed": 801,
+        "completion_fraction": 0.7492984097287184,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 361.3398821218075,
+            "completed": 418,
+            "completion_fraction": 0.8212180746561886,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 358.515873015873,
+            "completed": 319,
+            "completion_fraction": 0.843915343915344,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 416.84645669291336,
+            "completed": 185,
+            "completion_fraction": 0.7283464566929134,
+            "scored_arrivals": 254
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 397.0818619582665,
+            "completed": 427,
+            "completion_fraction": 0.6853932584269663,
+            "scored_arrivals": 623
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 270.125,
+            "completed": 189,
+            "completion_fraction": 0.984375,
+            "scored_arrivals": 192
+          }
+        }
+      },
+      "run_id": "64a19be1e617ef350f214f276d5eb4b480ebd7dbf60628a899b610fd263123de",
+      "seed": 23003,
+      "status": "complete",
+      "tape_hash": "341023f2c48c5d7055a5a32dcd0548a6601ac1ebbc7d97146ae0404c8365d517"
+    },
+    {
+      "arm": "F90",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 381.0187090739008,
+        "completed": 757,
+        "completion_fraction": 0.7081384471468662,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 339.75049115913555,
+            "completed": 435,
+            "completion_fraction": 0.8546168958742633,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 333.5449735449736,
+            "completed": 331,
+            "completion_fraction": 0.8756613756613757,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 339.0196850393701,
+            "completed": 207,
+            "completion_fraction": 0.8149606299212598,
+            "scored_arrivals": 254
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 408.5682182985554,
+            "completed": 396,
+            "completion_fraction": 0.6356340288924559,
+            "scored_arrivals": 623
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 347.1875,
+            "completed": 154,
+            "completion_fraction": 0.8020833333333334,
+            "scored_arrivals": 192
+          }
+        }
+      },
+      "run_id": "093c064c743b80a8293bc88407b876fdf4c7225f3097e925989eff8592a20ea8",
+      "seed": 23003,
+      "status": "complete",
+      "tape_hash": "341023f2c48c5d7055a5a32dcd0548a6601ac1ebbc7d97146ae0404c8365d517"
+    },
+    {
+      "arm": "FR",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-ee5cabb06e46ac0488e95ca34eff5a6db52c6be52a1f4dd745a83d2ec40168ed",
+      "metrics": {
+        "capped_all_request_wait_seconds": 359.8419083255379,
+        "completed": 812,
+        "completion_fraction": 0.7595884003741815,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 337.42829076620825,
+            "completed": 434,
+            "completion_fraction": 0.8526522593320236,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 328.64285714285717,
+            "completed": 332,
+            "completion_fraction": 0.8783068783068783,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 395.31102362204723,
+            "completed": 168,
+            "completion_fraction": 0.6614173228346457,
+            "scored_arrivals": 254
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 371.19101123595505,
+            "completed": 462,
+            "completion_fraction": 0.7415730337078652,
+            "scored_arrivals": 623
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 276.09375,
+            "completed": 182,
+            "completion_fraction": 0.9479166666666666,
+            "scored_arrivals": 192
+          }
+        }
+      },
+      "run_id": "267437923d38f4af4e453c0d046c202f9c4967b251f6e9d47b23c921a4bee036",
+      "seed": 23003,
+      "status": "complete",
+      "tape_hash": "341023f2c48c5d7055a5a32dcd0548a6601ac1ebbc7d97146ae0404c8365d517"
+    },
+    {
+      "arm": "B",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 317.311506080449,
+        "completed": 936,
+        "completion_fraction": 0.8755846585594013,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 320.60117878192534,
+            "completed": 465,
+            "completion_fraction": 0.9135559921414538,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 307.36772486772486,
+            "completed": 360,
+            "completion_fraction": 0.9523809523809523,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 321.00787401574803,
+            "completed": 217,
+            "completion_fraction": 0.8543307086614174,
+            "scored_arrivals": 254
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 315.1203852327448,
+            "completed": 551,
+            "completion_fraction": 0.884430176565008,
+            "scored_arrivals": 623
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 319.53125,
+            "completed": 168,
+            "completion_fraction": 0.875,
+            "scored_arrivals": 192
+          }
+        }
+      },
+      "run_id": "9eda89642e4bf86ef241f4fc87a7be730aaab589a47c0dc109b850c33a5a74b1",
+      "seed": 23003,
+      "status": "complete",
+      "tape_hash": "a9cc3c556ecab0f533bc478efca46ff8aa5858960dc97f9db629a44505290fd9"
+    },
+    {
+      "arm": "A",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 303.32553788587467,
+        "completed": 950,
+        "completion_fraction": 0.8886810102899907,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 296.8762278978389,
+            "completed": 474,
+            "completion_fraction": 0.931237721021611,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 295.17195767195767,
+            "completed": 356,
+            "completion_fraction": 0.9417989417989417,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 331.90551181102364,
+            "completed": 225,
+            "completion_fraction": 0.8858267716535433,
+            "scored_arrivals": 254
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 311.1974317817014,
+            "completed": 536,
+            "completion_fraction": 0.8603531300160514,
+            "scored_arrivals": 623
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 239.97395833333334,
+            "completed": 189,
+            "completion_fraction": 0.984375,
+            "scored_arrivals": 192
+          }
+        }
+      },
+      "run_id": "ef84feb31790c786fdb9cdbebba1becdd2d31d17b9dceacc9fad6a9c96f0917f",
+      "seed": 23003,
+      "status": "complete",
+      "tape_hash": "a9cc3c556ecab0f533bc478efca46ff8aa5858960dc97f9db629a44505290fd9"
+    },
+    {
+      "arm": "F90",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 300.7362020579981,
+        "completed": 946,
+        "completion_fraction": 0.8849391955098223,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 297.1335952848723,
+            "completed": 471,
+            "completion_fraction": 0.925343811394892,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 295.9550264550264,
+            "completed": 350,
+            "completion_fraction": 0.9259259259259259,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 315.98425196850394,
+            "completed": 220,
+            "completion_fraction": 0.8661417322834646,
+            "scored_arrivals": 254
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 309.08507223113963,
+            "completed": 541,
+            "completion_fraction": 0.8683788121990369,
+            "scored_arrivals": 623
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 253.47395833333334,
+            "completed": 185,
+            "completion_fraction": 0.9635416666666666,
+            "scored_arrivals": 192
+          }
+        }
+      },
+      "run_id": "a2d153ca6b3b286eec330dc321377290ccd45efd09f13897aa3a2e9d1a688f52",
+      "seed": 23003,
+      "status": "complete",
+      "tape_hash": "a9cc3c556ecab0f533bc478efca46ff8aa5858960dc97f9db629a44505290fd9"
+    },
+    {
+      "arm": "FR",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-2e2ee4585b8025aee9da90b451dcc86e8c3e495d816df8ecb86c68ac19fe9e6a",
+      "metrics": {
+        "capped_all_request_wait_seconds": 297.7268475210477,
+        "completed": 950,
+        "completion_fraction": 0.8886810102899907,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 291.26129666011786,
+            "completed": 480,
+            "completion_fraction": 0.9430255402750491,
+            "scored_arrivals": 509
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 292.26190476190476,
+            "completed": 357,
+            "completion_fraction": 0.9444444444444444,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 319.1929133858268,
+            "completed": 206,
+            "completion_fraction": 0.8110236220472441,
+            "scored_arrivals": 254
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 301.60674157303373,
+            "completed": 557,
+            "completion_fraction": 0.8940609951845907,
+            "scored_arrivals": 623
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 256.7395833333333,
+            "completed": 187,
+            "completion_fraction": 0.9739583333333334,
+            "scored_arrivals": 192
+          }
+        }
+      },
+      "run_id": "98a3864dbb0ff9f9be9e376378bb3c35aee9ecb923591148b4040973009068ea",
+      "seed": 23003,
+      "status": "complete",
+      "tape_hash": "a9cc3c556ecab0f533bc478efca46ff8aa5858960dc97f9db629a44505290fd9"
+    },
+    {
+      "arm": "B",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 416.8621908127208,
+        "completed": 779,
+        "completion_fraction": 0.6881625441696113,
+        "scored_arrivals": 1132,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 425.10233393177737,
+            "completed": 391,
+            "completion_fraction": 0.7019748653500898,
+            "scored_arrivals": 557
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 390.1097256857855,
+            "completed": 334,
+            "completion_fraction": 0.8329177057356608,
+            "scored_arrivals": 401
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 414.88560885608854,
+            "completed": 182,
+            "completion_fraction": 0.6715867158671587,
+            "scored_arrivals": 271
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 417.811377245509,
+            "completed": 463,
+            "completion_fraction": 0.6931137724550899,
+            "scored_arrivals": 668
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 416.3523316062176,
+            "completed": 134,
+            "completion_fraction": 0.694300518134715,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "29badd4632e473c994a340187bab81fd7f07bd098abf15db59883d2eaa19b6a7",
+      "seed": 23004,
+      "status": "complete",
+      "tape_hash": "c2965fddf679ccf7cda6eb44ebf8a7bc585f5f9f7221130be5049c83574ac9eb"
+    },
+    {
+      "arm": "A",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 392.63427561837455,
+        "completed": 815,
+        "completion_fraction": 0.7199646643109541,
+        "scored_arrivals": 1132,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 371.2495511669659,
+            "completed": 439,
+            "completion_fraction": 0.7881508078994613,
+            "scored_arrivals": 557
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 357.1022443890274,
+            "completed": 326,
+            "completion_fraction": 0.8129675810473815,
+            "scored_arrivals": 401
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 443.45387453874537,
+            "completed": 193,
+            "completion_fraction": 0.7121771217712177,
+            "scored_arrivals": 271
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 400.36976047904193,
+            "completed": 443,
+            "completion_fraction": 0.6631736526946108,
+            "scored_arrivals": 668
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 294.5025906735751,
+            "completed": 179,
+            "completion_fraction": 0.927461139896373,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "0424930bfa7e188dce323bc892e744cd4309ddef3d798e494a9d6a6d2eea8653",
+      "seed": 23004,
+      "status": "complete",
+      "tape_hash": "c2965fddf679ccf7cda6eb44ebf8a7bc585f5f9f7221130be5049c83574ac9eb"
+    },
+    {
+      "arm": "F90",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 397.9028268551237,
+        "completed": 766,
+        "completion_fraction": 0.676678445229682,
+        "scored_arrivals": 1132,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 350.3482944344704,
+            "completed": 465,
+            "completion_fraction": 0.8348294434470377,
+            "scored_arrivals": 557
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 341.0374064837905,
+            "completed": 348,
+            "completion_fraction": 0.8678304239401496,
+            "scored_arrivals": 401
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 342.6752767527675,
+            "completed": 221,
+            "completion_fraction": 0.8154981549815498,
+            "scored_arrivals": 271
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 428.80838323353294,
+            "completed": 392,
+            "completion_fraction": 0.5868263473053892,
+            "scored_arrivals": 668
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 368.4818652849741,
+            "completed": 153,
+            "completion_fraction": 0.7927461139896373,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "a09c905f23840fc3360d5890d4bebbb93c54b1f00847111aae94a5ded0a04663",
+      "seed": 23004,
+      "status": "complete",
+      "tape_hash": "c2965fddf679ccf7cda6eb44ebf8a7bc585f5f9f7221130be5049c83574ac9eb"
+    },
+    {
+      "arm": "FR",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-ee5cabb06e46ac0488e95ca34eff5a6db52c6be52a1f4dd745a83d2ec40168ed",
+      "metrics": {
+        "capped_all_request_wait_seconds": 384.62544169611306,
+        "completed": 815,
+        "completion_fraction": 0.7199646643109541,
+        "scored_arrivals": 1132,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 370.7145421903052,
+            "completed": 435,
+            "completion_fraction": 0.7809694793536804,
+            "scored_arrivals": 557
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 352.1995012468828,
+            "completed": 335,
+            "completion_fraction": 0.8354114713216958,
+            "scored_arrivals": 401
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 423.43542435424354,
+            "completed": 174,
+            "completion_fraction": 0.6420664206642066,
+            "scored_arrivals": 271
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 394.22754491017963,
+            "completed": 462,
+            "completion_fraction": 0.6916167664670658,
+            "scored_arrivals": 668
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 296.89637305699483,
+            "completed": 179,
+            "completion_fraction": 0.927461139896373,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "aac8fc4d8a73ceeaf11189c3c009ac7305d88165e6dbbf9361ead281e14c7b00",
+      "seed": 23004,
+      "status": "complete",
+      "tape_hash": "c2965fddf679ccf7cda6eb44ebf8a7bc585f5f9f7221130be5049c83574ac9eb"
+    },
+    {
+      "arm": "B",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 338.95494699646645,
+        "completed": 950,
+        "completion_fraction": 0.8392226148409894,
+        "scored_arrivals": 1132,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 345.4362657091562,
+            "completed": 478,
+            "completion_fraction": 0.8581687612208259,
+            "scored_arrivals": 557
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 318.96009975062344,
+            "completed": 372,
+            "completion_fraction": 0.9276807980049875,
+            "scored_arrivals": 401
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 331.09963099630994,
+            "completed": 225,
+            "completion_fraction": 0.8302583025830258,
+            "scored_arrivals": 271
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 338.36077844311376,
+            "completed": 563,
+            "completion_fraction": 0.842814371257485,
+            "scored_arrivals": 668
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 352.04145077720204,
+            "completed": 162,
+            "completion_fraction": 0.8393782383419689,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "0f23c284900bcd1f8cb1c53e6743edec1de1021aa2752fc881d3013bf5be88bf",
+      "seed": 23004,
+      "status": "complete",
+      "tape_hash": "9b58571f20f2410766148a1ba81ad7cf036e0722ec27e5b5edc7b5eac0dba301"
+    },
+    {
+      "arm": "A",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 320.5079505300353,
+        "completed": 971,
+        "completion_fraction": 0.857773851590106,
+        "scored_arrivals": 1132,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 307.22082585278275,
+            "completed": 505,
+            "completion_fraction": 0.9066427289048474,
+            "scored_arrivals": 557
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 294.5137157107232,
+            "completed": 369,
+            "completion_fraction": 0.9201995012468828,
+            "scored_arrivals": 401
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 349.4280442804428,
+            "completed": 231,
+            "completion_fraction": 0.8523985239852399,
+            "scored_arrivals": 271
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 325.94610778443115,
+            "completed": 551,
+            "completion_fraction": 0.8248502994011976,
+            "scored_arrivals": 668
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 261.0777202072539,
+            "completed": 189,
+            "completion_fraction": 0.9792746113989638,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "7340a7324ae16ab0d74e2f03eb1059b2c355c12b9ec7e3e92c585f0143fc148e",
+      "seed": 23004,
+      "status": "complete",
+      "tape_hash": "9b58571f20f2410766148a1ba81ad7cf036e0722ec27e5b5edc7b5eac0dba301"
+    },
+    {
+      "arm": "F90",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 314.7243816254417,
+        "completed": 975,
+        "completion_fraction": 0.8613074204946997,
+        "scored_arrivals": 1132,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 308.69658886894075,
+            "completed": 506,
+            "completion_fraction": 0.9084380610412927,
+            "scored_arrivals": 557
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 296.60598503740647,
+            "completed": 367,
+            "completion_fraction": 0.9152119700748129,
+            "scored_arrivals": 401
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 311.78966789667896,
+            "completed": 233,
+            "completion_fraction": 0.8597785977859779,
+            "scored_arrivals": 271
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 328.6332335329341,
+            "completed": 552,
+            "completion_fraction": 0.8263473053892215,
+            "scored_arrivals": 668
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 270.7046632124352,
+            "completed": 190,
+            "completion_fraction": 0.9844559585492227,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "478fbcfddcdc5740fac6ae48a87a7573c218c570b894d836a2a4ac642214361e",
+      "seed": 23004,
+      "status": "complete",
+      "tape_hash": "9b58571f20f2410766148a1ba81ad7cf036e0722ec27e5b5edc7b5eac0dba301"
+    },
+    {
+      "arm": "FR",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-2e2ee4585b8025aee9da90b451dcc86e8c3e495d816df8ecb86c68ac19fe9e6a",
+      "metrics": {
+        "capped_all_request_wait_seconds": 320.1855123674912,
+        "completed": 969,
+        "completion_fraction": 0.8560070671378092,
+        "scored_arrivals": 1132,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 314.786355475763,
+            "completed": 498,
+            "completion_fraction": 0.8940754039497307,
+            "scored_arrivals": 557
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 308.93266832917703,
+            "completed": 360,
+            "completion_fraction": 0.8977556109725686,
+            "scored_arrivals": 401
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 347.6088560885609,
+            "completed": 222,
+            "completion_fraction": 0.8191881918819188,
+            "scored_arrivals": 271
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 323.0239520958084,
+            "completed": 560,
+            "completion_fraction": 0.8383233532934131,
+            "scored_arrivals": 668
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 271.85492227979273,
+            "completed": 187,
+            "completion_fraction": 0.9689119170984456,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "ec0c70489dda9d8830ab5ba48f099142397c20dcf3fcb846d9892a8ca7955526",
+      "seed": 23004,
+      "status": "complete",
+      "tape_hash": "9b58571f20f2410766148a1ba81ad7cf036e0722ec27e5b5edc7b5eac0dba301"
+    },
+    {
+      "arm": "B",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 399.9125939849624,
+        "completed": 767,
+        "completion_fraction": 0.7208646616541353,
+        "scored_arrivals": 1064,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 385.6324110671937,
+            "completed": 396,
+            "completion_fraction": 0.782608695652174,
+            "scored_arrivals": 506
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 361.13227513227514,
+            "completed": 328,
+            "completion_fraction": 0.8677248677248677,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 422.90874524714826,
+            "completed": 174,
+            "completion_fraction": 0.6615969581749049,
+            "scored_arrivals": 263
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 389.10873146622737,
+            "completed": 452,
+            "completion_fraction": 0.7446457990115322,
+            "scored_arrivals": 607
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 402.5412371134021,
+            "completed": 141,
+            "completion_fraction": 0.7268041237113402,
+            "scored_arrivals": 194
+          }
+        }
+      },
+      "run_id": "ebc22b62afec24be66bf9a5e162e8d439742c4f2028e1967105cabe0b449a845",
+      "seed": 23005,
+      "status": "complete",
+      "tape_hash": "1739792deeb746dcdefb4a97d21f752b473d388617a05693ac6808119ad000f5"
+    },
+    {
+      "arm": "A",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 378.02725563909775,
+        "completed": 798,
+        "completion_fraction": 0.75,
+        "scored_arrivals": 1064,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 337.59090909090907,
+            "completed": 435,
+            "completion_fraction": 0.8596837944664032,
+            "scored_arrivals": 506
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 326.73015873015873,
+            "completed": 333,
+            "completion_fraction": 0.8809523809523809,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 434.00760456273764,
+            "completed": 193,
+            "completion_fraction": 0.7338403041825095,
+            "scored_arrivals": 263
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 387.2932454695222,
+            "completed": 416,
+            "completion_fraction": 0.685337726523888,
+            "scored_arrivals": 607
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 273.1443298969072,
+            "completed": 189,
+            "completion_fraction": 0.9742268041237113,
+            "scored_arrivals": 194
+          }
+        }
+      },
+      "run_id": "b7ad6dc909657a0ce41eae44d618c82ea3e2a01f56fa8989dcba1dd7766d44b6",
+      "seed": 23005,
+      "status": "complete",
+      "tape_hash": "1739792deeb746dcdefb4a97d21f752b473d388617a05693ac6808119ad000f5"
+    },
+    {
+      "arm": "F90",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 375.8562030075188,
+        "completed": 762,
+        "completion_fraction": 0.7161654135338346,
+        "scored_arrivals": 1064,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 325.300395256917,
+            "completed": 437,
+            "completion_fraction": 0.8636363636363636,
+            "scored_arrivals": 506
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 316.6984126984127,
+            "completed": 331,
+            "completion_fraction": 0.8756613756613757,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 358.7908745247148,
+            "completed": 209,
+            "completion_fraction": 0.7946768060836502,
+            "scored_arrivals": 263
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 405.6985172981878,
+            "completed": 386,
+            "completion_fraction": 0.6359143327841845,
+            "scored_arrivals": 607
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 305.6185567010309,
+            "completed": 167,
+            "completion_fraction": 0.8608247422680413,
+            "scored_arrivals": 194
+          }
+        }
+      },
+      "run_id": "3e25c4d9935aa613e38344e31cacee64cc234fb429043368f4cc3b9b581167f3",
+      "seed": 23005,
+      "status": "complete",
+      "tape_hash": "1739792deeb746dcdefb4a97d21f752b473d388617a05693ac6808119ad000f5"
+    },
+    {
+      "arm": "FR",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-ee5cabb06e46ac0488e95ca34eff5a6db52c6be52a1f4dd745a83d2ec40168ed",
+      "metrics": {
+        "capped_all_request_wait_seconds": 363.1954887218045,
+        "completed": 799,
+        "completion_fraction": 0.7509398496240601,
+        "scored_arrivals": 1064,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 321.2094861660079,
+            "completed": 437,
+            "completion_fraction": 0.8636363636363636,
+            "scored_arrivals": 506
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 310.515873015873,
+            "completed": 332,
+            "completion_fraction": 0.8783068783068783,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 421.49049429657794,
+            "completed": 175,
+            "completion_fraction": 0.6653992395437263,
+            "scored_arrivals": 263
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 367.95551894563425,
+            "completed": 445,
+            "completion_fraction": 0.7331136738056013,
+            "scored_arrivals": 607
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 269.27319587628864,
+            "completed": 179,
+            "completion_fraction": 0.9226804123711341,
+            "scored_arrivals": 194
+          }
+        }
+      },
+      "run_id": "02379803effd9afd4471c658f778aae2ed49e5ffcfcb1322a192c252ac070584",
+      "seed": 23005,
+      "status": "complete",
+      "tape_hash": "1739792deeb746dcdefb4a97d21f752b473d388617a05693ac6808119ad000f5"
+    },
+    {
+      "arm": "B",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 313.9135338345865,
+        "completed": 929,
+        "completion_fraction": 0.8731203007518797,
+        "scored_arrivals": 1064,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 306.3695652173913,
+            "completed": 460,
+            "completion_fraction": 0.9090909090909091,
+            "scored_arrivals": 506
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 284.3095238095238,
+            "completed": 362,
+            "completion_fraction": 0.9576719576719577,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 333.1787072243346,
+            "completed": 220,
+            "completion_fraction": 0.8365019011406845,
+            "scored_arrivals": 263
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 302.3591433278418,
+            "completed": 536,
+            "completion_fraction": 0.8830313014827018,
+            "scored_arrivals": 607
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 323.9484536082474,
+            "completed": 173,
+            "completion_fraction": 0.8917525773195877,
+            "scored_arrivals": 194
+          }
+        }
+      },
+      "run_id": "8f2dbd3c95361d4f7d1d0773b8c1be5cee84b033e7a05262a215798c8fbcc185",
+      "seed": 23005,
+      "status": "complete",
+      "tape_hash": "e9e715e85932554881a8cf2fc831ef365ee37ef00e9fcb0bbb9a19ab1b3892cb"
+    },
+    {
+      "arm": "A",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 308.03007518796994,
+        "completed": 945,
+        "completion_fraction": 0.8881578947368421,
+        "scored_arrivals": 1064,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 282.6600790513834,
+            "completed": 479,
+            "completion_fraction": 0.9466403162055336,
+            "scored_arrivals": 506
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 269.75396825396825,
+            "completed": 362,
+            "completion_fraction": 0.9576719576719577,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 341.42585551330797,
+            "completed": 234,
+            "completion_fraction": 0.8897338403041825,
+            "scored_arrivals": 263
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 313.55848434925866,
+            "completed": 520,
+            "completion_fraction": 0.85667215815486,
+            "scored_arrivals": 607
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 245.45876288659792,
+            "completed": 191,
+            "completion_fraction": 0.9845360824742269,
+            "scored_arrivals": 194
+          }
+        }
+      },
+      "run_id": "40d92cc0d03e3efc9e350981e232fc6e19f5dd68b1aeb8b93c4f62be26ba36a8",
+      "seed": 23005,
+      "status": "complete",
+      "tape_hash": "e9e715e85932554881a8cf2fc831ef365ee37ef00e9fcb0bbb9a19ab1b3892cb"
+    },
+    {
+      "arm": "F90",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 303.1296992481203,
+        "completed": 938,
+        "completion_fraction": 0.881578947368421,
+        "scored_arrivals": 1064,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 275.2845849802371,
+            "completed": 475,
+            "completion_fraction": 0.9387351778656127,
+            "scored_arrivals": 506
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 262.6375661375661,
+            "completed": 364,
+            "completion_fraction": 0.9629629629629629,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 325.8212927756654,
+            "completed": 226,
+            "completion_fraction": 0.8593155893536122,
+            "scored_arrivals": 263
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 305.57825370675454,
+            "completed": 527,
+            "completion_fraction": 0.8682042833607908,
+            "scored_arrivals": 607
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 264.7061855670103,
+            "completed": 185,
+            "completion_fraction": 0.9536082474226805,
+            "scored_arrivals": 194
+          }
+        }
+      },
+      "run_id": "804f598d65337bac1d61acb0b8ec7728859035060078baa2bf33e4f3441a3b92",
+      "seed": 23005,
+      "status": "complete",
+      "tape_hash": "e9e715e85932554881a8cf2fc831ef365ee37ef00e9fcb0bbb9a19ab1b3892cb"
+    },
+    {
+      "arm": "FR",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-2e2ee4585b8025aee9da90b451dcc86e8c3e495d816df8ecb86c68ac19fe9e6a",
+      "metrics": {
+        "capped_all_request_wait_seconds": 293.5140977443609,
+        "completed": 948,
+        "completion_fraction": 0.8909774436090225,
+        "scored_arrivals": 1064,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 271.4505928853755,
+            "completed": 486,
+            "completion_fraction": 0.9604743083003953,
+            "scored_arrivals": 506
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 261.031746031746,
+            "completed": 366,
+            "completion_fraction": 0.9682539682539683,
+            "scored_arrivals": 378
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 337.00760456273764,
+            "completed": 216,
+            "completion_fraction": 0.8212927756653993,
+            "scored_arrivals": 263
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 293.88797364085667,
+            "completed": 540,
+            "completion_fraction": 0.8896210873146623,
+            "scored_arrivals": 607
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 233.38144329896906,
+            "completed": 192,
+            "completion_fraction": 0.9896907216494846,
+            "scored_arrivals": 194
+          }
+        }
+      },
+      "run_id": "d39654053c76b68a01981604e2f32c7bccb4641610d7b1d60f6cca861f91caad",
+      "seed": 23005,
+      "status": "complete",
+      "tape_hash": "e9e715e85932554881a8cf2fc831ef365ee37ef00e9fcb0bbb9a19ab1b3892cb"
+    },
+    {
+      "arm": "B",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 395.15270018621976,
+        "completed": 778,
+        "completion_fraction": 0.7243947858472998,
+        "scored_arrivals": 1074,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 393.01509433962264,
+            "completed": 403,
+            "completion_fraction": 0.7603773584905661,
+            "scored_arrivals": 530
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 355.7180156657964,
+            "completed": 336,
+            "completion_fraction": 0.8772845953002611,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 398.35925925925926,
+            "completed": 187,
+            "completion_fraction": 0.6925925925925925,
+            "scored_arrivals": 270
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 395.3011272141707,
+            "completed": 449,
+            "completion_fraction": 0.7230273752012882,
+            "scored_arrivals": 621
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 389.91803278688525,
+            "completed": 142,
+            "completion_fraction": 0.7759562841530054,
+            "scored_arrivals": 183
+          }
+        }
+      },
+      "run_id": "6633c28400971b2bcc66d3a6ebcf8cdf0cba5d0000a3e72885371b947af998fc",
+      "seed": 23006,
+      "status": "complete",
+      "tape_hash": "656030759979546588ddcf1803d57d993f189b80ca8a04d81d55de6d32ab7b15"
+    },
+    {
+      "arm": "A",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 383.05772811918064,
+        "completed": 800,
+        "completion_fraction": 0.74487895716946,
+        "scored_arrivals": 1074,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 357.888679245283,
+            "completed": 435,
+            "completion_fraction": 0.8207547169811321,
+            "scored_arrivals": 530
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 344.26370757180155,
+            "completed": 328,
+            "completion_fraction": 0.856396866840731,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 439.98148148148147,
+            "completed": 188,
+            "completion_fraction": 0.6962962962962963,
+            "scored_arrivals": 270
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 385.48470209339774,
+            "completed": 438,
+            "completion_fraction": 0.7053140096618358,
+            "scored_arrivals": 621
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 290.8360655737705,
+            "completed": 174,
+            "completion_fraction": 0.9508196721311475,
+            "scored_arrivals": 183
+          }
+        }
+      },
+      "run_id": "e27925b3b8be9da6cececb7510e119593d07fee4fe183f5d637e2c80f822c0de",
+      "seed": 23006,
+      "status": "complete",
+      "tape_hash": "656030759979546588ddcf1803d57d993f189b80ca8a04d81d55de6d32ab7b15"
+    },
+    {
+      "arm": "F90",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 387.73556797020484,
+        "completed": 770,
+        "completion_fraction": 0.7169459962756052,
+        "scored_arrivals": 1074,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 352.1528301886792,
+            "completed": 450,
+            "completion_fraction": 0.8490566037735849,
+            "scored_arrivals": 530
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 336.8668407310705,
+            "completed": 337,
+            "completion_fraction": 0.8798955613577023,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 355.96666666666664,
+            "completed": 219,
+            "completion_fraction": 0.8111111111111111,
+            "scored_arrivals": 270
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 415.00161030595814,
+            "completed": 400,
+            "completion_fraction": 0.644122383252818,
+            "scored_arrivals": 621
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 342.08196721311475,
+            "completed": 151,
+            "completion_fraction": 0.825136612021858,
+            "scored_arrivals": 183
+          }
+        }
+      },
+      "run_id": "8bc5d48f9c2fc0ad11dfef6843103b68d5efd81f1c4aad1adad8ea69cac291e2",
+      "seed": 23006,
+      "status": "complete",
+      "tape_hash": "656030759979546588ddcf1803d57d993f189b80ca8a04d81d55de6d32ab7b15"
+    },
+    {
+      "arm": "FR",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-ee5cabb06e46ac0488e95ca34eff5a6db52c6be52a1f4dd745a83d2ec40168ed",
+      "metrics": {
+        "capped_all_request_wait_seconds": 369.8957169459963,
+        "completed": 803,
+        "completion_fraction": 0.7476722532588455,
+        "scored_arrivals": 1074,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 349.1358490566038,
+            "completed": 436,
+            "completion_fraction": 0.8226415094339623,
+            "scored_arrivals": 530
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 335.36292428198436,
+            "completed": 328,
+            "completion_fraction": 0.856396866840731,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 396.8407407407407,
+            "completed": 185,
+            "completion_fraction": 0.6851851851851852,
+            "scored_arrivals": 270
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 388.0515297906602,
+            "completed": 444,
+            "completion_fraction": 0.714975845410628,
+            "scored_arrivals": 621
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 268.53005464480873,
+            "completed": 174,
+            "completion_fraction": 0.9508196721311475,
+            "scored_arrivals": 183
+          }
+        }
+      },
+      "run_id": "91739c463987dff26d2f3e2d9ae1cb9b3531ae7012e6d64496722700b9d3d9f0",
+      "seed": 23006,
+      "status": "complete",
+      "tape_hash": "656030759979546588ddcf1803d57d993f189b80ca8a04d81d55de6d32ab7b15"
+    },
+    {
+      "arm": "B",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 315.9338919925512,
+        "completed": 938,
+        "completion_fraction": 0.8733705772811918,
+        "scored_arrivals": 1074,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 315.73396226415093,
+            "completed": 485,
+            "completion_fraction": 0.9150943396226415,
+            "scored_arrivals": 530
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 297.2819843342036,
+            "completed": 367,
+            "completion_fraction": 0.95822454308094,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 318.3037037037037,
+            "completed": 230,
+            "completion_fraction": 0.8518518518518519,
+            "scored_arrivals": 270
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 314.6360708534622,
+            "completed": 550,
+            "completion_fraction": 0.8856682769726248,
+            "scored_arrivals": 621
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 316.8415300546448,
+            "completed": 158,
+            "completion_fraction": 0.8633879781420765,
+            "scored_arrivals": 183
+          }
+        }
+      },
+      "run_id": "bf3e66d5f38a316a414cc697b549b2b98c04bb89222b465bc6d76d6789b55483",
+      "seed": 23006,
+      "status": "complete",
+      "tape_hash": "4ea695078604576d40dcb97b08de22bde87f9c8406fb11ebe0c79cdf7afaa1a3"
+    },
+    {
+      "arm": "A",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 304.3808193668529,
+        "completed": 952,
+        "completion_fraction": 0.8864059590316573,
+        "scored_arrivals": 1074,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 294.74528301886795,
+            "completed": 495,
+            "completion_fraction": 0.9339622641509434,
+            "scored_arrivals": 530
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 276.91383812010446,
+            "completed": 364,
+            "completion_fraction": 0.9503916449086162,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 341.77407407407406,
+            "completed": 237,
+            "completion_fraction": 0.8777777777777778,
+            "scored_arrivals": 270
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 305.64573268921094,
+            "completed": 535,
+            "completion_fraction": 0.8615136876006442,
+            "scored_arrivals": 621
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 244.91803278688525,
+            "completed": 180,
+            "completion_fraction": 0.9836065573770492,
+            "scored_arrivals": 183
+          }
+        }
+      },
+      "run_id": "776e7b20cf4b584f0a135b3b3df20f3f7b70b64c031a37e57c7d11850fb1425a",
+      "seed": 23006,
+      "status": "complete",
+      "tape_hash": "4ea695078604576d40dcb97b08de22bde87f9c8406fb11ebe0c79cdf7afaa1a3"
+    },
+    {
+      "arm": "F90",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 303.0558659217877,
+        "completed": 945,
+        "completion_fraction": 0.8798882681564246,
+        "scored_arrivals": 1074,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 300.3924528301887,
+            "completed": 485,
+            "completion_fraction": 0.9150943396226415,
+            "scored_arrivals": 530
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 294.4177545691906,
+            "completed": 353,
+            "completion_fraction": 0.9216710182767625,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 320.462962962963,
+            "completed": 231,
+            "completion_fraction": 0.8555555555555555,
+            "scored_arrivals": 270
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 307.6940418679549,
+            "completed": 538,
+            "completion_fraction": 0.8663446054750402,
+            "scored_arrivals": 621
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 261.6338797814208,
+            "completed": 176,
+            "completion_fraction": 0.9617486338797814,
+            "scored_arrivals": 183
+          }
+        }
+      },
+      "run_id": "c5c584d7b9b1e1beb674e39f133a38c28c4c7707552bb9459ea5bed850188bec",
+      "seed": 23006,
+      "status": "complete",
+      "tape_hash": "4ea695078604576d40dcb97b08de22bde87f9c8406fb11ebe0c79cdf7afaa1a3"
+    },
+    {
+      "arm": "FR",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-2e2ee4585b8025aee9da90b451dcc86e8c3e495d816df8ecb86c68ac19fe9e6a",
+      "metrics": {
+        "capped_all_request_wait_seconds": 302.3119180633147,
+        "completed": 945,
+        "completion_fraction": 0.8798882681564246,
+        "scored_arrivals": 1074,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 296.3698113207547,
+            "completed": 493,
+            "completion_fraction": 0.930188679245283,
+            "scored_arrivals": 530
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 280.3133159268929,
+            "completed": 363,
+            "completion_fraction": 0.9477806788511749,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 328.6962962962963,
+            "completed": 221,
+            "completion_fraction": 0.8185185185185185,
+            "scored_arrivals": 270
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 303.93075684380034,
+            "completed": 549,
+            "completion_fraction": 0.8840579710144928,
+            "scored_arrivals": 621
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 257.89071038251365,
+            "completed": 175,
+            "completion_fraction": 0.9562841530054644,
+            "scored_arrivals": 183
+          }
+        }
+      },
+      "run_id": "7b5b750b0282d028d4d85eec6f563eafc59a4eb31824f8eb0c0f8754d5205638",
+      "seed": 23006,
+      "status": "complete",
+      "tape_hash": "4ea695078604576d40dcb97b08de22bde87f9c8406fb11ebe0c79cdf7afaa1a3"
+    },
+    {
+      "arm": "B",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 406.3012160898036,
+        "completed": 774,
+        "completion_fraction": 0.7240411599625819,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 406.21992481203006,
+            "completed": 404,
+            "completion_fraction": 0.7593984962406015,
+            "scored_arrivals": 532
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 380.3376623376623,
+            "completed": 326,
+            "completion_fraction": 0.8467532467532467,
+            "scored_arrivals": 385
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 423.1830357142857,
+            "completed": 151,
+            "completion_fraction": 0.6741071428571429,
+            "scored_arrivals": 224
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 402.6042944785276,
+            "completed": 480,
+            "completion_fraction": 0.7361963190184049,
+            "scored_arrivals": 652
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 399.1968911917098,
+            "completed": 143,
+            "completion_fraction": 0.7409326424870466,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "1eef815f1a9983d1d97d6837f1a5d10d5c3146dcf426faadd758baf68dae5412",
+      "seed": 23007,
+      "status": "complete",
+      "tape_hash": "c206b4bfa2671e6a2cbf8eb33ac5eca024cca1eba397b0566163e7744cefe02f"
+    },
+    {
+      "arm": "A",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 378.6398503274088,
+        "completed": 803,
+        "completion_fraction": 0.7511693171188026,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 357.27443609022555,
+            "completed": 439,
+            "completion_fraction": 0.825187969924812,
+            "scored_arrivals": 532
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 346.0779220779221,
+            "completed": 323,
+            "completion_fraction": 0.8389610389610389,
+            "scored_arrivals": 385
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 417.97767857142856,
+            "completed": 168,
+            "completion_fraction": 0.75,
+            "scored_arrivals": 224
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 393.80981595092027,
+            "completed": 448,
+            "completion_fraction": 0.6871165644171779,
+            "scored_arrivals": 652
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 281.7357512953368,
+            "completed": 187,
+            "completion_fraction": 0.9689119170984456,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "6bef78d0a8113f90de2255f546cc0e5f1dd8e6d89a7f159db95afb2a497cb60f",
+      "seed": 23007,
+      "status": "complete",
+      "tape_hash": "c206b4bfa2671e6a2cbf8eb33ac5eca024cca1eba397b0566163e7744cefe02f"
+    },
+    {
+      "arm": "F90",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 384.74087932647336,
+        "completed": 763,
+        "completion_fraction": 0.7137511693171188,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 340.6484962406015,
+            "completed": 450,
+            "completion_fraction": 0.8458646616541353,
+            "scored_arrivals": 532
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 328.4597402597403,
+            "completed": 338,
+            "completion_fraction": 0.8779220779220779,
+            "scored_arrivals": 385
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 360.82589285714283,
+            "completed": 184,
+            "completion_fraction": 0.8214285714285714,
+            "scored_arrivals": 224
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 406.0276073619632,
+            "completed": 420,
+            "completion_fraction": 0.6441717791411042,
+            "scored_arrivals": 652
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 340.5854922279793,
+            "completed": 159,
+            "completion_fraction": 0.8238341968911918,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "1b17aa33c4427e3c416fafcd8dc7727c8b3cea3252462821924971da16baa3bb",
+      "seed": 23007,
+      "status": "complete",
+      "tape_hash": "c206b4bfa2671e6a2cbf8eb33ac5eca024cca1eba397b0566163e7744cefe02f"
+    },
+    {
+      "arm": "FR",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-ee5cabb06e46ac0488e95ca34eff5a6db52c6be52a1f4dd745a83d2ec40168ed",
+      "metrics": {
+        "capped_all_request_wait_seconds": 369.31618334892426,
+        "completed": 805,
+        "completion_fraction": 0.7530402245088869,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 350.2236842105263,
+            "completed": 444,
+            "completion_fraction": 0.8345864661654135,
+            "scored_arrivals": 532
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 345.84415584415586,
+            "completed": 325,
+            "completion_fraction": 0.8441558441558441,
+            "scored_arrivals": 385
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 403.71875,
+            "completed": 146,
+            "completion_fraction": 0.6517857142857143,
+            "scored_arrivals": 224
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 377.70245398773005,
+            "completed": 481,
+            "completion_fraction": 0.7377300613496932,
+            "scored_arrivals": 652
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 301.05699481865287,
+            "completed": 178,
+            "completion_fraction": 0.9222797927461139,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "599039cc39c97dddda83686085cc768668b73c2b3d90a927b48e73e5e26874dd",
+      "seed": 23007,
+      "status": "complete",
+      "tape_hash": "c206b4bfa2671e6a2cbf8eb33ac5eca024cca1eba397b0566163e7744cefe02f"
+    },
+    {
+      "arm": "B",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 317.9289055191768,
+        "completed": 922,
+        "completion_fraction": 0.862488306828812,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 314.9003759398496,
+            "completed": 478,
+            "completion_fraction": 0.8984962406015038,
+            "scored_arrivals": 532
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 294.0,
+            "completed": 367,
+            "completion_fraction": 0.9532467532467532,
+            "scored_arrivals": 385
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 330.49107142857144,
+            "completed": 189,
+            "completion_fraction": 0.84375,
+            "scored_arrivals": 224
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 318.4493865030675,
+            "completed": 561,
+            "completion_fraction": 0.8604294478527608,
+            "scored_arrivals": 652
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 301.59067357512953,
+            "completed": 172,
+            "completion_fraction": 0.8911917098445595,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "34cf72cd545e7df4d3f7e07e9309478b50769a3e2850ccee39ca6d5712895463",
+      "seed": 23007,
+      "status": "complete",
+      "tape_hash": "830909b79e47e8785c1e198853ff4a69edb254b41086230bf82f576330982af8"
+    },
+    {
+      "arm": "A",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 302.53975678203926,
+        "completed": 935,
+        "completion_fraction": 0.8746492048643593,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 289.01691729323306,
+            "completed": 494,
+            "completion_fraction": 0.9285714285714286,
+            "scored_arrivals": 532
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 277.93766233766235,
+            "completed": 363,
+            "completion_fraction": 0.9428571428571428,
+            "scored_arrivals": 385
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 328.0580357142857,
+            "completed": 196,
+            "completion_fraction": 0.875,
+            "scored_arrivals": 224
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 309.20552147239266,
+            "completed": 548,
+            "completion_fraction": 0.8404907975460123,
+            "scored_arrivals": 652
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 250.40414507772022,
+            "completed": 191,
+            "completion_fraction": 0.9896373056994818,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "e53f0bb3c3f8e5a6b923e5e946c65dc3fb9769aa48bcbfe84604026ed9392284",
+      "seed": 23007,
+      "status": "complete",
+      "tape_hash": "830909b79e47e8785c1e198853ff4a69edb254b41086230bf82f576330982af8"
+    },
+    {
+      "arm": "F90",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 304.4957904583723,
+        "completed": 939,
+        "completion_fraction": 0.8783910196445276,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 296.43045112781954,
+            "completed": 497,
+            "completion_fraction": 0.9342105263157895,
+            "scored_arrivals": 532
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 287.4415584415584,
+            "completed": 364,
+            "completion_fraction": 0.9454545454545454,
+            "scored_arrivals": 385
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 311.3169642857143,
+            "completed": 193,
+            "completion_fraction": 0.8616071428571429,
+            "scored_arrivals": 224
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 316.0766871165644,
+            "completed": 556,
+            "completion_fraction": 0.852760736196319,
+            "scored_arrivals": 652
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 257.45595854922277,
+            "completed": 190,
+            "completion_fraction": 0.9844559585492227,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "2d6249a1f8516d3086c433d2387373cef47ea776c10ee1c53714b2f12ca9b58f",
+      "seed": 23007,
+      "status": "complete",
+      "tape_hash": "830909b79e47e8785c1e198853ff4a69edb254b41086230bf82f576330982af8"
+    },
+    {
+      "arm": "FR",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-2e2ee4585b8025aee9da90b451dcc86e8c3e495d816df8ecb86c68ac19fe9e6a",
+      "metrics": {
+        "capped_all_request_wait_seconds": 294.7352666043031,
+        "completed": 946,
+        "completion_fraction": 0.8849391955098223,
+        "scored_arrivals": 1069,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 289.9078947368421,
+            "completed": 497,
+            "completion_fraction": 0.9342105263157895,
+            "scored_arrivals": 532
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 281.6,
+            "completed": 362,
+            "completion_fraction": 0.9402597402597402,
+            "scored_arrivals": 385
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 311.42410714285717,
+            "completed": 183,
+            "completion_fraction": 0.8169642857142857,
+            "scored_arrivals": 224
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 303.3282208588957,
+            "completed": 572,
+            "completion_fraction": 0.8773006134969326,
+            "scored_arrivals": 652
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 246.33678756476684,
+            "completed": 191,
+            "completion_fraction": 0.9896373056994818,
+            "scored_arrivals": 193
+          }
+        }
+      },
+      "run_id": "0a9d992e27ddae9130ed4d7a508d521b64c2dae8ce7612f03bbcd1eba44c16bc",
+      "seed": 23007,
+      "status": "complete",
+      "tape_hash": "830909b79e47e8785c1e198853ff4a69edb254b41086230bf82f576330982af8"
+    },
+    {
+      "arm": "B",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 393.46204933586336,
+        "completed": 774,
+        "completion_fraction": 0.7343453510436433,
+        "scored_arrivals": 1054,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 388.6537717601547,
+            "completed": 405,
+            "completion_fraction": 0.7833655705996132,
+            "scored_arrivals": 517
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 363.0391644908616,
+            "completed": 332,
+            "completion_fraction": 0.8668407310704961,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 421.69868995633186,
+            "completed": 151,
+            "completion_fraction": 0.6593886462882096,
+            "scored_arrivals": 229
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 387.6951788491446,
+            "completed": 475,
+            "completion_fraction": 0.7387247278382582,
+            "scored_arrivals": 643
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 378.3076923076923,
+            "completed": 148,
+            "completion_fraction": 0.8131868131868132,
+            "scored_arrivals": 182
+          }
+        }
+      },
+      "run_id": "5fd616d7086fd8263e62be139c4baae54db05968dffe2446a6c3006cade97cf8",
+      "seed": 23008,
+      "status": "complete",
+      "tape_hash": "2a22e3fe2e8b4c8a9092830dffee30dff1cb1f0217dfbba9b1e72250ed3736ad"
+    },
+    {
+      "arm": "A",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 374.50189753320683,
+        "completed": 799,
+        "completion_fraction": 0.7580645161290323,
+        "scored_arrivals": 1054,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 345.38104448742746,
+            "completed": 442,
+            "completion_fraction": 0.8549323017408124,
+            "scored_arrivals": 517
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 336.40992167101825,
+            "completed": 336,
+            "completion_fraction": 0.8772845953002611,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 427.825327510917,
+            "completed": 171,
+            "completion_fraction": 0.7467248908296943,
+            "scored_arrivals": 229
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 383.65163297045103,
+            "completed": 448,
+            "completion_fraction": 0.6967340590979783,
+            "scored_arrivals": 643
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 275.0824175824176,
+            "completed": 180,
+            "completion_fraction": 0.989010989010989,
+            "scored_arrivals": 182
+          }
+        }
+      },
+      "run_id": "cb69f8f14d4ddbcbb6ac79a460a660563b9f741ca0156bf22a5c366a810bf964",
+      "seed": 23008,
+      "status": "complete",
+      "tape_hash": "2a22e3fe2e8b4c8a9092830dffee30dff1cb1f0217dfbba9b1e72250ed3736ad"
+    },
+    {
+      "arm": "F90",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 379.36337760910817,
+        "completed": 771,
+        "completion_fraction": 0.7314990512333965,
+        "scored_arrivals": 1054,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 340.0696324951644,
+            "completed": 441,
+            "completion_fraction": 0.8529980657640233,
+            "scored_arrivals": 517
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 332.08877284595303,
+            "completed": 338,
+            "completion_fraction": 0.8825065274151436,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 356.67248908296943,
+            "completed": 182,
+            "completion_fraction": 0.7947598253275109,
+            "scored_arrivals": 229
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 405.24105754276826,
+            "completed": 423,
+            "completion_fraction": 0.6578538102643857,
+            "scored_arrivals": 643
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 316.489010989011,
+            "completed": 166,
+            "completion_fraction": 0.9120879120879121,
+            "scored_arrivals": 182
+          }
+        }
+      },
+      "run_id": "bf5f53feadcb2049b65b95cb371cd65052875822c3692804a6e63af4a16936e0",
+      "seed": 23008,
+      "status": "complete",
+      "tape_hash": "2a22e3fe2e8b4c8a9092830dffee30dff1cb1f0217dfbba9b1e72250ed3736ad"
+    },
+    {
+      "arm": "FR",
+      "fleet": 30,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-ee5cabb06e46ac0488e95ca34eff5a6db52c6be52a1f4dd745a83d2ec40168ed",
+      "metrics": {
+        "capped_all_request_wait_seconds": 369.404174573055,
+        "completed": 792,
+        "completion_fraction": 0.7514231499051234,
+        "scored_arrivals": 1054,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 343.49709864603483,
+            "completed": 437,
+            "completion_fraction": 0.8452611218568665,
+            "scored_arrivals": 517
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 328.78851174934726,
+            "completed": 339,
+            "completion_fraction": 0.8851174934725848,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 411.4061135371179,
+            "completed": 148,
+            "completion_fraction": 0.6462882096069869,
+            "scored_arrivals": 229
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 375.67029548989115,
+            "completed": 476,
+            "completion_fraction": 0.7402799377916018,
+            "scored_arrivals": 643
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 294.4175824175824,
+            "completed": 168,
+            "completion_fraction": 0.9230769230769231,
+            "scored_arrivals": 182
+          }
+        }
+      },
+      "run_id": "373943927c99b6d92a0f9a8a1aa4aa37fd1266f22158ad3a2cc1b82ebc658320",
+      "seed": 23008,
+      "status": "complete",
+      "tape_hash": "2a22e3fe2e8b4c8a9092830dffee30dff1cb1f0217dfbba9b1e72250ed3736ad"
+    },
+    {
+      "arm": "B",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0-value-duration",
+      "metrics": {
+        "capped_all_request_wait_seconds": 316.0066413662239,
+        "completed": 926,
+        "completion_fraction": 0.8785578747628083,
+        "scored_arrivals": 1054,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 313.6595744680851,
+            "completed": 466,
+            "completion_fraction": 0.9013539651837524,
+            "scored_arrivals": 517
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 285.8668407310705,
+            "completed": 369,
+            "completion_fraction": 0.9634464751958225,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 341.65502183406113,
+            "completed": 191,
+            "completion_fraction": 0.834061135371179,
+            "scored_arrivals": 229
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 314.8398133748056,
+            "completed": 570,
+            "completion_fraction": 0.8864696734059098,
+            "scored_arrivals": 643
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 287.85714285714283,
+            "completed": 165,
+            "completion_fraction": 0.9065934065934066,
+            "scored_arrivals": 182
+          }
+        }
+      },
+      "run_id": "289a3d7210d0cdd7a6fc284b80362f7de32cd265eab112db3df5d3ad56b66fb6",
+      "seed": 23008,
+      "status": "complete",
+      "tape_hash": "90e551d13a2fcde184441ed04eba42885f749f16bc447a766d66e7ac6b3c2693"
+    },
+    {
+      "arm": "A",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.2-value-duration-long-0.1-over-900",
+      "metrics": {
+        "capped_all_request_wait_seconds": 303.803605313093,
+        "completed": 938,
+        "completion_fraction": 0.889943074003795,
+        "scored_arrivals": 1054,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 289.29787234042556,
+            "completed": 481,
+            "completion_fraction": 0.9303675048355899,
+            "scored_arrivals": 517
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 271.8120104438642,
+            "completed": 367,
+            "completion_fraction": 0.95822454308094,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 336.63318777292574,
+            "completed": 200,
+            "completion_fraction": 0.8733624454148472,
+            "scored_arrivals": 229
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 309.79471228615864,
+            "completed": 558,
+            "completion_fraction": 0.8678071539657853,
+            "scored_arrivals": 643
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 241.32967032967034,
+            "completed": 180,
+            "completion_fraction": 0.989010989010989,
+            "scored_arrivals": 182
+          }
+        }
+      },
+      "run_id": "532c09d8fb6c70fff7bcbef4c294e492c71e4c374a8fde5127116eb9110b12a3",
+      "seed": 23008,
+      "status": "complete",
+      "tape_hash": "90e551d13a2fcde184441ed04eba42885f749f16bc447a766d66e7ac6b3c2693"
+    },
+    {
+      "arm": "F90",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1",
+      "metrics": {
+        "capped_all_request_wait_seconds": 302.20588235294116,
+        "completed": 930,
+        "completion_fraction": 0.8823529411764706,
+        "scored_arrivals": 1054,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 286.6537717601547,
+            "completed": 481,
+            "completion_fraction": 0.9303675048355899,
+            "scored_arrivals": 517
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 272.97389033942557,
+            "completed": 363,
+            "completion_fraction": 0.9477806788511749,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 327.589519650655,
+            "completed": 196,
+            "completion_fraction": 0.8558951965065502,
+            "scored_arrivals": 229
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 306.7791601866252,
+            "completed": 560,
+            "completion_fraction": 0.8709175738724728,
+            "scored_arrivals": 643
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 254.1098901098901,
+            "completed": 174,
+            "completion_fraction": 0.9560439560439561,
+            "scored_arrivals": 182
+          }
+        }
+      },
+      "run_id": "7751a64ec61857ab5bf42fc26b12b322707a7b70a2a2fa596dbf7f3cec2a8df5",
+      "seed": 23008,
+      "status": "complete",
+      "tape_hash": "90e551d13a2fcde184441ed04eba42885f749f16bc447a766d66e7ac6b3c2693"
+    },
+    {
+      "arm": "FR",
+      "fleet": 40,
+      "method_id": "fixed-5-forecast-weight-0-age-0-future-0.1-value-duration-deficit-0.5-1-targets-2e2ee4585b8025aee9da90b451dcc86e8c3e495d816df8ecb86c68ac19fe9e6a",
+      "metrics": {
+        "capped_all_request_wait_seconds": 303.623339658444,
+        "completed": 935,
+        "completion_fraction": 0.8870967741935484,
+        "scored_arrivals": 1054,
+        "strata": {
+          "all_neighborhood": {
+            "capped_all_request_wait_seconds": 288.0928433268859,
+            "completed": 488,
+            "completion_fraction": 0.9439071566731141,
+            "scored_arrivals": 517
+          },
+          "background_neighborhood": {
+            "capped_all_request_wait_seconds": 281.28720626631855,
+            "completed": 365,
+            "completion_fraction": 0.9530026109660574,
+            "scored_arrivals": 383
+          },
+          "passenger_duration:long>900": {
+            "capped_all_request_wait_seconds": 335.4366812227074,
+            "completed": 187,
+            "completion_fraction": 0.8165938864628821,
+            "scored_arrivals": 229
+          },
+          "passenger_duration:medium301-900": {
+            "capped_all_request_wait_seconds": 303.5381026438569,
+            "completed": 573,
+            "completion_fraction": 0.8911353032659409,
+            "scored_arrivals": 643
+          },
+          "passenger_duration:short<=300": {
+            "capped_all_request_wait_seconds": 263.8956043956044,
+            "completed": 175,
+            "completion_fraction": 0.9615384615384616,
+            "scored_arrivals": 182
+          }
+        }
+      },
+      "run_id": "906c1fa9225f787934f5353145b5de8dad5988be82e1530b9bfbc673b16da24b",
+      "seed": 23008,
+      "status": "complete",
+      "tape_hash": "90e551d13a2fcde184441ed04eba42885f749f16bc447a766d66e7ac6b3c2693"
+    }
+  ],
+  "stage": "pilot",
+  "status": "complete",
+  "target_hash": "1f591b7fd44af2247f15990fe9add38aa8ecc2cfc8a0833db726a0ed06d32bc6"
+}

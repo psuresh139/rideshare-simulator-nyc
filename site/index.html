@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One city, two apps</title>
+<meta name="claude:search" content="An interactive case study of a simulated Manhattan ride-hailing market. Play an evening of real trip requests on a street map laid on its side, switch between two separate apps and one shared pool of cars, open any missed ride to see the matching graph that explains it, and read what was built and what is still open. White page, blue and red inks that overlap to black.">
+<link rel="stylesheet" href="src/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#evening"><svg viewBox="0 0 34 22" aria-hidden="true"><circle class="a" cx="11" cy="11" r="11"/><circle class="b" cx="23" cy="11" r="11"/></svg>One city, two apps</a>
+  <nav aria-label="Sections"><a href="#missed">Missed rides</a><a href="#one">Drivers</a><a href="#real">What is real</a><a href="#built">What was built</a><a href="#status">Status</a></nav>
+</header>
+
+<main>
+<section id="evening" class="wide">
+  <div class="lead">
+    <h1>However many cars are out, splitting them between two apps costs Manhattan rides</h1>
+    <div><p>We replayed 94 real evenings in a street-level simulator. With drivers split, 84 to 301 fewer people get a car between five and seven, out of about 31,000 who ask. The gap depends on how many cars are out, which nobody publishes, so we tried 2,000 to 10,000. If riders give up after five minutes instead of ten, it at least doubles.</p>
+    <p>Below is 6 February 2024, five to seven, from an earlier version with 4,000 cars, where more people go without. The requests are real trips. The cars and every dispatch are simulated.</p></div>
+  </div>
+  <div class="bar">
+    <div class="seg" role="group" aria-label="Dispatch rule">
+      <button id="rule-split" aria-pressed="true">Two apps</button><button id="rule-pooled" aria-pressed="false">One pool</button>
+    </div>
+    <ul class="key" id="key"></ul>
+  </div>
+  <div class="map"><canvas id="city" role="img" aria-label="Manhattan on its side, uptown to the right, with every simulated car and missed rider"></canvas><div id="places" aria-hidden="true"></div>
+    <dl class="now" aria-live="off">
+      <div><dt>Time</dt><dd id="n-clock">17:30</dd></div>
+      <div><dt>Picked up</dt><dd id="n-served">0</dd></div>
+      <div><dt>Waiting</dt><dd id="n-wait">0</dd></div>
+      <div><dt>Never got a car</dt><dd id="n-miss">0</dd></div>
+    </dl>
+  </div>
+  <div class="time">
+    <button id="play" class="round" aria-label="Play"><svg viewBox="0 0 20 20" aria-hidden="true"><path id="play-icon" d="M5 3l12 7-12 7z"/></svg></button>
+    <div class="track"><svg id="curve" aria-hidden="true"></svg><input id="scrub" type="range" min="3600" max="11400" step="10" value="5400" aria-label="Time of evening"></div>
+  </div>
+  <p id="outcome" class="outcome" aria-live="polite"></p>
+</section>
+
+<section id="missed">
+  <div class="split">
+    <div class="say">
+      <h2>Every missed ride comes with a proof</h2>
+      <p>Every ten seconds the simulator picks the assignment that serves the most riders, then the one with the shortest total pickup time. When someone is left out, the matching graph shows why: follow the cars they could reach, then the riders those cars went to, and you end up with more riders than cars. At that moment, no dispatcher could have served them all.</p>
+      <div class="cases" id="cases" role="group" aria-label="Missed riders"></div>
+      <p class="hint">Or tap any ring on the map above.</p>
+    </div>
+    <figure class="graph">
+      <figcaption><b id="g-title"></b><span id="g-sub"></span></figcaption>
+      <svg id="graph" role="img" aria-labelledby="g-title"></svg>
+      <div class="under"><div class="seg" role="group" aria-label="View"><button id="g-street" aria-pressed="false">On the street</button><button id="g-graph" aria-pressed="true">As a graph</button></div><p id="g-after"></p></div>
+    </figure>
+  </div>
+  <div class="why">
+    <h3>Why 3,161 people went without</h3>
+    <p>The state of play the first time the simulator tried to find each of them a car.</p>
+    <div class="causes" id="reasons"></div>
+  </div>
+</section>
+
+<section id="boundary">
+  <div class="split flip">
+    <figure class="graph">
+      <figcaption><b id="t-title"></b><span id="t-sub"></span></figcaption>
+      <svg id="toy" role="img" aria-labelledby="t-title"></svg>
+      <div class="under"><div class="seg" role="group" aria-label="Which links to remove"><button id="t-all" aria-pressed="false">All links</button><button id="t-random" aria-pressed="false">Cut at random</button><button id="t-app" aria-pressed="true">Cut by app</button></div><p id="t-tally"></p></div>
+    </figure>
+    <div class="say">
+      <h2>Two apps cut the wrong links</h2>
+      <p>With two apps, a rider can only be matched to cars on their own app. Fewer links means fewer rides, so that alone proves little.</p>
+      <p>The fair test is to remove the same number of links at random. Random gaps are easy to work around, because a neighbour’s car can usually swap in. An app removes the neighbour’s car as well.</p>
+      <p class="hint">Six riders and six cars, made up to show the idea. Press “Cut at random” a few times.</p>
+    </div>
+  </div>
+  <div class="versus">
+    <h3>The same test on twelve February evenings</h3>
+    <p>Extra riders left without a match, added up over 24 moments of an average evening. Cutting by app was worse on 11 of the 12.</p>
+    <div id="versus"></div>
+  </div>
+</section>
+
+<section id="sure">
+  <div class="lead two">
+    <h2 id="s-title"></h2>
+    <p id="s-lead"></p>
+  </div>
+  <div class="split flip range">
+    <figure><div class="fighead"><b>Rides lost to the split, by how many cars are out</b></div><div id="s-fleet"></div></figure>
+    <div class="say"><h3 id="s-fit-title"></h3><div id="s-fit"></div></div>
+  </div>
+  <div class="shift"><h3>Change one assumption at a time</h3><p id="s-shift-lead"></p><div class="seg" role="group" aria-label="Cars already out" id="s-size"></div><div id="s-shift"></div></div>
+</section>
+
+<section id="one">
+  <div class="lead two">
+    <h2>Ten new drivers. <span id="o-own"></span> trips. <span id="o-net"></span> more rides.</h2>
+    <p>The new drivers stay busy, but some of their riders would have got another car anyway. Count only the new drivers’ trips and you overstate what the city gained. Averages over all 61 areas and 118 evenings, with <span id="o-cars"></span> cars already out.</p>
+  </div>
+  <div class="gap" id="gap"></div>
+
+  <h3 class="step">See it happen on 6 February, with 4,000 cars out</h3>
+  <div class="map small"><canvas id="zones" role="img" aria-label="Riders who gained or lost a ride after ten cars were added"></canvas></div>
+  <div class="zone">
+    <label for="zone">Ten new cars at 17:00 in</label><select id="zone"></select>
+    <dl class="now" id="z-now"></dl>
+  </div>
+
+  <div class="tale">
+    <div class="say">
+      <h3>How one more car can mean fewer rides</h3>
+      <p>The new car reaches a rider in time for a long trip, and is then gone for most of an hour. Without it, the next car would have arrived a little later and done three short trips instead.</p>
+      <p>Dispatch only sees who is waiting now, so it takes the long trip. Someone who knew the whole evening could never lose by having a spare car, because they could leave it parked.</p>
+      <p class="fine">Scheduling has known this since 1966, when Ronald Graham showed that <a href="https://ia801900.us.archive.org/27/items/bstj45-9-1563/bstj45-9-1563_text.pdf">adding a processor can make a fixed set of jobs finish later</a>.</p>
+    </div>
+    <div id="tale"></div>
+  </div>
+
+  <div class="luck">
+    <div class="say"><h3 id="l-title"></h3><div id="l-text"></div></div>
+    <div id="luck"></div>
+  </div>
+</section>
+
+<section id="move">
+  <div class="lead two">
+    <h2 id="m-title"></h2>
+    <p id="m-lead"></p>
+  </div>
+  <div class="map small"><canvas id="moves" role="img" aria-label="Map of the value of ten cars in each area"></canvas></div>
+  <div class="zone">
+    <div class="seg" role="group" aria-label="Cars already out" id="m-size"></div>
+    <label for="m-from">Move ten from</label><select id="m-from"></select><label for="m-to">to</label><select id="m-to"></select>
+  </div>
+  <div class="sum" id="m-sum" aria-live="polite"></div>
+  <p class="fine" id="m-fine"></p>
+  <div class="shift">
+    <h3>What if drivers got new orders all evening?</h3>
+    <p>Eight Fridays in September and October 2024, 17:00 to 21:00, with 7,000 cars at the start. Each plan is compared with free drivers staying where their last trip ended.</p>
+    <div id="steer">
+      <div><span></span><span>Seconds saved per request</span><span>Hours driven empty, per evening</span></div>
+      <div><strong>One plan at 17:00</strong><div class="v"><i style="--w:0.196"></i><b>2.7</b></div><div class="v e"><i style="--w:0.124"></i><b>92</b></div></div>
+      <div><strong>New GPU plan every 10 minutes</strong><div class="v"><i style="--w:0.796"></i><b>11.0</b></div><div class="v e"><i style="--w:0.379"></i><b>281</b></div></div>
+      <div><strong>Simple rule every 10 minutes</strong><div class="v"><i style="--w:1.000"></i><b>13.8</b></div><div class="v e"><i style="--w:1.000"></i><b>742</b></div></div>
+    </div>
+    <div class="cols" id="steer-say">
+      <div><h4>Planning again helps</h4><p>One plan at 17:00 goes stale. New orders every ten minutes saved about four times as much waiting.</p></div>
+      <div><h4>Simulating the future did not beat a simple rule</h4><p>The GPU tried 64 possible futures before each round of orders. The simple rule sends free cars straight to where they are short. It saved riders more on seven of the eight Fridays, but drove 2.6 times as many empty hours.</p></div>
+      <div><h4>The GPU plan failed its test</h4><p>It had to pass three checks and passed two. Its forecast range for free cars was too wide: it held the true number 90.13% of the time, and the limit set in advance was 90%.</p></div>
+    </div>
+    <p class="fine">The number of cars matters here too. On six earlier Fridays the GPU plan saved 0.1, 11.1 and 30.7 seconds with 5,000, 7,000 and 10,000 cars, for 1, 269 and 847 empty hours. The simple rule saved 2.5, 16.8 and 35.3 seconds, for 265, 780 and 1,186. Real drivers already look for riders, so real savings would probably be smaller. The map of where to send cars had already been tested on weekdays in the same months.</p>
+  </div>
+</section>
+
+<section id="edge">
+  <div class="lead two">
+    <h2 id="e-title"></h2>
+    <p>Every trip here is on record: 118 evenings, 17:00 to 19:00. Each dot is ten trips. The gap between out and in is cars that have to come home empty, or not come home at all.</p>
+  </div>
+  <div class="edge"><canvas id="edge-map" role="img" aria-label="Trips leaving and entering Manhattan at each gate"></canvas><div id="edge-names"></div></div>
+  <ul class="key"><li><i class="dot" style="--c:var(--ink)"></i>Leaving with a rider</li><li><i class="dot" style="--c:var(--blue)"></i>Arriving with a rider</li></ul>
+  <div class="gates" id="gates"></div>
+</section>
+
+<section id="habits">
+  <div class="split">
+    <div class="say">
+      <h2>It is not how long the trip is. It is where it ends.</h2>
+      <p>Drivers often say they prefer short trips. Per minute with someone in the car, trips under ten minutes do pay best. But count the drive to the rider, and how often a car comes back with nobody in it, and every length pays about the same.</p>
+      <p>The destination matters more. LaGuardia and JFK have riders waiting to come back. Newark has none on record.</p>
+      <p class="fine" id="p-fine"></p>
+    </div>
+    <figure><div class="fighead"><b>Driver pay per minute, by length of trip</b></div><div id="pay"></div></figure>
+  </div>
+  <div class="trips"><h3>There and back, pay per minute</h3><div id="ends"></div></div>
+  <div class="refuse">
+    <div class="say"><h3 id="r-title"></h3><p id="r-text"></p>
+      <label for="r-share">Drivers who refuse trips over 20 minutes <b id="r-val"></b></label><input id="r-share" type="range" min="0" max="4" step="1" value="2">
+      <div class="seg" role="group" aria-label="Drivers on both apps"><button id="r-0" aria-pressed="true">One app each</button><button id="r-5" aria-pressed="false">Half on both apps</button></div>
+      <div class="seg" role="group" aria-label="Cars already out" id="r-size"></div></div>
+    <div id="refuse"></div>
+  </div>
+</section>
+
+<section id="model" class="model">
+  <picture><source media="(prefers-color-scheme:dark)" srcset="img/city-dark.jpg"><img src="img/city.jpg" width="2000" height="1000" alt="A pale 3D model of Manhattan from the harbour, with simulated cars moving along its streets"></picture>
+  <div class="lead two"><h2>Then walk into it</h2><div><p>The same evening in 3D. Fly from the harbour to one corner, follow a car, or drag a divider to run both rules side by side.</p><a class="go" href="city.html">Open the 3D city</a></div></div>
+</section>
+
+<section id="real">
+  <div class="lead two"><h2>What is real and what is simulated</h2><p>The people and their trips are real. The cars that come for them are not. Every result here is an answer to “what if”, never a measurement of Uber or Lyft.</p></div>
+  <div class="ledger" id="ledger"></div>
+</section>
+
+<section id="built" class="field">
+  <h2>What was built</h2>
+  <p class="intro">Ten pieces of engineering, strongest first. Each one has an outside check behind it.</p>
+  <ol class="work" id="work"></ol>
+</section>
+
+<section id="status">
+  <div class="lead two"><h2>Where it stands</h2><p>Ten predictions, each written down before its result was seen. Nine held and one came out backwards. Those from the 118-evening study were judged with 10,000 cars, then repeated with 7,000 and 5,000. Two of them, both about moving drivers, did not hold at 5,000. Two separate GPU tests, on where to send free cars, each missed a mark set in advance.</p></div>
+  <div class="tests" id="tests"></div>
+  <div class="cols">
+    <div><h3>Finished</h3><ul id="done"></ul></div>
+    <div><h3>Next</h3><ul id="part"></ul></div>
+    <div><h3>Later</h3><ul id="open"></ul></div>
+  </div>
+  <div class="cols limits">
+    <h3>What this cannot tell you</h3>
+    <p>How Uber or Lyft actually performed. The records hold completed trips only. People who gave up, idle cars and driver choices are not in them, so the simulator supplies those.</p>
+    <p>How many cars were really out. Recorded waits, the city’s figure for busy drivers and the fact that everyone on record got a trip each point to a different number. The answer changes a lot between them, so results are shown for several sizes.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Trips: <a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">NYC Taxi and Limousine Commission</a>, high-volume records, September 2023 to October 2024. Streets: <a href="https://data.cityofnewyork.us/City-Government/NYC-Street-Centerline-CSCL-/inkn-q76z">NYC centerlines</a>. Not affiliated with Uber or Lyft. Colours stand for two access rules, not for the companies.</p>
+</footer>
+<script src="src/data.js"></script>
+<script src="src/world.js"></script>
+<script src="src/island.js"></script>
+<script src="data/moves.js"></script>
+<script src="data/gates.js"></script>
+<script src="src/content.js"></script>
+<script src="src/lessons.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

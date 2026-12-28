@@ -1,0 +1,16 @@
+# One-time later-Friday evaluation
+
+28 December 2026, 03:35 box time. Written before opening any later-month inputs. The 23-Friday fit pass is known. No later-month data may be opened until review and explicit release.
+
+Use the same calendar exclusions as the fit test. First report the nine May and June 2024 Fridays separately. Only after that report exists, run the eight September and October 2024 Fridays once for judgment. Both sets use the same code and rules. No pooling, fitting to either set, changes between sets, replacement dates or repeat selection. March and April 2024 remain forbidden even with a release.
+
+Reuse POLICY_PROTOCOL.md in full with the following changes only.
+
+- Use all 23 fit Fridays for forecasting every later date. Fit returns, destination and remaining-time draws, demand, shortage, speed scenarios and weights never learn from either later set. Map 13456, 7,000 starting cars, four actions, 64 common futures, 48 wins, exact execution, 100% and paired 50% acceptance remain fixed. Conditioning the replay on the observed evening's app mix, monthly Friday street speeds and recorded trip stream is unchanged. Those monthly speeds are used only for the outside world. Dispatch sees a known release for its own empty drive.
+- Apply the original three requirements separately within each set. For the single September–October judgment require at least 25% narrowing with 70–90% coverage at 17:00 and 18:40, at least 20% less misplacement against Stay, and at least two seconds saved against each baseline with positive fifth percentiles and early service loss at most 0.10 percentage points. Same 20,000 paired week draws and seed. May–June has no veto and cannot alter the rule. Report uncertainty, zero-idle dates and empty hours as before.
+- Add the full-acceptance A1 rival using all 23 fit speed tables. Report rival minus GPU re-planning, paired by Friday, in seconds per request, rider-hours, empty hours and early service, with the same 20,000 week draws. Futures help riders only if the fifth percentile in seconds is above zero. The rival is better for riders only if the 95th percentile is below zero. Otherwise the comparison is unresolved. Report empty hours for both beside it. This does not affect the pass decision.
+- Check each month's extract hash, late demand and inbound coverage. Refuse incomplete results. Carry out one exact replay path per policy per date with the original common randomness. Save per-date checkpoints and stage reports atomically. Resume only with identical inputs and code.
+
+The release file is judge/GO under the experiment directory. It must contain exactly the approved SHA-256 from python code/judge.py hash. This binds the sources, compiled libraries, protocols and original fit freeze. The May–June report must match that same hash and its per-date files before any September–October observation is read. No code creates a real release file. The earlier fit-only readers stay closed to every later month.
+
+28 December 2026, 03:45 box time. Applied the independent review before opening any later Friday. The two sets now require separate commands, environment overrides are refused, and the approval hash includes env.sh.

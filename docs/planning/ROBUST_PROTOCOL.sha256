@@ -1,0 +1,16 @@
+5e1f72d8a74ddebf44028d040f88d0a07242b5118221dcb4de424d46a51feef7  docs/planning/ROBUST_PROTOCOL.md
+4d6e90bdb0b7b11db535c5498996e4bf1308a5e51993a2c1eb088e580cced0ab  src/manhattan_matching/gates/robust.py
+
+# With the fitted-size addition, before the draws were run
+122f040f1004cfd9fd90bb9eeb0a26645867b7f7ad6f9bb93bbc59217071ca81  docs/planning/ROBUST_PROTOCOL.md
+eede8b0c3d7705eea22f16c8354f9112721a811578d64bd39f5c0ebad6eafd63  src/manhattan_matching/gates/robust.py
+# Time corrected from 00:45 to 00:35
+8e1ce2ec3b49167063165d04556a0c4089a093c7bd6b82e70258db3a44236e92  docs/planning/ROBUST_PROTOCOL.md
+
+# After the draws at 5,000 to 10,000, before the limits, starts or smaller sizes
+a62559288496d2390825e0605c0337f052b5ff8ecb975811639fd67ebc7a7342  docs/planning/ROBUST_PROTOCOL.md
+46a743ba0b74684668ae4dc319f5659fc676773c7c4ff62ccc75a456e9f53cc2  src/manhattan_matching/gates/robust.py
+# With results
+f9ff52e43fa0399f6e76063d725186c447bfbd33b1725cc2f5ea2c740a93a8a1  docs/planning/ROBUST_PROTOCOL.md
+# One rounding corrected
+bfc80d1db94d8941f1cba6798d4a99d2485106e9164f082989f640fd6767ff89  docs/planning/ROBUST_PROTOCOL.md

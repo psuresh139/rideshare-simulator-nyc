@@ -1,0 +1,41 @@
+{
+ "tag": "52013c74859838379d76fa75",
+ "rows": [
+  {
+   "date": "2023-09-01",
+   "time": "1800",
+   "movers": [
+    0,
+    187,
+    373,
+    746
+   ],
+   "fast_equals_study": true,
+   "zero_equals_untouched": true
+  },
+  {
+   "date": "2023-09-08",
+   "time": "1800",
+   "movers": [
+    0,
+    43,
+    85,
+    170
+   ],
+   "fast_equals_study": true,
+   "zero_equals_untouched": true
+  },
+  {
+   "date": "2023-09-15",
+   "time": "1800",
+   "movers": [
+    0,
+    78,
+    156,
+    311
+   ],
+   "fast_equals_study": true,
+   "zero_equals_untouched": true
+  }
+ ]
+}

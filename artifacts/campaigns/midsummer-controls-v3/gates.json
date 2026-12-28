@@ -1,0 +1,423 @@
+{
+  "learned_value": {
+    "action": "Defer training; retain duration/static/full controls and report where full has or lacks incremental benefit.",
+    "comparisons": [
+      {
+        "comparator": "duration",
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": 2.8989783368837356,
+            "mean": 5.43008745207562,
+            "n": 20,
+            "standard_error": 1.2093072269575138,
+            "upper": 7.961196567267504
+          },
+          "completion_fraction": {
+            "lower": -0.009623659323892985,
+            "mean": -0.00691274812487983,
+            "n": 20,
+            "standard_error": 0.001295212634228191,
+            "upper": -0.0042018369258666755
+          }
+        },
+        "fleet": 30,
+        "qualified": false
+      },
+      {
+        "comparator": "static",
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -2.0478662874046702,
+            "mean": 0.22228935112155454,
+            "n": 20,
+            "standard_error": 1.084629502343675,
+            "upper": 2.492444989647779
+          },
+          "completion_fraction": {
+            "lower": -0.003559104272596609,
+            "mean": -0.0004891816519927095,
+            "n": 20,
+            "standard_error": 0.001466740247986188,
+            "upper": 0.00258074096861119
+          }
+        },
+        "fleet": 30,
+        "qualified": false
+      },
+      {
+        "comparator": "duration",
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": 2.4502593459534374,
+            "mean": 4.153208645129584,
+            "n": 20,
+            "standard_error": 0.8136310213871691,
+            "upper": 5.85615794430573
+          },
+          "completion_fraction": {
+            "lower": -0.005030139331129708,
+            "mean": -0.0022724693142175565,
+            "n": 20,
+            "standard_error": 0.0013175529498115283,
+            "upper": 0.0004852007026945955
+          }
+        },
+        "fleet": 40,
+        "qualified": false
+      },
+      {
+        "comparator": "static",
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -4.169820613834643,
+            "mean": -2.2521435744677176,
+            "n": 20,
+            "standard_error": 0.9162231247786812,
+            "upper": -0.3344665351007925
+          },
+          "completion_fraction": {
+            "lower": -0.0014024558790372164,
+            "mean": 0.0015302587153819991,
+            "n": 20,
+            "standard_error": 0.0014011853271549163,
+            "upper": 0.0044629733098012145
+          }
+        },
+        "fleet": 40,
+        "qualified": true
+      }
+    ],
+    "status": "closed_incremental_value_unestablished"
+  },
+  "selection": {
+    "base": "mean",
+    "base_ranking": [
+      {
+        "adaptive_index": 0,
+        "anticipation_weight": 0.0,
+        "continuation_mode": "full",
+        "fixed_seconds": 5,
+        "risk_penalty": null,
+        "scoring": "mean",
+        "timing": "adaptive",
+        "urgency_weight": 0
+      },
+      {
+        "adaptive_index": 0,
+        "anticipation_weight": 0.0,
+        "continuation_mode": "full",
+        "fixed_seconds": 5,
+        "risk_penalty": null,
+        "scoring": "urgency",
+        "timing": "adaptive",
+        "urgency_weight": 0.3
+      }
+    ],
+    "basis": "Development episodes only, pooled equally across fleets; confirmation and transfer remain unopened.",
+    "frozen_utc": "2026-10-15T04:07:08.693474+00:00",
+    "mode": "duration",
+    "mode_ranking": [
+      {
+        "adaptive_index": 0,
+        "anticipation_weight": 0.2,
+        "continuation_mode": "duration",
+        "fixed_seconds": 5,
+        "risk_penalty": 0,
+        "scoring": "forecast",
+        "timing": "adaptive",
+        "urgency_weight": 0
+      },
+      {
+        "adaptive_index": 0,
+        "anticipation_weight": 0.2,
+        "continuation_mode": "full",
+        "fixed_seconds": 5,
+        "risk_penalty": 0,
+        "scoring": "forecast",
+        "timing": "adaptive",
+        "urgency_weight": 0
+      },
+      {
+        "adaptive_index": 0,
+        "anticipation_weight": 0.2,
+        "continuation_mode": "static",
+        "fixed_seconds": 5,
+        "risk_penalty": 0,
+        "scoring": "forecast",
+        "timing": "adaptive",
+        "urgency_weight": 0
+      }
+    ]
+  },
+  "transfer": {
+    "comparisons": [
+      {
+        "cv": 0.25,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -40.046772003034405,
+            "mean": -36.80716226320136,
+            "n": 20,
+            "standard_error": 1.5478129517956591,
+            "upper": -33.56755252336832
+          },
+          "completion_fraction": {
+            "lower": 0.03434291289814401,
+            "mean": 0.03973139175060407,
+            "n": 20,
+            "standard_error": 0.0025744944694309157,
+            "upper": 0.04511987060306413
+          }
+        },
+        "fleet": 30,
+        "qualified": true,
+        "timing": "fixed"
+      },
+      {
+        "cv": 0.25,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -38.73873955269665,
+            "mean": -35.14746048205345,
+            "n": 20,
+            "standard_error": 1.715832679074703,
+            "upper": -31.556181411410243
+          },
+          "completion_fraction": {
+            "lower": 0.0353623311183386,
+            "mean": 0.03997723633599029,
+            "n": 20,
+            "standard_error": 0.0022048983182643414,
+            "upper": 0.04459214155364198
+          }
+        },
+        "fleet": 30,
+        "qualified": true,
+        "timing": "adaptive"
+      },
+      {
+        "cv": 0.25,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -38.90190517265713,
+            "mean": -36.18095776269902,
+            "n": 20,
+            "standard_error": 1.3000077109612158,
+            "upper": -33.460010352740916
+          },
+          "completion_fraction": {
+            "lower": 0.03696542984304592,
+            "mean": 0.03995434804526552,
+            "n": 20,
+            "standard_error": 0.0014280381517471673,
+            "upper": 0.04294326624748512
+          }
+        },
+        "fleet": 30,
+        "qualified": true,
+        "timing": "immediate"
+      },
+      {
+        "cv": 0.5,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -39.22796546149944,
+            "mean": -35.872859552845604,
+            "n": 20,
+            "standard_error": 1.6029944336221722,
+            "upper": -32.51775364419177
+          },
+          "completion_fraction": {
+            "lower": 0.03600813785687195,
+            "mean": 0.04030279081907055,
+            "n": 20,
+            "standard_error": 0.002051888965706459,
+            "upper": 0.044597443781269154
+          }
+        },
+        "fleet": 30,
+        "qualified": true,
+        "timing": "fixed"
+      },
+      {
+        "cv": 0.5,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -38.82835135228172,
+            "mean": -35.76398716884472,
+            "n": 20,
+            "standard_error": 1.4640845512419531,
+            "upper": -32.69962298540772
+          },
+          "completion_fraction": {
+            "lower": 0.036864077346124374,
+            "mean": 0.042144087224472854,
+            "n": 20,
+            "standard_error": 0.002522670423795544,
+            "upper": 0.04742409710282133
+          }
+        },
+        "fleet": 30,
+        "qualified": true,
+        "timing": "adaptive"
+      },
+      {
+        "cv": 0.5,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -38.401033087439934,
+            "mean": -34.577421310547216,
+            "n": 20,
+            "standard_error": 1.8268360408182907,
+            "upper": -30.753809533654493
+          },
+          "completion_fraction": {
+            "lower": 0.03207061401420282,
+            "mean": 0.03645583137490618,
+            "n": 20,
+            "standard_error": 0.002095158606260285,
+            "upper": 0.040841048735609536
+          }
+        },
+        "fleet": 30,
+        "qualified": true,
+        "timing": "immediate"
+      },
+      {
+        "cv": 0.25,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -18.00365342008908,
+            "mean": -15.080023743266622,
+            "n": 20,
+            "standard_error": 1.3968447570703901,
+            "upper": -12.156394066444165
+          },
+          "completion_fraction": {
+            "lower": 0.008998773832547578,
+            "mean": 0.011993764544853912,
+            "n": 20,
+            "standard_error": 0.0014309394610149424,
+            "upper": 0.014988755257160247
+          }
+        },
+        "fleet": 40,
+        "qualified": true,
+        "timing": "fixed"
+      },
+      {
+        "cv": 0.25,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -18.173635328160625,
+            "mean": -15.101449226501895,
+            "n": 20,
+            "standard_error": 1.467821688521983,
+            "upper": -12.029263124843165
+          },
+          "completion_fraction": {
+            "lower": 0.008481559195051593,
+            "mean": 0.012617454624689611,
+            "n": 20,
+            "standard_error": 0.001976038173535097,
+            "upper": 0.01675335005432763
+          }
+        },
+        "fleet": 40,
+        "qualified": true,
+        "timing": "adaptive"
+      },
+      {
+        "cv": 0.25,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -17.425028485330888,
+            "mean": -14.129877769268395,
+            "n": 20,
+            "standard_error": 1.5743491858692564,
+            "upper": -10.834727053205905
+          },
+          "completion_fraction": {
+            "lower": 0.006796464919197182,
+            "mean": 0.010559579273618341,
+            "n": 20,
+            "standard_error": 0.0017979317277770032,
+            "upper": 0.0143226936280395
+          }
+        },
+        "fleet": 40,
+        "qualified": true,
+        "timing": "immediate"
+      },
+      {
+        "cv": 0.5,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -15.201783049866071,
+            "mean": -12.632782851766734,
+            "n": 20,
+            "standard_error": 1.2274107374392238,
+            "upper": -10.063782653667397
+          },
+          "completion_fraction": {
+            "lower": 0.006097305499248187,
+            "mean": 0.010808541838931813,
+            "n": 20,
+            "standard_error": 0.0022509231701187864,
+            "upper": 0.015519778178615438
+          }
+        },
+        "fleet": 40,
+        "qualified": true,
+        "timing": "fixed"
+      },
+      {
+        "cv": 0.5,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -16.749930778929432,
+            "mean": -14.579357339582188,
+            "n": 20,
+            "standard_error": 1.037051358667189,
+            "upper": -12.408783900234944
+          },
+          "completion_fraction": {
+            "lower": 0.006963630446843201,
+            "mean": 0.009913056873674258,
+            "n": 20,
+            "standard_error": 0.0014091698662607348,
+            "upper": 0.012862483300505316
+          }
+        },
+        "fleet": 40,
+        "qualified": true,
+        "timing": "adaptive"
+      },
+      {
+        "cv": 0.5,
+        "effects": {
+          "capped_all_request_wait_seconds": {
+            "lower": -12.767072869768155,
+            "mean": -9.849692190608934,
+            "n": 20,
+            "standard_error": 1.39385912599268,
+            "upper": -6.932311511449713
+          },
+          "completion_fraction": {
+            "lower": 0.003523698198498749,
+            "mean": 0.007435406634597292,
+            "n": 20,
+            "standard_error": 0.001868926650823595,
+            "upper": 0.011347115070695834
+          }
+        },
+        "fleet": 40,
+        "qualified": true,
+        "timing": "immediate"
+      }
+    ],
+    "passed": 12,
+    "status": "complete",
+    "tested": 12
+  }
+}

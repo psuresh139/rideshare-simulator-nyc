@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 406" width="820" height="406" role="img" aria-label="Rider-hours saved versus repositioning hours on fit Fridays">
+<rect width="820" height="406" fill="#fafaf7"/><g font-family="Arial,sans-serif" font-size="16" fill="#1e3449">
+<text x="22" y="30" font-size="21" font-weight="bold">Capped rider-hours saved per evening against Stay</text>
+<path d="M68 332.0h708" stroke="#cdd5d9"/>
+<text x="54" y="337.0" text-anchor="end">0</text>
+<path d="M68 248.0h708" stroke="#cdd5d9"/>
+<text x="54" y="253.0" text-anchor="end">100</text>
+<path d="M68 164.0h708" stroke="#cdd5d9"/>
+<text x="54" y="169.0" text-anchor="end">200</text>
+<path d="M68 80.0h708" stroke="#cdd5d9"/>
+<text x="54" y="85.0" text-anchor="end">300</text>
+<text x="68.0" y="359" text-anchor="middle">0</text>
+<text x="244.0" y="359" text-anchor="middle">200</text>
+<text x="420.0" y="359" text-anchor="middle">400</text>
+<text x="596.0" y="359" text-anchor="middle">600</text>
+<text x="772.0" y="359" text-anchor="middle">800</text>
+<text x="412" y="392" text-anchor="middle">Empty car-hours per evening</text>
+<circle cx="68.0" cy="332.0" r="7" fill="#476583"/>
+<text x="81.0" y="323.0" fill="#476583" font-weight="bold">Stay</text>
+<circle cx="148.33485990338164" cy="272.6537768115942" r="7" fill="#476583"/>
+<text x="162.33485990338164" y="266.6537768115942" fill="#476583" font-weight="bold">Once at 17:00</text>
+<circle cx="353.0776260869565" cy="131.72936086956523" r="7" fill="#006b63"/>
+<text x="366.0776260869565" y="119.72936086956523" fill="#006b63" font-weight="bold">Replan with futures</text>
+<circle cx="749.3315507246377" cy="80.40903333333333" r="7" fill="#a84724"/>
+<text x="644.3315507246377" y="65.40903333333333" fill="#a84724" font-weight="bold">Simple rival</text>
+</g></svg>

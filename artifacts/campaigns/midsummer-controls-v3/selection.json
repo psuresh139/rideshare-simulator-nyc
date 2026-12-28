@@ -1,0 +1,60 @@
+{
+  "base": "mean",
+  "base_ranking": [
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "continuation_mode": "full",
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "mean",
+      "timing": "adaptive",
+      "urgency_weight": 0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "continuation_mode": "full",
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "urgency",
+      "timing": "adaptive",
+      "urgency_weight": 0.3
+    }
+  ],
+  "basis": "Development episodes only, pooled equally across fleets; confirmation and transfer remain unopened.",
+  "frozen_utc": "2026-10-15T04:07:08.693474+00:00",
+  "mode": "duration",
+  "mode_ranking": [
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.2,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.2,
+      "continuation_mode": "full",
+      "fixed_seconds": 5,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.2,
+      "continuation_mode": "static",
+      "fixed_seconds": 5,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0
+    }
+  ]
+}

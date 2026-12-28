@@ -1,0 +1,367 @@
+{
+  "anticipation_seeds": [
+    6001,
+    6002,
+    6003,
+    6004,
+    6005,
+    6006,
+    6007,
+    6008,
+    6009,
+    6010,
+    6011,
+    6012,
+    6013,
+    6014,
+    6015,
+    6016,
+    6017,
+    6018,
+    6019,
+    6020
+  ],
+  "authorized_scope": "User authorized diagnosis, fleet pressure, pickup dispersal, correlated demand and order/decision gates 1-5.",
+  "base_expected_runs": 980,
+  "campaign_id": "midsummer-nextworld-v2",
+  "development_seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010
+  ],
+  "diagnostic_methods": [
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "mean",
+      "timing": "fixed",
+      "urgency_weight": 0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "risk",
+      "timing": "fixed",
+      "urgency_weight": 0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "urgency",
+      "timing": "fixed",
+      "urgency_weight": 0.15
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "urgency",
+      "timing": "fixed",
+      "urgency_weight": 0.3
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "mean",
+      "timing": "adaptive",
+      "urgency_weight": 0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "risk",
+      "timing": "adaptive",
+      "urgency_weight": 0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "urgency",
+      "timing": "adaptive",
+      "urgency_weight": 0.15
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "fixed_seconds": 5,
+      "risk_penalty": null,
+      "scoring": "urgency",
+      "timing": "adaptive",
+      "urgency_weight": 0.3
+    }
+  ],
+  "fleet_allocations": {
+    "30": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      4
+    ],
+    "40": [
+      5,
+      5,
+      4,
+      5,
+      5,
+      4,
+      6,
+      6
+    ],
+    "50": [
+      6,
+      6,
+      5,
+      6,
+      6,
+      5,
+      8,
+      8
+    ]
+  },
+  "gate4": {
+    "comparisons": "Four alternatives vs fixed mean, plus adaptive urgency vs fixed urgency; same frozen timing/scoring.",
+    "max_regimes": 2,
+    "qualification": "Pointwise paired Student-t 95% completion lower>0 and wait upper<=0, OR wait upper<0 and completion lower>=-0.002. Exploratory selected regimes require fresh transfer.",
+    "ranking": "Descending completion delta then ascending wait delta then world and method IDs",
+    "transfer": "Fresh seeds 4001-4020, same qualifying world and frozen methods, changed pickup CV .50; no retuning"
+  },
+  "gate5": {
+    "baseline": "Completion-first best of five frozen public policies on validation in that regime; freeze before fresh anticipation seeds",
+    "candidate_regimes": [
+      "fleet-30",
+      "fleet-40",
+      "regional-together",
+      "regional-opposed"
+    ],
+    "control": {
+      "horizon_seconds": 900,
+      "information": "Known mean demand, current pending, current idle zones; no private future request/release/travel draws.",
+      "scarcity_scale": 8,
+      "weight": 0.2
+    },
+    "learned_value": "Consider only after this control; a gain motivates a separately frozen training/evaluation protocol, not an automatic learned-value deployment. Otherwise defer.",
+    "max_regimes": 2,
+    "opportunity": "At least 1% of scored requests expire after a feasible dispatch passed them over AND at least 10% of dispatch checks have >1 candidate per driver.",
+    "validation": "20 fresh seeds 6001-6020 per chosen regime, baseline vs anticipation, CV .25; same joint qualification as gate4"
+  },
+  "historical_april": "reserved",
+  "inference": "Episode-paired pointwise 95% t intervals, exploratory multiplicity and regime selection explicitly reported. Transfer and anticipation seeds are fresh. No real-event fidelity claim.",
+  "maximum_runs": 1140,
+  "minimum_free_bytes": 4000000000,
+  "orchestration_sha256": "b27ade58a01e7b4c1a9e3071afd84d66b2ad6cf57fb44ba5e299ea648ae256e3",
+  "output_limit_bytes": 6000000000,
+  "per_batch_limits": {
+    "max_candidate_edges": 250000,
+    "max_events": 150000,
+    "max_memory_bytes": 768000000,
+    "max_output_bytes": 150000000,
+    "max_requests": 20000,
+    "max_runs": 8,
+    "wall_seconds": 240
+  },
+  "pickup_cv": 0.25,
+  "preflight": {
+    "output_bytes": 4526605,
+    "peak_rss": 118865920,
+    "wall_seconds": 20.743772458052263
+  },
+  "reserved_original_heldout_seeds": [
+    9001,
+    9040
+  ],
+  "retention": "Immutable comparison bundles; lossless gzip request/event/decision/check payloads with SHA256; full failures retained; no deletion of source data or prior campaigns.",
+  "scenarios": {
+    "anticipation": {
+      "path": "configs/scenarios/midsummer_anticipation_v2.toml",
+      "scenario_hash": "545e3f1a06984dcaa051c2528a320982647b8f3505aa52ef2e058aae84738913"
+    },
+    "nextworld": {
+      "path": "configs/scenarios/midsummer_nextworld_v2.toml",
+      "scenario_hash": "3c62fe857009b71a9708a8b9a334cbffae6a9074efaf9ff688866e5ad6ca7117"
+    },
+    "transfer": {
+      "path": "configs/scenarios/midsummer_transfer_v2.toml",
+      "scenario_hash": "40fa7618e06cf998a5b058abe7f3025a297f8d446f7629d7a9722bed8acaf6da"
+    }
+  },
+  "schema": "nextworld-campaign-v2",
+  "source_hash": "c66ab0b844db7116c0465bd6a5076a987ce24223c7f182e16f3418003d8824d9",
+  "timing": {
+    "adaptive_index": 0,
+    "fixed_seconds": 5,
+    "source": "Frozen v1 timing choices, no per-world retuning"
+  },
+  "total_wall_limit_seconds": 5400,
+  "transfer_seeds": [
+    4001,
+    4002,
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016,
+    4017,
+    4018,
+    4019,
+    4020
+  ],
+  "urgency_selection": "Max mean completion across both timing rules on development only; then min capped wait; then smaller weight. Candidates .15/.30. Frozen before 3001 validation.",
+  "validation_methods": "fixed mean, adaptive mean, immediate mean, fixed urgency, adaptive urgency; selected development weight; no per-world tuning",
+  "validation_seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019,
+    3020
+  ],
+  "workers": 2,
+  "worlds": [
+    {
+      "correlation": "independent",
+      "family": "fleet",
+      "fleet_size": 30,
+      "offsite_share": 0.4,
+      "regional_bin_seconds": 900,
+      "regional_high": 1.5,
+      "regional_low": 0.5,
+      "regional_stay_probability": 0.8,
+      "schema_version": "midsummer-nextworld-v1"
+    },
+    {
+      "correlation": "independent",
+      "family": "fleet",
+      "fleet_size": 40,
+      "offsite_share": 0.4,
+      "regional_bin_seconds": 900,
+      "regional_high": 1.5,
+      "regional_low": 0.5,
+      "regional_stay_probability": 0.8,
+      "schema_version": "midsummer-nextworld-v1"
+    },
+    {
+      "correlation": "independent",
+      "family": "fleet",
+      "fleet_size": 50,
+      "offsite_share": 0.4,
+      "regional_bin_seconds": 900,
+      "regional_high": 1.5,
+      "regional_low": 0.5,
+      "regional_stay_probability": 0.8,
+      "schema_version": "midsummer-nextworld-v1"
+    },
+    {
+      "correlation": "independent",
+      "family": "pickup",
+      "fleet_size": 40,
+      "offsite_share": 0,
+      "regional_bin_seconds": 900,
+      "regional_high": 1.5,
+      "regional_low": 0.5,
+      "regional_stay_probability": 0.8,
+      "schema_version": "midsummer-nextworld-v1"
+    },
+    {
+      "correlation": "independent",
+      "family": "pickup",
+      "fleet_size": 40,
+      "offsite_share": 0.4,
+      "regional_bin_seconds": 900,
+      "regional_high": 1.5,
+      "regional_low": 0.5,
+      "regional_stay_probability": 0.8,
+      "schema_version": "midsummer-nextworld-v1"
+    },
+    {
+      "correlation": "independent",
+      "family": "pickup",
+      "fleet_size": 40,
+      "offsite_share": 0.7,
+      "regional_bin_seconds": 900,
+      "regional_high": 1.5,
+      "regional_low": 0.5,
+      "regional_stay_probability": 0.8,
+      "schema_version": "midsummer-nextworld-v1"
+    },
+    {
+      "correlation": "together",
+      "family": "regional",
+      "fleet_size": 40,
+      "offsite_share": 0.4,
+      "regional_bin_seconds": 900,
+      "regional_high": 1.5,
+      "regional_low": 0.5,
+      "regional_stay_probability": 0.8,
+      "schema_version": "midsummer-nextworld-v1"
+    },
+    {
+      "correlation": "independent",
+      "family": "regional",
+      "fleet_size": 40,
+      "offsite_share": 0.4,
+      "regional_bin_seconds": 900,
+      "regional_high": 1.5,
+      "regional_low": 0.5,
+      "regional_stay_probability": 0.8,
+      "schema_version": "midsummer-nextworld-v1"
+    },
+    {
+      "correlation": "opposed",
+      "family": "regional",
+      "fleet_size": 40,
+      "offsite_share": 0.4,
+      "regional_bin_seconds": 900,
+      "regional_high": 1.5,
+      "regional_low": 0.5,
+      "regional_stay_probability": 0.8,
+      "schema_version": "midsummer-nextworld-v1"
+    }
+  ]
+}

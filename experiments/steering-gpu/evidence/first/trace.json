@@ -1,0 +1,269 @@
+{
+ "tag": "52013c74859838379d76fa75",
+ "rows": [
+  {
+   "date": "2023-09-01",
+   "time": "1700",
+   "share": 0,
+   "movers": 0,
+   "riders": 70480,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1700",
+   "share": 25,
+   "movers": 145,
+   "riders": 70480,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1700",
+   "share": 50,
+   "movers": 290,
+   "riders": 70480,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1700",
+   "share": 100,
+   "movers": 579,
+   "riders": 70480,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1800",
+   "share": 0,
+   "movers": 0,
+   "riders": 58444,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1800",
+   "share": 25,
+   "movers": 119,
+   "riders": 58444,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1800",
+   "share": 50,
+   "movers": 238,
+   "riders": 58444,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1800",
+   "share": 100,
+   "movers": 476,
+   "riders": 58444,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1850",
+   "share": 0,
+   "movers": 0,
+   "riders": 44356,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1850",
+   "share": 25,
+   "movers": 204,
+   "riders": 44356,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1850",
+   "share": 50,
+   "movers": 409,
+   "riders": 44356,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-01",
+   "time": "1850",
+   "share": 100,
+   "movers": 816,
+   "riders": 44356,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1700",
+   "share": 0,
+   "movers": 0,
+   "riders": 74216,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1700",
+   "share": 25,
+   "movers": 17,
+   "riders": 74216,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1700",
+   "share": 50,
+   "movers": 34,
+   "riders": 74216,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1700",
+   "share": 100,
+   "movers": 67,
+   "riders": 74216,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1800",
+   "share": 0,
+   "movers": 0,
+   "riders": 62683,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1800",
+   "share": 25,
+   "movers": 13,
+   "riders": 62683,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1800",
+   "share": 50,
+   "movers": 26,
+   "riders": 62683,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1800",
+   "share": 100,
+   "movers": 51,
+   "riders": 62683,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1850",
+   "share": 0,
+   "movers": 0,
+   "riders": 48361,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1850",
+   "share": 25,
+   "movers": 2,
+   "riders": 48361,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1850",
+   "share": 50,
+   "movers": 4,
+   "riders": 48361,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  },
+  {
+   "date": "2023-09-22",
+   "time": "1850",
+   "share": 100,
+   "movers": 7,
+   "riders": 48361,
+   "different": 0,
+   "wait_equal": true,
+   "served_equal": true,
+   "free_equal": true
+  }
+ ]
+}

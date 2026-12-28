@@ -1,0 +1,75 @@
+{
+ "source": "TLC high-volume trip records, January and February 2024",
+ "window": "Tuesday to Thursday, asked 17:00 to 19:00, picked up in the 61 study areas",
+ "evenings": 24,
+ "recorded": 844990,
+ "used": 837902,
+ "bins": [
+  {
+   "minutes": 0,
+   "trips": 169142,
+   "pay": 7.7041,
+   "ride_minute": 1.06,
+   "with_pickup": 0.657,
+   "with_return": 0.6488,
+   "stays": 0.9807,
+   "mph": 8.3873
+  },
+  {
+   "minutes": 10,
+   "trips": 329404,
+   "pay": 13.0128,
+   "ride_minute": 0.888,
+   "with_pickup": 0.6755,
+   "with_return": 0.6374,
+   "stays": 0.9279,
+   "mph": 8.6275
+  },
+  {
+   "minutes": 20,
+   "trips": 176564,
+   "pay": 21.3951,
+   "ride_minute": 0.8778,
+   "with_pickup": 0.7362,
+   "with_return": 0.6101,
+   "stays": 0.7612,
+   "mph": 10.0879
+  },
+  {
+   "minutes": 30,
+   "trips": 79640,
+   "pay": 30.8633,
+   "ride_minute": 0.8987,
+   "with_pickup": 0.7897,
+   "with_return": 0.5391,
+   "stays": 0.4791,
+   "mph": 11.9003
+  },
+  {
+   "minutes": 40,
+   "trips": 38851,
+   "pay": 41.3519,
+   "ride_minute": 0.9299,
+   "with_pickup": 0.8388,
+   "with_return": 0.4862,
+   "stays": 0.1995,
+   "mph": 13.5835
+  },
+  {
+   "minutes": 50,
+   "trips": 44301,
+   "pay": 63.2258,
+   "ride_minute": 0.9884,
+   "with_pickup": 0.9183,
+   "with_return": 0.4872,
+   "stays": 0.0521,
+   "mph": 15.6115
+  }
+ ],
+ "fit": {
+  "per_mile": 1.6557361244786724,
+  "per_second": 0.008669492897746295,
+  "base": 1.9692474269180043,
+  "r2": 0.9015697422510921
+ }
+}

@@ -1,0 +1,266 @@
+zone_id,zone_name,borough,eligible,exclusion_reason,reporting_group,geometry_hash,mapping_rule
+1,Newark Airport,EWR,False,outside Manhattan,,15676ff161b50f6b074ce9860fda59236efd155ffbd5890dfd7de452a44ba3a5,explicit whole-zone manual research assignment; no administrative-boundary claim
+2,Jamaica Bay,Queens,False,outside Manhattan,,439e280a806b579a257e4e0b066223fb8d16055b6424c72c2eaad7d15b866bb1,explicit whole-zone manual research assignment; no administrative-boundary claim
+3,Allerton/Pelham Gardens,Bronx,False,outside Manhattan,,af24357303aa33734885b7eeed7349bdcedcaec86b13410b8fd27bbf9e860f25,explicit whole-zone manual research assignment; no administrative-boundary claim
+4,Alphabet City,Manhattan,True,,Lower/central neighborhoods,a70b475edc0dc49692be685a63d94d77d83cfdeba5f553c22d9fdc7b084d49c5,explicit whole-zone manual research assignment; no administrative-boundary claim
+5,Arden Heights,Staten Island,False,outside Manhattan,,a62e5f5bf5e22f84662dc5cd50dca434599b76dcd8080f03f3b5f07e23f7de48,explicit whole-zone manual research assignment; no administrative-boundary claim
+6,Arrochar/Fort Wadsworth,Staten Island,False,outside Manhattan,,0ba5eb65c4565eb3b77c2113fe2c7ea3fffb41222304c60ec0b038378eb8fd21,explicit whole-zone manual research assignment; no administrative-boundary claim
+7,Astoria,Queens,False,outside Manhattan,,14f060f78654ad77d9c049995d2b45b9690f9b0730c9bc7ff345d3d35f4163dd,explicit whole-zone manual research assignment; no administrative-boundary claim
+8,Astoria Park,Queens,False,outside Manhattan,,60599a24e6698a1351f819fb796bd3468c1e52b7e259f81b12401b44cbb33152,explicit whole-zone manual research assignment; no administrative-boundary claim
+9,Auburndale,Queens,False,outside Manhattan,,8cef091c7df99be550fc3124e843d25bb1bf41d3d56b4f21a88c8314e1787c18,explicit whole-zone manual research assignment; no administrative-boundary claim
+10,Baisley Park,Queens,False,outside Manhattan,,4ca4beca8e81999e4a55c328102b8c50e51bd3539880bc4111f0f5191b5ad6d6,explicit whole-zone manual research assignment; no administrative-boundary claim
+11,Bath Beach,Brooklyn,False,outside Manhattan,,f4a5f9c3e164a2eb7cef7072880d0417f0a9ffc4fb3cf8ef9180fe6186a1db06,explicit whole-zone manual research assignment; no administrative-boundary claim
+12,Battery Park,Manhattan,True,,Downtown,c2414df969a4942b752928ce8705aa7356e6db4b6fa679862c9b4825f90206c5,explicit whole-zone manual research assignment; no administrative-boundary claim
+13,Battery Park City,Manhattan,True,,Downtown,93e060d002308777db31706fea9ec7b0046971f7f1681a7975afeb520d431af7,explicit whole-zone manual research assignment; no administrative-boundary claim
+14,Bay Ridge,Brooklyn,False,outside Manhattan,,d9b81b14a3501f35e7a3db4235bfa950c85c4314faffa5e004cd6b706aff0135,explicit whole-zone manual research assignment; no administrative-boundary claim
+15,Bay Terrace/Fort Totten,Queens,False,outside Manhattan,,d21607a72fe12665636e714b1c3e8c0bbc19e59950701c4b1cef60b769af6978,explicit whole-zone manual research assignment; no administrative-boundary claim
+16,Bayside,Queens,False,outside Manhattan,,4cbcf0990520d681d58b81e051b67dc3b0a07298b6a2c6a02e8bac9bd4c3f13a,explicit whole-zone manual research assignment; no administrative-boundary claim
+17,Bedford,Brooklyn,False,outside Manhattan,,b2031808f0f4bfbe8e426969e9dd90ccd73d395662b90e134930ce178d8bce62,explicit whole-zone manual research assignment; no administrative-boundary claim
+18,Bedford Park,Bronx,False,outside Manhattan,,5899ab7bff0a08958c83d1bcb60e805805d85584d6bc91212a13071e1928a952,explicit whole-zone manual research assignment; no administrative-boundary claim
+19,Bellerose,Queens,False,outside Manhattan,,659f6602e824c8151ebb9a70ab795aefd5a1320d8b1a8920db36e1fa2837f5d5,explicit whole-zone manual research assignment; no administrative-boundary claim
+20,Belmont,Bronx,False,outside Manhattan,,37bcc379677ea8f51597cf3c7325897e17e096a2635fee67ec75e18cf49ea0c0,explicit whole-zone manual research assignment; no administrative-boundary claim
+21,Bensonhurst East,Brooklyn,False,outside Manhattan,,2937e060b9e060082bf0eb3fb0ef55d05d9748b519650d7331094d89c1c1ae6b,explicit whole-zone manual research assignment; no administrative-boundary claim
+22,Bensonhurst West,Brooklyn,False,outside Manhattan,,e6d5817d655582192f9640a2209b3f06a428634315280a29d37cc488abe31cce,explicit whole-zone manual research assignment; no administrative-boundary claim
+23,Bloomfield/Emerson Hill,Staten Island,False,outside Manhattan,,48f922afab83a01f910afaf5c00268ec5a9e1a60b00f17e644188d9e12d9be34,explicit whole-zone manual research assignment; no administrative-boundary claim
+24,Bloomingdale,Manhattan,True,,Upper West Side,498e9e5e93cca172f6d25c806f2431fc55306917a53c2c16511b6a445e226475,explicit whole-zone manual research assignment; no administrative-boundary claim
+25,Boerum Hill,Brooklyn,False,outside Manhattan,,2f5b49a32ed4675855e3a51698f3d677a049efe588137f44cebda4685d3b8b02,explicit whole-zone manual research assignment; no administrative-boundary claim
+26,Borough Park,Brooklyn,False,outside Manhattan,,ce2643c17a33dbb298fbd3bceb65082e8566e7ca9bb5aea2b410f4104ae21c82,explicit whole-zone manual research assignment; no administrative-boundary claim
+27,Breezy Point/Fort Tilden/Riis Beach,Queens,False,outside Manhattan,,d81bc5117efbacede9afd8d1aa78974d53a0d5578c37f32832e30b5b3efb56a4,explicit whole-zone manual research assignment; no administrative-boundary claim
+28,Briarwood/Jamaica Hills,Queens,False,outside Manhattan,,9466cda04cb8c958a16756ed2bf8c5262f751fd655623a5e062dfb7ba720af9f,explicit whole-zone manual research assignment; no administrative-boundary claim
+29,Brighton Beach,Brooklyn,False,outside Manhattan,,db32f840c0b5399e0ac29cc8caca8387c4858148c0f2516630d3155b4fc2dc92,explicit whole-zone manual research assignment; no administrative-boundary claim
+30,Broad Channel,Queens,False,outside Manhattan,,a9f8f375593f28e7aacf9a1749cda416e734926525ac3d4b87ecd44c0927dae0,explicit whole-zone manual research assignment; no administrative-boundary claim
+31,Bronx Park,Bronx,False,outside Manhattan,,98116c91c0344cca318cdde5644968da4748021d334dbf495e4e90bd9a1cbff2,explicit whole-zone manual research assignment; no administrative-boundary claim
+32,Bronxdale,Bronx,False,outside Manhattan,,419fb613bff2903bfcbedbadd524e60b7a5ffb843a2c2f1fcbfd801673f3d33b,explicit whole-zone manual research assignment; no administrative-boundary claim
+33,Brooklyn Heights,Brooklyn,False,outside Manhattan,,84b3ca75dea525aba035ee01b34a50c6af5c7ef3276d322749d318f3a9a5f086,explicit whole-zone manual research assignment; no administrative-boundary claim
+34,Brooklyn Navy Yard,Brooklyn,False,outside Manhattan,,d340512f37f78034864bda125ee3087c02ff9954682fd6d84003d05872644bbc,explicit whole-zone manual research assignment; no administrative-boundary claim
+35,Brownsville,Brooklyn,False,outside Manhattan,,bdf00020554ddc61ea041ad8983b9f4901ec0dda08251eadeef584c6c52fbb5c,explicit whole-zone manual research assignment; no administrative-boundary claim
+36,Bushwick North,Brooklyn,False,outside Manhattan,,9018256b64d2a949244691effa0111b82cd0f485f4e15c7605c5d08f7f5057eb,explicit whole-zone manual research assignment; no administrative-boundary claim
+37,Bushwick South,Brooklyn,False,outside Manhattan,,36c48b0fafa7769a28f776ae270b5170bfd0b72d08064b94935aa669f80f25bc,explicit whole-zone manual research assignment; no administrative-boundary claim
+38,Cambria Heights,Queens,False,outside Manhattan,,1cac5db20a746f37eb41870a441d30b599e53ff5d2ee98fa878c154391261d1e,explicit whole-zone manual research assignment; no administrative-boundary claim
+39,Canarsie,Brooklyn,False,outside Manhattan,,ed1e823d522f96381c07f142f9a9066f493909b618b0c82069296a769071b34d,explicit whole-zone manual research assignment; no administrative-boundary claim
+40,Carroll Gardens,Brooklyn,False,outside Manhattan,,fce5929ae6b9c5fddb2e6d6e640431bd9083a002962cb5f632752f7d5efeeecd,explicit whole-zone manual research assignment; no administrative-boundary claim
+41,Central Harlem,Manhattan,True,,Harlem/East Harlem,9b65975fdf197d07d11cf881e89dfe1aab90edbb63f92681d7965738e828121d,explicit whole-zone manual research assignment; no administrative-boundary claim
+42,Central Harlem North,Manhattan,True,,Harlem/East Harlem,d6bcc901392039479bdec3dcec13d7771c1f9404ab910c2498a5d4e5799b56ab,explicit whole-zone manual research assignment; no administrative-boundary claim
+43,Central Park,Manhattan,False,park-only Central Park,,9834913f68a7ecfab3013b587da3ef6639236d0d4bea23b9f5cb7c137fc4859a,explicit whole-zone manual research assignment; no administrative-boundary claim
+44,Charleston/Tottenville,Staten Island,False,outside Manhattan,,b97b750a138f4c1d41b5e1fde298975f5aca8aba6ecd2848e84d67569418d46e,explicit whole-zone manual research assignment; no administrative-boundary claim
+45,Chinatown,Manhattan,True,,Lower/central neighborhoods,b4ce5f7d577f274bbc15eccd68ac44fea9aded07354e882d5f098bf18d86f77d,explicit whole-zone manual research assignment; no administrative-boundary claim
+46,City Island,Bronx,False,outside Manhattan,,6f22f14f485f5aa458c8a6089f023600067072465a9409846ed549793fea38b5,explicit whole-zone manual research assignment; no administrative-boundary claim
+47,Claremont/Bathgate,Bronx,False,outside Manhattan,,ef758fb00139bec6d309313cc2b784b861b72c29ac93ba2517fbdd6c83a92f7c,explicit whole-zone manual research assignment; no administrative-boundary claim
+48,Clinton East,Manhattan,True,,Midtown West,c6af27bb4cda55a34e46198b20e8f829aaaee42932c702c330db88062230bc75,explicit whole-zone manual research assignment; no administrative-boundary claim
+49,Clinton Hill,Brooklyn,False,outside Manhattan,,b124539d2a588ec5bc151620f1ef824dd51212b44de920626cd603080707caa3,explicit whole-zone manual research assignment; no administrative-boundary claim
+50,Clinton West,Manhattan,True,,Midtown West,14eb87775670d94fb833c5b07bfb0f4e8f6ca0743e8a39fe8a8adb8d63559a90,explicit whole-zone manual research assignment; no administrative-boundary claim
+51,Co-Op City,Bronx,False,outside Manhattan,,5efeb52491af243f82755bb10dd950ec15e914448baef779a9d2f647fe792084,explicit whole-zone manual research assignment; no administrative-boundary claim
+52,Cobble Hill,Brooklyn,False,outside Manhattan,,b74e78dd683e1aafdbd7bf603fbebd906dfa5a268cfe078e53dc0877e1f20a38,explicit whole-zone manual research assignment; no administrative-boundary claim
+53,College Point,Queens,False,outside Manhattan,,66be1c7368d4af9a979d34c51a90a1573d1219bb9304c8289d5d79e3a3002f32,explicit whole-zone manual research assignment; no administrative-boundary claim
+54,Columbia Street,Brooklyn,False,outside Manhattan,,412173e62cb03285f5e02412d8213c497b01ef035b23f81a29246d7fd380d2f9,explicit whole-zone manual research assignment; no administrative-boundary claim
+55,Coney Island,Brooklyn,False,outside Manhattan,,d2fe35e7e2a4ccbfb6403f322d56279f5a0873174a14a97441c2be7525aed2f2,explicit whole-zone manual research assignment; no administrative-boundary claim
+56,Corona,Queens,False,outside Manhattan,,6871014ba272384f5abf16c1aff3ab07a6a7daacd4f23bdbed578c1fb4ab0c81,explicit whole-zone manual research assignment; no administrative-boundary claim
+57,Corona,Queens,False,outside Manhattan,,e4a3e4105b93b97721ad3868985c06ebea19d9749adef786550115b0d4f116d8,explicit whole-zone manual research assignment; no administrative-boundary claim
+58,Country Club,Bronx,False,outside Manhattan,,151c2b22f35054b6efcdf215b32c87ab6fe19c3a684370afd2fabdf5fab4f73b,explicit whole-zone manual research assignment; no administrative-boundary claim
+59,Crotona Park,Bronx,False,outside Manhattan,,7d7d5e3defe702a857ba834b0ba8539e1f3d4a52037b55846d1013d73b597075,explicit whole-zone manual research assignment; no administrative-boundary claim
+60,Crotona Park East,Bronx,False,outside Manhattan,,9891fc58753b02f226dc46d843146e3cc10fdb2e91bbf426d6b0aaf9709484bf,explicit whole-zone manual research assignment; no administrative-boundary claim
+61,Crown Heights North,Brooklyn,False,outside Manhattan,,633cc6f2f8733dfa3d4cec244b2ed161a7af3ac16fc7d473bdea8de9a580133a,explicit whole-zone manual research assignment; no administrative-boundary claim
+62,Crown Heights South,Brooklyn,False,outside Manhattan,,5331db22488a11eed99f2785e3d1d2d918b385d998f9facdc28c5e28bbf2dbf5,explicit whole-zone manual research assignment; no administrative-boundary claim
+63,Cypress Hills,Brooklyn,False,outside Manhattan,,37b626ab44c12d073bd9cbc4c56ab817edb66e7e39e2f10c7d23ff49018ec8a3,explicit whole-zone manual research assignment; no administrative-boundary claim
+64,Douglaston,Queens,False,outside Manhattan,,c64e1fd04a91960c242afd02b7a09fbd752e1bb88368b772bc6418a481e60056,explicit whole-zone manual research assignment; no administrative-boundary claim
+65,Downtown Brooklyn/MetroTech,Brooklyn,False,outside Manhattan,,6b31ac80cb03b33077415299e589ff0d55b8edb1cd348e1b51903959a98da8a8,explicit whole-zone manual research assignment; no administrative-boundary claim
+66,DUMBO/Vinegar Hill,Brooklyn,False,outside Manhattan,,f7130de5e33e3617e9483886351cbff42607ddc29f35fca8d9551460d6b08dfd,explicit whole-zone manual research assignment; no administrative-boundary claim
+67,Dyker Heights,Brooklyn,False,outside Manhattan,,3897b260c111e4830a05c8ffc63fd0f67835300921b285f001849ee5b2a4ca51,explicit whole-zone manual research assignment; no administrative-boundary claim
+68,East Chelsea,Manhattan,True,,Midtown West,145cd1ce2d2fbfccd3339969fe0dfd72efd698e73c7b7d6bd3a270b5b79003bf,explicit whole-zone manual research assignment; no administrative-boundary claim
+69,East Concourse/Concourse Village,Bronx,False,outside Manhattan,,0b082f899907c446df7c465855b3bfde8178a2d24778106380d2a9fe3d7cafbd,explicit whole-zone manual research assignment; no administrative-boundary claim
+70,East Elmhurst,Queens,False,outside Manhattan,,a92c4932e0a7a21ddd8d748856017739e4d939f057943caf30237c2c343cb489,explicit whole-zone manual research assignment; no administrative-boundary claim
+71,East Flatbush/Farragut,Brooklyn,False,outside Manhattan,,a48a7755035b3369824125313e4400856ae1b51f0f392b231c80c4f63d8174a2,explicit whole-zone manual research assignment; no administrative-boundary claim
+72,East Flatbush/Remsen Village,Brooklyn,False,outside Manhattan,,69611b6ffe70f5d2a584594d89f0e687627d5a4d0dc2263f90a6472ab62fa6fc,explicit whole-zone manual research assignment; no administrative-boundary claim
+73,East Flushing,Queens,False,outside Manhattan,,7121c76c00127468dab5b675b309aaa3e864a7266a71304cc352405a5c2ccaa9,explicit whole-zone manual research assignment; no administrative-boundary claim
+74,East Harlem North,Manhattan,True,,Harlem/East Harlem,406687b85948b2d593a667520b1f1bee8497399f5bca5fa307516ecb032aed0c,explicit whole-zone manual research assignment; no administrative-boundary claim
+75,East Harlem South,Manhattan,True,,Harlem/East Harlem,7dafa42063b771770f07f6ee0cd141fdf9bbdd08ef1f5a810ce0f12e370218a2,explicit whole-zone manual research assignment; no administrative-boundary claim
+76,East New York,Brooklyn,False,outside Manhattan,,8b90736ff9525935b82f2e8bbc7523f81f5eaf9f3b5c7c31858d0c0c17fd5578,explicit whole-zone manual research assignment; no administrative-boundary claim
+77,East New York/Pennsylvania Avenue,Brooklyn,False,outside Manhattan,,712b5900229b1161e058701ad5766a2e36ba172e2f8c3e9c5da2196f41d121e3,explicit whole-zone manual research assignment; no administrative-boundary claim
+78,East Tremont,Bronx,False,outside Manhattan,,ba3be8e5ca5bad9b7137bdbc519f7c415881d2c3510bd255ae686b2a9201733f,explicit whole-zone manual research assignment; no administrative-boundary claim
+79,East Village,Manhattan,True,,Lower/central neighborhoods,ec7c786479e7418ed9b95b6fc43fc0f61d28886f38d7cf4fd420e7ef2864a152,explicit whole-zone manual research assignment; no administrative-boundary claim
+80,East Williamsburg,Brooklyn,False,outside Manhattan,,2148b93821934527d4496d0cf6ccdc230999c645686d948ebfc4ebe0aeeaefa6,explicit whole-zone manual research assignment; no administrative-boundary claim
+81,Eastchester,Bronx,False,outside Manhattan,,fbdedbe1173daa526e3448d6df58c8a6dbecee6adf983eb1420ab126600e8702,explicit whole-zone manual research assignment; no administrative-boundary claim
+82,Elmhurst,Queens,False,outside Manhattan,,53a4a5d8435c1ac79f9fb99f68d5faa382c50e0d1956e6fa29d308acad63718e,explicit whole-zone manual research assignment; no administrative-boundary claim
+83,Elmhurst/Maspeth,Queens,False,outside Manhattan,,b3bfe64924cface43cfdb224b63ccd81505378adc9f4c4c9b19e2e25cf988c5c,explicit whole-zone manual research assignment; no administrative-boundary claim
+84,Eltingville/Annadale/Prince's Bay,Staten Island,False,outside Manhattan,,4439d1157a7b0c21fa5bd42f7017d4d49d6e206d87c8c29312fb0cc925031fc8,explicit whole-zone manual research assignment; no administrative-boundary claim
+85,Erasmus,Brooklyn,False,outside Manhattan,,dba3b5e35e2f96f82675ae26615759c268c7591938bdb6a4a3203eaf09591fc4,explicit whole-zone manual research assignment; no administrative-boundary claim
+86,Far Rockaway,Queens,False,outside Manhattan,,d57742ac5df197b927e4124a10f474df1f624e1530848a8e64829d3532b45343,explicit whole-zone manual research assignment; no administrative-boundary claim
+87,Financial District North,Manhattan,True,,Downtown,c40f7ec5736ee2d19a58c726ca98dc5aef9d8f5dfc9cd4e7e23d315717a49f2e,explicit whole-zone manual research assignment; no administrative-boundary claim
+88,Financial District South,Manhattan,True,,Downtown,b2cb962fbb6d409cf3c5f5df31428bb36b3a79a24377cefb7fd491330f02c2c2,explicit whole-zone manual research assignment; no administrative-boundary claim
+89,Flatbush/Ditmas Park,Brooklyn,False,outside Manhattan,,3b0cb752e6af614b7dfaeeb5fac67ef0ae5072ca1c05c77f8fd75d6aa8fadf74,explicit whole-zone manual research assignment; no administrative-boundary claim
+90,Flatiron,Manhattan,True,,Midtown West,cef82e7ea4a7e20854ec86c164211cb5812ad25b761331bffd517347328109ee,explicit whole-zone manual research assignment; no administrative-boundary claim
+91,Flatlands,Brooklyn,False,outside Manhattan,,b35dffffc9dd6dda93bce841d91dc38225219d912442757034e31debaed63bba,explicit whole-zone manual research assignment; no administrative-boundary claim
+92,Flushing,Queens,False,outside Manhattan,,057d8e4cb537c33a01afeb016fdb85be9989260ff0ec4d76535afbe18e810aa1,explicit whole-zone manual research assignment; no administrative-boundary claim
+93,Flushing Meadows-Corona Park,Queens,False,outside Manhattan,,5517339288ac09159707d0b393b747d645bd97fc008c69be63cc5c4018a87cd0,explicit whole-zone manual research assignment; no administrative-boundary claim
+94,Fordham South,Bronx,False,outside Manhattan,,97eb4aaccb66c32ad3be31d703307e5bc55e8eacb6a626733a958718bd9d1ba8,explicit whole-zone manual research assignment; no administrative-boundary claim
+95,Forest Hills,Queens,False,outside Manhattan,,9782bf821bb1cc9d8e89792e77e1202c9c64ac476bb5fe2985bfe693157fc64c,explicit whole-zone manual research assignment; no administrative-boundary claim
+96,Forest Park/Highland Park,Queens,False,outside Manhattan,,56b3f68e56c094824813f9b10cc69d8b4e4d8a881e942eceacf2b501a77a1755,explicit whole-zone manual research assignment; no administrative-boundary claim
+97,Fort Greene,Brooklyn,False,outside Manhattan,,5d05312bb5dea81aa7d69f354d69302e296286a3b87220da6f0031ee24e35591,explicit whole-zone manual research assignment; no administrative-boundary claim
+98,Fresh Meadows,Queens,False,outside Manhattan,,1788dfae65da5264b370bf11e3adc2c79366726eacb8d8657d7f8a9cebed85a8,explicit whole-zone manual research assignment; no administrative-boundary claim
+99,Freshkills Park,Staten Island,False,outside Manhattan,,ee2aa8413122794f497ae7a1a9c3930f6396c83bbff384a557ec1d87e13a8d56,explicit whole-zone manual research assignment; no administrative-boundary claim
+100,Garment District,Manhattan,True,,Midtown West,299189e43fc732c3aa266c7b998de0d4231bb6b1e02a18859e1fa1eac773e0d8,explicit whole-zone manual research assignment; no administrative-boundary claim
+101,Glen Oaks,Queens,False,outside Manhattan,,dd7c75e1afe0ea232730d2aafd502b028c130e562c92950d6a6a5d97c05b52bc,explicit whole-zone manual research assignment; no administrative-boundary claim
+102,Glendale,Queens,False,outside Manhattan,,badbb62259f11c8024c63a8c853d9ef000d28f5f104aa7ee080810fdcd257bc0,explicit whole-zone manual research assignment; no administrative-boundary claim
+103,Governor's Island/Ellis Island/Liberty Island,Manhattan,False,isolated island complex,,d76123e60223c25863d7e25b974421eb401b5b071157bda1c8c13b6333bdc901,explicit whole-zone manual research assignment; no administrative-boundary claim
+104,Governor's Island/Ellis Island/Liberty Island,Manhattan,False,isolated island complex,,7f09a00d725cf2269ff942295d0260645d0f1d9131e6d4fffd27a4ee3fee1a27,explicit whole-zone manual research assignment; no administrative-boundary claim
+105,Governor's Island/Ellis Island/Liberty Island,Manhattan,False,isolated island complex,,2c03096b1e8509ac0928c0138473db92fe457ff2b8d75fd8bbea54e3657fb251,explicit whole-zone manual research assignment; no administrative-boundary claim
+106,Gowanus,Brooklyn,False,outside Manhattan,,6047fae0ec6118a65e34607153ac784fed2020d898090c669b618df99b120235,explicit whole-zone manual research assignment; no administrative-boundary claim
+107,Gramercy,Manhattan,True,,Midtown East,e76aaff1e926fdbe20a57957c6be1a224b816a353531c45c14606fb1dbd3fc95,explicit whole-zone manual research assignment; no administrative-boundary claim
+108,Gravesend,Brooklyn,False,outside Manhattan,,c516204b9601f48b8216353cac7db1b6b31c27f54dbbee8e0c6a02bc0fa22514,explicit whole-zone manual research assignment; no administrative-boundary claim
+109,Great Kills,Staten Island,False,outside Manhattan,,5e2928d5b891343f0131f2409633ae0f69287e5179ca26579ef621b382f08a51,explicit whole-zone manual research assignment; no administrative-boundary claim
+110,Great Kills Park,Staten Island,False,outside Manhattan,,b9e2436452ec41e954ba404f0555a187204a14be09fa15b150f1d20a50eae425,explicit whole-zone manual research assignment; no administrative-boundary claim
+111,Green-Wood Cemetery,Brooklyn,False,outside Manhattan,,39fc20b935651585b295dac5ea658d094fa46fa016d48b8c5579195b48e3c448,explicit whole-zone manual research assignment; no administrative-boundary claim
+112,Greenpoint,Brooklyn,False,outside Manhattan,,d34d414f211d7d995b15a6a8e8d4bf6289b6d934f0211c46b9225eec8c9e316a,explicit whole-zone manual research assignment; no administrative-boundary claim
+113,Greenwich Village North,Manhattan,True,,Lower/central neighborhoods,b0bb196f2882d98ac36d0aa7fd344c0e5eb76d1181e90c65052a6bb46cfabef5,explicit whole-zone manual research assignment; no administrative-boundary claim
+114,Greenwich Village South,Manhattan,True,,Lower/central neighborhoods,f01ca07ba4248351b7f2ef8da88bab4316f541535beb511f300f96f434e21a40,explicit whole-zone manual research assignment; no administrative-boundary claim
+115,Grymes Hill/Clifton,Staten Island,False,outside Manhattan,,aedd63e08c0ef63005c69ff50e5f89b6872e9dc2e04d7e10bd86e5be52078554,explicit whole-zone manual research assignment; no administrative-boundary claim
+116,Hamilton Heights,Manhattan,True,,Northern Manhattan,ff651981cc0710b9a3c0035ef654792ed77b79e5de027a79471d497b0c985c34,explicit whole-zone manual research assignment; no administrative-boundary claim
+117,Hammels/Arverne,Queens,False,outside Manhattan,,e4fc516f8cc3d8ddab1308821cc51d248924336dcb43e48cedcfcf6fe05fce27,explicit whole-zone manual research assignment; no administrative-boundary claim
+118,Heartland Village/Todt Hill,Staten Island,False,outside Manhattan,,2fd8490ef3a31d84f34d2ddd09b18d11f2810039a47e0c20f7bd12653d99b7e8,explicit whole-zone manual research assignment; no administrative-boundary claim
+119,Highbridge,Bronx,False,outside Manhattan,,80a111f651d325745805a19cc4fc152fa55418c09355dd56a1ef6bcf05b6ce87,explicit whole-zone manual research assignment; no administrative-boundary claim
+120,Highbridge Park,Manhattan,False,park-only Highbridge Park,,0803d4abff84963c7898ebcb7dc4ad63691b991068ac0e32014b42368a25cd73,explicit whole-zone manual research assignment; no administrative-boundary claim
+121,Hillcrest/Pomonok,Queens,False,outside Manhattan,,52108e8ad3847a5f614a5cb9a8942f677a88dbce18e5f135ea57625926eb8264,explicit whole-zone manual research assignment; no administrative-boundary claim
+122,Hollis,Queens,False,outside Manhattan,,70beebf50c54b309db86e78a783ebff901ead4339fc5dbdd16d85a58f7d966fc,explicit whole-zone manual research assignment; no administrative-boundary claim
+123,Homecrest,Brooklyn,False,outside Manhattan,,5ffd31c473fbe1a53e752d15d1e5b5172455d4c31f942d7b07a0ff98c1563f8b,explicit whole-zone manual research assignment; no administrative-boundary claim
+124,Howard Beach,Queens,False,outside Manhattan,,37d4202feb689427fa73fb47c2c8d27f1d0cdf0cc1a16175b5de0acdac739e83,explicit whole-zone manual research assignment; no administrative-boundary claim
+125,Hudson Sq,Manhattan,True,,Lower/central neighborhoods,2ce2c50531c8317b56f28caade8fe0cfa250b02fc2057e1803f62c7221974fee,explicit whole-zone manual research assignment; no administrative-boundary claim
+126,Hunts Point,Bronx,False,outside Manhattan,,5694e47c668833eb849b2137c66205ce0ec0697da36db4ab243f31796e9f3def,explicit whole-zone manual research assignment; no administrative-boundary claim
+127,Inwood,Manhattan,True,,Northern Manhattan,9083c5989e8f068cdb80760d2c1a166c4f75dcd5a0ea0cccc5c68bfe5cd56dd9,explicit whole-zone manual research assignment; no administrative-boundary claim
+128,Inwood Hill Park,Manhattan,False,park-only Inwood Hill Park,,4c2057a12e4de3c9bdb6b789167c18f944bb5eae51485afd9d3d71285e95e249,explicit whole-zone manual research assignment; no administrative-boundary claim
+129,Jackson Heights,Queens,False,outside Manhattan,,61b4b4ab334a1461fc3d57df5718fefdfd9dce11f113c00cfa16721a8c28a1c6,explicit whole-zone manual research assignment; no administrative-boundary claim
+130,Jamaica,Queens,False,outside Manhattan,,092e00dfa8fa12fabb2c3d2b98f9a12a8ee28cc1b0cdfec72565919f1d62c888,explicit whole-zone manual research assignment; no administrative-boundary claim
+131,Jamaica Estates,Queens,False,outside Manhattan,,5b4dabc9135d9c6fee46406aa28061f09c1fd8d2827d6f788bee1ec8b1b13291,explicit whole-zone manual research assignment; no administrative-boundary claim
+132,JFK Airport,Queens,False,outside Manhattan,,451c2da72be1c601cdf42f0e15077d00cc29fedfb984db14a61821ad0a8a1393,explicit whole-zone manual research assignment; no administrative-boundary claim
+133,Kensington,Brooklyn,False,outside Manhattan,,3ea91ec26389782b4b27e63b010d832ba5aa7dab4bd9006ce93baaf4adc01750,explicit whole-zone manual research assignment; no administrative-boundary claim
+134,Kew Gardens,Queens,False,outside Manhattan,,b3b431c3b3ef100dc94af130ffda471e732a3a93fb11a5329da57e1e7ccb7a61,explicit whole-zone manual research assignment; no administrative-boundary claim
+135,Kew Gardens Hills,Queens,False,outside Manhattan,,dffa523656396b34e38390edda0ce5b69c37edabf6e933d06ce0ff06289946a8,explicit whole-zone manual research assignment; no administrative-boundary claim
+136,Kingsbridge Heights,Bronx,False,outside Manhattan,,4dccd1ea7b19f740fb3aac061f1421f054744d0808e721954ad42eb14eb94553,explicit whole-zone manual research assignment; no administrative-boundary claim
+137,Kips Bay,Manhattan,True,,Midtown East,2659e7cff75609805b6a4a8e044edda205355b7b5e783444a572cf891331cb34,explicit whole-zone manual research assignment; no administrative-boundary claim
+138,LaGuardia Airport,Queens,False,outside Manhattan,,9f194be73e70246434ebe5513bae3f53fb81cf6b32e12e947406db7d0f270707,explicit whole-zone manual research assignment; no administrative-boundary claim
+139,Laurelton,Queens,False,outside Manhattan,,2f64e3c59dc46e11cc053ff974456431fcbbfde06a299451d46ada3a8e0f524c,explicit whole-zone manual research assignment; no administrative-boundary claim
+140,Lenox Hill East,Manhattan,True,,Upper East Side,fa41e53a6a3ac3f039360f9ca3e1e36d4c221b538ca56b38b9e3b298188464a9,explicit whole-zone manual research assignment; no administrative-boundary claim
+141,Lenox Hill West,Manhattan,True,,Upper East Side,8ef789737601dea62cf492df04fedd5524bae6c24e6cf0ffc2a435ff2c5a2192,explicit whole-zone manual research assignment; no administrative-boundary claim
+142,Lincoln Square East,Manhattan,True,,Upper West Side,6431004792ee20ab4ff6bedbc60840fda7f68c122d78e8b25131ec869a902f1d,explicit whole-zone manual research assignment; no administrative-boundary claim
+143,Lincoln Square West,Manhattan,True,,Upper West Side,2e2a39c5c0af7b35a2a3b67b900b19892239b6e700bddd05f8252d11105b8801,explicit whole-zone manual research assignment; no administrative-boundary claim
+144,Little Italy/NoLiTa,Manhattan,True,,Lower/central neighborhoods,2b8f3bd511f3a8073db6f449a2106e61e3f94c858ae583b1ab72477a27b291b4,explicit whole-zone manual research assignment; no administrative-boundary claim
+145,Long Island City/Hunters Point,Queens,False,outside Manhattan,,477040025be4fe9a6322d68d48647ac69ff0c35566744ced6dab3ad7db290fa3,explicit whole-zone manual research assignment; no administrative-boundary claim
+146,Long Island City/Queens Plaza,Queens,False,outside Manhattan,,c98109b2bad457208087f2e46fc13698c8d77d0f46d801bec55f829b5ab5e55e,explicit whole-zone manual research assignment; no administrative-boundary claim
+147,Longwood,Bronx,False,outside Manhattan,,d658eb75be06d3658448d7c36b7876fd2f487ecadfd57163af8b700643e39f1c,explicit whole-zone manual research assignment; no administrative-boundary claim
+148,Lower East Side,Manhattan,True,,Lower/central neighborhoods,4e3b0cc80edcee3d94a153c210be761e70a375040684d33d7c73b2539e612f96,explicit whole-zone manual research assignment; no administrative-boundary claim
+149,Madison,Brooklyn,False,outside Manhattan,,ce58ace5e8669feab5744c8fc1aca1ccd499f4ee58ae65e048605b87228fdf2e,explicit whole-zone manual research assignment; no administrative-boundary claim
+150,Manhattan Beach,Brooklyn,False,outside Manhattan,,95c10d9553642f9422afd540b7c625dc4799b7848cd053de37c939f104a64a1d,explicit whole-zone manual research assignment; no administrative-boundary claim
+151,Manhattan Valley,Manhattan,True,,Upper West Side,42edf42a91bdf92c04c486963b09c76cd94b9afcb3aeb5b5abb167ecb1e83ac4,explicit whole-zone manual research assignment; no administrative-boundary claim
+152,Manhattanville,Manhattan,True,,Harlem/East Harlem,5b55472095bd429400894d2b46b3663cf779aa33abe52bd8794f27f7af362f0d,explicit whole-zone manual research assignment; no administrative-boundary claim
+153,Marble Hill,Manhattan,True,,Northern Manhattan,d47f52a21d83eee5025ae1bf75bb128a6991ab88f05758ee01ba5137385b344a,explicit whole-zone manual research assignment; no administrative-boundary claim
+154,Marine Park/Floyd Bennett Field,Brooklyn,False,outside Manhattan,,90c26ae720bd1c69329a8561acb1571e1ff83d85a003de756b4f9ed0888a1296,explicit whole-zone manual research assignment; no administrative-boundary claim
+155,Marine Park/Mill Basin,Brooklyn,False,outside Manhattan,,daba1e64e4ff5057a8c6bf410b30b3ab1de45cc7e1df628c984b20a8f6a5c44f,explicit whole-zone manual research assignment; no administrative-boundary claim
+156,Mariners Harbor,Staten Island,False,outside Manhattan,,f22f5e010ad9420a433b619da3be00b25b30e08fe2fb55b39d56e2950c26dd8b,explicit whole-zone manual research assignment; no administrative-boundary claim
+157,Maspeth,Queens,False,outside Manhattan,,357216e5807958b29340160f98b3bd5f6f790f1d9c1a345729e1a75b7ef6b829,explicit whole-zone manual research assignment; no administrative-boundary claim
+158,Meatpacking/West Village West,Manhattan,True,,Lower/central neighborhoods,577e2cc3690aed7f2ff902b53f67fe02b5d85c1697bb6d45cd358a6b467b8a7d,explicit whole-zone manual research assignment; no administrative-boundary claim
+159,Melrose South,Bronx,False,outside Manhattan,,01ea2700845480324ede8d8997e35e20d157058e95e5d9a8fb34dc19862d799d,explicit whole-zone manual research assignment; no administrative-boundary claim
+160,Middle Village,Queens,False,outside Manhattan,,e3964c4688c8707e473204a602ec5d3130ae0f5bf6930e6163794e6540cb61cf,explicit whole-zone manual research assignment; no administrative-boundary claim
+161,Midtown Center,Manhattan,True,,Midtown East,3df07e4e627b7ececdc635193f2c89d99ad1f5cd9966dc5012cdefb078027852,explicit whole-zone manual research assignment; no administrative-boundary claim
+162,Midtown East,Manhattan,True,,Midtown East,0d5ae4f413d8c75146a0c854072e2f3fe666f6801d77e83722dc6eef7cf0ddc7,explicit whole-zone manual research assignment; no administrative-boundary claim
+163,Midtown North,Manhattan,True,,Midtown West,9fb373bedfbf1a971a29851f6f1df0e8fc8a04176e9517595ce3eac6a342a272,explicit whole-zone manual research assignment; no administrative-boundary claim
+164,Midtown South,Manhattan,True,,Midtown West,84c35888fc704e214c46fd1ee11b1fa7e1f2dae6934de6fbebf1b06c96585974,explicit whole-zone manual research assignment; no administrative-boundary claim
+165,Midwood,Brooklyn,False,outside Manhattan,,e1a651ff07641aa56e69268ccfa150bd5c7ca857a0740a2c5b0ee8d14a3a9399,explicit whole-zone manual research assignment; no administrative-boundary claim
+166,Morningside Heights,Manhattan,True,,Harlem/East Harlem,a5da6076159aa777b28ecaaee7ceff9f3441e364ce13fa4a9b8e4d3e6de0e371,explicit whole-zone manual research assignment; no administrative-boundary claim
+167,Morrisania/Melrose,Bronx,False,outside Manhattan,,5839707ca9153dd4ab61dea855531e4338fc234b9dab8256b3a509d51e082721,explicit whole-zone manual research assignment; no administrative-boundary claim
+168,Mott Haven/Port Morris,Bronx,False,outside Manhattan,,b97c62366e7a54255e540916772fd89e870ccbdaebe354cb40e7141458c4e563,explicit whole-zone manual research assignment; no administrative-boundary claim
+169,Mount Hope,Bronx,False,outside Manhattan,,f170521dffdca815d1dec58df24a6c185c99818350eefb9ee01b776b215d52d4,explicit whole-zone manual research assignment; no administrative-boundary claim
+170,Murray Hill,Manhattan,True,,Midtown East,cc806d70dbf2b4b4d7512cce2d098b390da4db92494e878c6ea0327df73f0697,explicit whole-zone manual research assignment; no administrative-boundary claim
+171,Murray Hill-Queens,Queens,False,outside Manhattan,,96638e9b5666f6d91aa2a0a67c04a4f1afd89a60e1564c41b5d0396c4296e6f2,explicit whole-zone manual research assignment; no administrative-boundary claim
+172,New Dorp/Midland Beach,Staten Island,False,outside Manhattan,,cd0105f7e3f088bb5be6bb5a4e0012bfc3c65fe4dd8edce322e6d5027f05754e,explicit whole-zone manual research assignment; no administrative-boundary claim
+173,North Corona,Queens,False,outside Manhattan,,8fd12d0ef9779120f81fd2496e017d514f2b2937a8124b54c4057c2f41b06e8a,explicit whole-zone manual research assignment; no administrative-boundary claim
+174,Norwood,Bronx,False,outside Manhattan,,6c2dbabe9b072bf2965e0c15eba22b18dc8c8bfab6d8ea054411af6c73df68d6,explicit whole-zone manual research assignment; no administrative-boundary claim
+175,Oakland Gardens,Queens,False,outside Manhattan,,fd542d8fe7e043a0c243536ff0556866ed2676dae51e23d2e1ac8a630cb0bded,explicit whole-zone manual research assignment; no administrative-boundary claim
+176,Oakwood,Staten Island,False,outside Manhattan,,e42051ee9f7a5d8530eef9a74eb89ad9fa85d59d4e1795ba1eff94db2ffda5af,explicit whole-zone manual research assignment; no administrative-boundary claim
+177,Ocean Hill,Brooklyn,False,outside Manhattan,,65f1a98e3c059dabe6af478ade91ccf59bcf76c146687790c2936be5078a7eec,explicit whole-zone manual research assignment; no administrative-boundary claim
+178,Ocean Parkway South,Brooklyn,False,outside Manhattan,,9beeca29cf23d2e6c584dd2747d91304d0ca8a819bc8c2491cd870662ad77264,explicit whole-zone manual research assignment; no administrative-boundary claim
+179,Old Astoria,Queens,False,outside Manhattan,,806e92b962ca860ee1054de6e724624b21f956b7ed6a56d15491b9e91d5d130f,explicit whole-zone manual research assignment; no administrative-boundary claim
+180,Ozone Park,Queens,False,outside Manhattan,,ebac6d71c741cd4f61fa513db17d8d04385008b9ef74d75b0082b12b6eff7d8f,explicit whole-zone manual research assignment; no administrative-boundary claim
+181,Park Slope,Brooklyn,False,outside Manhattan,,c99143024f9bb3612abc086eed5585e4e2340226ca51017c692c160eb70d8ac6,explicit whole-zone manual research assignment; no administrative-boundary claim
+182,Parkchester,Bronx,False,outside Manhattan,,d2b4630a8aa9c860816d1f48730629c9a924a246462ea7b92309ddde7dc3f532,explicit whole-zone manual research assignment; no administrative-boundary claim
+183,Pelham Bay,Bronx,False,outside Manhattan,,5c3e8b61f824d88738ee5fbb10f7aa1d60ec455a786109d48c6d7d0dede8ddcd,explicit whole-zone manual research assignment; no administrative-boundary claim
+184,Pelham Bay Park,Bronx,False,outside Manhattan,,3783bef25803fc11350310c5f77fdd5ff79f15e1df609908ae0bad58b53c6b07,explicit whole-zone manual research assignment; no administrative-boundary claim
+185,Pelham Parkway,Bronx,False,outside Manhattan,,5ba03d9c403a075856fbc11758f4bd8fc55e48834ec4cc1467d9a127f14aef41,explicit whole-zone manual research assignment; no administrative-boundary claim
+186,Penn Station/Madison Sq West,Manhattan,True,,Midtown West,30df86daa18c150e2d733028a9e763e8c0b9071e8a07e9588c34a76113d6e25e,explicit whole-zone manual research assignment; no administrative-boundary claim
+187,Port Richmond,Staten Island,False,outside Manhattan,,b9abe42d4a5e4031fc7fb9a38683e9b6c86162ac16280313113cb721e6de54fa,explicit whole-zone manual research assignment; no administrative-boundary claim
+188,Prospect-Lefferts Gardens,Brooklyn,False,outside Manhattan,,80d831f5688b35a333d551b098b5bbcdf854da8a1c1002f72b8ef2cf7d03df2f,explicit whole-zone manual research assignment; no administrative-boundary claim
+189,Prospect Heights,Brooklyn,False,outside Manhattan,,a8b7c899e0d9ee5c25cf6edefee4e8d15b9fbcd61ff470af4ad118443d4f5448,explicit whole-zone manual research assignment; no administrative-boundary claim
+190,Prospect Park,Brooklyn,False,outside Manhattan,,4a6d460f6aed8a68712e1d67b57888745401a6bcb742cf24763e2b9f6978afed,explicit whole-zone manual research assignment; no administrative-boundary claim
+191,Queens Village,Queens,False,outside Manhattan,,d99a79fc43326cce524d27d7b542146c4fa57bdf027bd58edd1e5af7a50fa6d0,explicit whole-zone manual research assignment; no administrative-boundary claim
+192,Queensboro Hill,Queens,False,outside Manhattan,,5dfd764cd6bb0754f13d2d079c6618b9b380a5e0f8d1a6ee7325995fce71e458,explicit whole-zone manual research assignment; no administrative-boundary claim
+193,Queensbridge/Ravenswood,Queens,False,outside Manhattan,,5fc1b8cc51bff1b25d70e1cd8354d275ce9684ea643bb5fe84098b83de9058bd,explicit whole-zone manual research assignment; no administrative-boundary claim
+194,Randalls Island,Manhattan,False,isolated Randalls Island,,247ed571c0e09e6b5605ef8530d71d3db9db199145d24e67d7c58b97ef96d8bc,explicit whole-zone manual research assignment; no administrative-boundary claim
+195,Red Hook,Brooklyn,False,outside Manhattan,,b2ab627d7e3db27a1d84af786beb8dc09923aa61906b14135bde13b4f987020b,explicit whole-zone manual research assignment; no administrative-boundary claim
+196,Rego Park,Queens,False,outside Manhattan,,ed2111bb1b47ef1f1b7ec2fb0038fa8a28970126214673e978cc37c83e28a9be,explicit whole-zone manual research assignment; no administrative-boundary claim
+197,Richmond Hill,Queens,False,outside Manhattan,,e1b8005da481dc6a774b6144cdb59e7cf7f3759db4c9f60cf3d55a2639e6a609,explicit whole-zone manual research assignment; no administrative-boundary claim
+198,Ridgewood,Queens,False,outside Manhattan,,94b7e7b328a2777ebfa8526fcd224b0f79e00c4aadbf3d7ffe4b2a4c3f8d3e61,explicit whole-zone manual research assignment; no administrative-boundary claim
+199,Rikers Island,Bronx,False,outside Manhattan,,e340a0307bef7952b578d40fb37970e21f039f928a561edf8caf4eb0d669a7f8,explicit whole-zone manual research assignment; no administrative-boundary claim
+200,Riverdale/North Riverdale/Fieldston,Bronx,False,outside Manhattan,,17b39b52d00239a4bc136db20b67fb74ee29620d7739fe8571240d501112d819,explicit whole-zone manual research assignment; no administrative-boundary claim
+201,Rockaway Park,Queens,False,outside Manhattan,,b32ca13583456944d963a3eb76dbffdcc7e7b4a6eefa2f553b572dff4db4866c,explicit whole-zone manual research assignment; no administrative-boundary claim
+202,Roosevelt Island,Manhattan,False,isolated Roosevelt Island,,5680bcf15e9ed3cb5c919f250dc1aea17d6f4173a75be41c54a90ba5afa145f7,explicit whole-zone manual research assignment; no administrative-boundary claim
+203,Rosedale,Queens,False,outside Manhattan,,402c02e69d00569c6671968edd8dbe38750e2af0ab253f6f60bdaf394885088d,explicit whole-zone manual research assignment; no administrative-boundary claim
+204,Rossville/Woodrow,Staten Island,False,outside Manhattan,,94e765ee616f0e3cc24e3cf173a74791ec2caf661e62bf9496fa5a90dc543185,explicit whole-zone manual research assignment; no administrative-boundary claim
+205,Saint Albans,Queens,False,outside Manhattan,,20480175b572ad1f8ce2df3989e0ac9afc5e57a2fbbc2a4378a4a39de91e87ad,explicit whole-zone manual research assignment; no administrative-boundary claim
+206,Saint George/New Brighton,Staten Island,False,outside Manhattan,,f3f7c7f513d1996307c99eb9937742c6d4e622fd37cb7dafc04571db8d63a8e8,explicit whole-zone manual research assignment; no administrative-boundary claim
+207,Saint Michaels Cemetery/Woodside,Queens,False,outside Manhattan,,0d7e04c220a7a93ffa5fb306dd7e1eeb552e022599b4c3813344534355af17db,explicit whole-zone manual research assignment; no administrative-boundary claim
+208,Schuylerville/Edgewater Park,Bronx,False,outside Manhattan,,bf42581b1d18b9c19e04cbfc8714bf849f9a794c97e7d715494c06022dab1c72,explicit whole-zone manual research assignment; no administrative-boundary claim
+209,Seaport,Manhattan,True,,Downtown,e4296eab2ffcc00bc1816e89e8fa7d79767c3578f9510ea0307346ab92d4fc55,explicit whole-zone manual research assignment; no administrative-boundary claim
+210,Sheepshead Bay,Brooklyn,False,outside Manhattan,,c95a10453a42e22dea060c49db983ff90fa7fd4c634f926ce8a33a6c1d55b7ef,explicit whole-zone manual research assignment; no administrative-boundary claim
+211,SoHo,Manhattan,True,,Lower/central neighborhoods,2db84adc728134ad7a4768642512531f13dd2ec418a763f1c8ac26f6ac62d9c0,explicit whole-zone manual research assignment; no administrative-boundary claim
+212,Soundview/Bruckner,Bronx,False,outside Manhattan,,67aa9ef60dc21f786c7f24f27ac3dea4bbbefb3233122b69970a14bb4913b3d8,explicit whole-zone manual research assignment; no administrative-boundary claim
+213,Soundview/Castle Hill,Bronx,False,outside Manhattan,,0a56c18482327b487b4d7146b63105ca0035244b1e160c8c3668dd7ae9d65f8f,explicit whole-zone manual research assignment; no administrative-boundary claim
+214,South Beach/Dongan Hills,Staten Island,False,outside Manhattan,,4204b3e557eaae9c8860565ffc422d826030c28447e63d305416c4b4a50b6e32,explicit whole-zone manual research assignment; no administrative-boundary claim
+215,South Jamaica,Queens,False,outside Manhattan,,23f54ba8c6d84b981d35b3a3fa2f76e8721a4df12915527b5014cefa35488b8e,explicit whole-zone manual research assignment; no administrative-boundary claim
+216,South Ozone Park,Queens,False,outside Manhattan,,8675f60cb58b014972dfdd899e4db7e122f188c2e3fde8273c479cffef615e80,explicit whole-zone manual research assignment; no administrative-boundary claim
+217,South Williamsburg,Brooklyn,False,outside Manhattan,,2a1c8ad1a9963516a5d84d7d75e4bad3b2374836e9ce89d00783065f1e545f6f,explicit whole-zone manual research assignment; no administrative-boundary claim
+218,Springfield Gardens North,Queens,False,outside Manhattan,,6040ba8d7eaef8d5f1ba9d8aeeae8605bfffce3cbd4cf836a972b0ff173bb160,explicit whole-zone manual research assignment; no administrative-boundary claim
+219,Springfield Gardens South,Queens,False,outside Manhattan,,7e369a7c8462e9210b5aa694e9de23b47902e4f0d026c177eb5611eba83680d3,explicit whole-zone manual research assignment; no administrative-boundary claim
+220,Spuyten Duyvil/Kingsbridge,Bronx,False,outside Manhattan,,bd98b7c0f3211ffed4d9b609b85c57389b4c47d67de0947085f585bfea7946a2,explicit whole-zone manual research assignment; no administrative-boundary claim
+221,Stapleton,Staten Island,False,outside Manhattan,,01b5dd79268f15d6d0afe141a202b1435826105dcc4ea5e676cd5a63f32899d0,explicit whole-zone manual research assignment; no administrative-boundary claim
+222,Starrett City,Brooklyn,False,outside Manhattan,,9f88246938b9f0463af67a3875b3192c245dbed79958077c7e027c79d73e31d4,explicit whole-zone manual research assignment; no administrative-boundary claim
+223,Steinway,Queens,False,outside Manhattan,,b0bdcf7e2e0462c2fb81dbfa28d4442e7e55d95a5eed31d380f2e35ee17cf022,explicit whole-zone manual research assignment; no administrative-boundary claim
+224,Stuy Town/Peter Cooper Village,Manhattan,True,,Midtown East,6a5c9ad169d347eadf43da4d2c4cf0a8ab1343744628292068b7d59a4d8a8309,explicit whole-zone manual research assignment; no administrative-boundary claim
+225,Stuyvesant Heights,Brooklyn,False,outside Manhattan,,b8875deb2d77b5e2de1fa3b9e36c99872e0fbd6c79f7da3bcdfe52608bc6fa05,explicit whole-zone manual research assignment; no administrative-boundary claim
+226,Sunnyside,Queens,False,outside Manhattan,,9e76bec5bdf241b91c3d34941a7dbc27efc46d988749892fe1d6fc9677c07360,explicit whole-zone manual research assignment; no administrative-boundary claim
+227,Sunset Park East,Brooklyn,False,outside Manhattan,,de132c94893e7f19bd2eecaf95a080ca1f6205f5ad934e9747d8133670769287,explicit whole-zone manual research assignment; no administrative-boundary claim
+228,Sunset Park West,Brooklyn,False,outside Manhattan,,951e6b10a90c230196deb18645cf0a8d83f79b16558ab319ea37e73656d589d1,explicit whole-zone manual research assignment; no administrative-boundary claim
+229,Sutton Place/Turtle Bay North,Manhattan,True,,Midtown East,5fe224f5e77c58f0086a4bab1ec89e710ea1ce4e285019e10b6bf1e5825280f1,explicit whole-zone manual research assignment; no administrative-boundary claim
+230,Times Sq/Theatre District,Manhattan,True,,Midtown West,02feaedc0530c94c842c4f1dbdd361040d37624810f5c99b0f4bc16d44fa47ef,explicit whole-zone manual research assignment; no administrative-boundary claim
+231,TriBeCa/Civic Center,Manhattan,True,,Downtown,27b3792a6b8218776d86afc98adb7d306de71297fea47a57a6312f45f7986eaf,explicit whole-zone manual research assignment; no administrative-boundary claim
+232,Two Bridges/Seward Park,Manhattan,True,,Lower/central neighborhoods,119bc3ec385bd0895a563cb6d8eb2cd5eefb3271250c175c7da6fa31ef131492,explicit whole-zone manual research assignment; no administrative-boundary claim
+233,UN/Turtle Bay South,Manhattan,True,,Midtown East,27d3a854d7f0cf9dc95f2e6a48e778dc1761a2f51b06ed1e37fc345eeaf63853,explicit whole-zone manual research assignment; no administrative-boundary claim
+234,Union Sq,Manhattan,True,,Midtown West,583a57ae97839b49e74e2fa7ff095a27eadcb90f22e0fb52b7096c2a7cac1a09,explicit whole-zone manual research assignment; no administrative-boundary claim
+235,University Heights/Morris Heights,Bronx,False,outside Manhattan,,5c8174a74ea8d1be6a13c84da70ffb309f337d5eaa1d7a6c76757977c97907dc,explicit whole-zone manual research assignment; no administrative-boundary claim
+236,Upper East Side North,Manhattan,True,,Upper East Side,2d27463526c2a7d8ef4ac2c47c931f52f1b4fffc38a8e55a701852331a5d0ad8,explicit whole-zone manual research assignment; no administrative-boundary claim
+237,Upper East Side South,Manhattan,True,,Upper East Side,0048ca6c7070f635391df67620fb9d6a6076b1347926bd6465d92c8f118138b2,explicit whole-zone manual research assignment; no administrative-boundary claim
+238,Upper West Side North,Manhattan,True,,Upper West Side,ea06dab064597b1ec4f3c803105330a3416947c2aff6548f5ba922c82bdb9902,explicit whole-zone manual research assignment; no administrative-boundary claim
+239,Upper West Side South,Manhattan,True,,Upper West Side,5bd724033c3254a649aa73f8c0566e8d5554a65169548eea053ed0e7471af069,explicit whole-zone manual research assignment; no administrative-boundary claim
+240,Van Cortlandt Park,Bronx,False,outside Manhattan,,8a3741cc86b451b82fde71506d3ffb9c544b63bef238be570dc9846605301838,explicit whole-zone manual research assignment; no administrative-boundary claim
+241,Van Cortlandt Village,Bronx,False,outside Manhattan,,28eae84618ed29091ec210359b84c2d16d79d84d9e121626e36e0869281bf34f,explicit whole-zone manual research assignment; no administrative-boundary claim
+242,Van Nest/Morris Park,Bronx,False,outside Manhattan,,c96166b18b5e7419efcc1757a84640271e37d64fe47f52adf67cec172b8d103b,explicit whole-zone manual research assignment; no administrative-boundary claim
+243,Washington Heights North,Manhattan,True,,Northern Manhattan,2c952aa56b96a867d5f3a3142e0a62c149afe948676808c1140f5d5dee790c75,explicit whole-zone manual research assignment; no administrative-boundary claim
+244,Washington Heights South,Manhattan,True,,Northern Manhattan,d4ccdb28be49e64523928941794407baa819f7286e4da47b0979e7bf6316fd3b,explicit whole-zone manual research assignment; no administrative-boundary claim
+245,West Brighton,Staten Island,False,outside Manhattan,,ee54a78d482abdf9441843b582c425ec86d93a72b37d337f8b39fea78ef0c3dd,explicit whole-zone manual research assignment; no administrative-boundary claim
+246,West Chelsea/Hudson Yards,Manhattan,True,,Midtown West,7bf9975304e21f3262815fd7183319c23d7be2effda6553b54c613eb523c56ca,explicit whole-zone manual research assignment; no administrative-boundary claim
+247,West Concourse,Bronx,False,outside Manhattan,,8d1df34a0d837c0e04b079f512f5d14da40e1939cdfc6b1ee4d784398f8c2fa5,explicit whole-zone manual research assignment; no administrative-boundary claim
+248,West Farms/Bronx River,Bronx,False,outside Manhattan,,02b0bf65349be30f7ee66cbf264065de45e0864b2f2b5b59ce92d0ca77236138,explicit whole-zone manual research assignment; no administrative-boundary claim
+249,West Village,Manhattan,True,,Lower/central neighborhoods,3800af64c9384390959f987c3a6c83a0aca1352895eeca85f3d416f4b280ccfb,explicit whole-zone manual research assignment; no administrative-boundary claim
+250,Westchester Village/Unionport,Bronx,False,outside Manhattan,,b9938659fbebac8c11bdcb156b0aa79218edbab5f914465f851c7abde1ee8d9b,explicit whole-zone manual research assignment; no administrative-boundary claim
+251,Westerleigh,Staten Island,False,outside Manhattan,,26c4b2cf980cded8a412e1850f50aa4c67a085342deb9c8b2b6b12775534b3b4,explicit whole-zone manual research assignment; no administrative-boundary claim
+252,Whitestone,Queens,False,outside Manhattan,,e7c5e892174e5557168140a2ca17d303b919d3d718a2fb4ba6348504ca5b5ea1,explicit whole-zone manual research assignment; no administrative-boundary claim
+253,Willets Point,Queens,False,outside Manhattan,,07ddad555e9ca50dc209224a0d23c1274e2c5165e84b7d5e5ef65a8c085a0d99,explicit whole-zone manual research assignment; no administrative-boundary claim
+254,Williamsbridge/Olinville,Bronx,False,outside Manhattan,,a40e3f5705d6886e873d70668555eceee76a55d9e85dea1656183fc10634d674,explicit whole-zone manual research assignment; no administrative-boundary claim
+255,Williamsburg (North Side),Brooklyn,False,outside Manhattan,,d56fe97a39f8bf633672829008630a08b6da8f99bff2687e6d3b2a50cfc7fcee,explicit whole-zone manual research assignment; no administrative-boundary claim
+256,Williamsburg (South Side),Brooklyn,False,outside Manhattan,,840bcfbb79ba5ae64c2c3d5e19966b48483e5c4a060c4e06d422dd73285576ad,explicit whole-zone manual research assignment; no administrative-boundary claim
+257,Windsor Terrace,Brooklyn,False,outside Manhattan,,e8d1d9ba4eb03346b33f267d21a3fc41667511968e14d0f388c3271596ec7676,explicit whole-zone manual research assignment; no administrative-boundary claim
+258,Woodhaven,Queens,False,outside Manhattan,,c16e8a01146d920f1126e5d5b727bb352e206a139c72e262bd5b104e77feef82,explicit whole-zone manual research assignment; no administrative-boundary claim
+259,Woodlawn/Wakefield,Bronx,False,outside Manhattan,,4b367ed0a07b294603bc8edd027bc8d64dc432dc4e8829be66c4a2ac73393721,explicit whole-zone manual research assignment; no administrative-boundary claim
+260,Woodside,Queens,False,outside Manhattan,,55064a1e221a46133b21a16fd0f076ac4d1ce75c4f434cf277056f8fed63629d,explicit whole-zone manual research assignment; no administrative-boundary claim
+261,World Trade Center,Manhattan,True,,Downtown,9df4ca811427f23f9dca49de43c128de54ed6dbc044d48717f77af73ef5c2dc0,explicit whole-zone manual research assignment; no administrative-boundary claim
+262,Yorkville East,Manhattan,True,,Upper East Side,3017ac277d127d93b722f36b9ce309d2c74e17f14d9e6a2ebc750f9681693417,explicit whole-zone manual research assignment; no administrative-boundary claim
+263,Yorkville West,Manhattan,True,,Upper East Side,791f7868f8d338d924125c74f9eb424d3fcd717fb77ac3101f594b7c4cba01ed,explicit whole-zone manual research assignment; no administrative-boundary claim
+264,N/A,Unknown,False,outside Manhattan,,,explicit whole-zone manual research assignment; no administrative-boundary claim
+265,Outside of NYC,N/A,False,outside Manhattan,,,explicit whole-zone manual research assignment; no administrative-boundary claim

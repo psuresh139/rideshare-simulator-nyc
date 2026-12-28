@@ -1,0 +1,32 @@
+/* The 3D map in the site's inks. Overrides tokens in base.css, plus a few shapes. */
+@font-face{font-family:Overpass;src:url(../../fonts/overpass.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --font:Overpass,"Helvetica Neue",Arial,sans-serif;--display:var(--font);
+  --large:800 36px/38px var(--display);--title:800 24px/28px var(--display);--headline:700 17px/22px var(--font);
+  --r-control:99px;--r-card:0px;--r-sheet:0px;
+  --bg:#fff;--water:#fff;--land:#eef0f1;--park:#e2e5e6;--street:#c6cace;--building:#f7f8f8;
+  --ink:#101214;--ink2:#565b61;--ink3:#6a6f75;--hair:rgba(16,18,20,.16);--fill:rgba(16,18,20,.07);--fill2:rgba(16,18,20,.14);
+  --glass:#fff;--solid:#fff;--ride:#0b4dff;--miss:#ff4a26;--car:#101214;--idle:#8a9097;--focus:#0b4dff;--shadow:none}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#0b0b0d;--water:#0b0b0d;--land:#191a1d;--park:#202225;--street:#34373c;--building:#24262a;
+  --ink:#f6f5f2;--ink2:#a9abaf;--ink3:#8f9296;--hair:rgba(255,255,255,.18);--fill:rgba(255,255,255,.1);--fill2:rgba(255,255,255,.2);
+  --glass:#0b0b0d;--solid:#0b0b0d;--ride:#4f83ff;--miss:#ff5a34;--car:#f6f5f2;--idle:#777b81;--focus:#7aa0ff}}
+.glass{-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 2px var(--ink)}
+.sh-open{box-shadow:none;background:none;left:max(20px,4.2vw);right:auto;top:80px;bottom:auto;width:min(1080px,calc(100vw - 40px));padding:0}
+.sh-open p{font:800 clamp(32px,3.6vw,52px)/1 var(--display);letter-spacing:-.03em}
+.btn.primary,.sh-open .btn{background:var(--ink);color:var(--bg)}
+.home{position:fixed;top:0;left:max(20px,4.2vw);z-index:6;display:none;align-items:center;gap:10px;height:56px;color:var(--ink);font:800 17px/1 var(--font);text-decoration:none}
+.home svg{width:31px;height:20px;isolation:isolate}.home .a{fill:#0b4dff}.home .b{fill:#ff4a26;mix-blend-mode:multiply}
+@media(prefers-color-scheme:dark){.home .b{mix-blend-mode:screen}}
+body:has(.sh-open:not([hidden])) .home{display:flex}
+@media(max-width:599px){.sh-open div{position:fixed;left:20px;bottom:28px;margin:0}.sh-open .sh-about{background:var(--bg);padding:0 8px}}
+
+/* Market shares: three curves that are also the controls */
+.ev-big{font-size:clamp(22px,2.3vw,30px);line-height:1.22;letter-spacing:-.02em;margin:0 0 18px;text-wrap:pretty}.ev-big b{font-weight:800}
+.ev-dots{display:grid;grid-template-columns:64px 1fr;align-items:center;margin-bottom:8px;font-weight:600}.ev-dots div{display:grid;grid-template-columns:repeat(50,minmax(0,1fr));gap:2px}
+.ev-dots i{aspect-ratio:1;border-radius:50%;background:var(--c)}.ev-dots .car{border-radius:18%}.ev-dots .a{--c:var(--ride)}.ev-dots .b{--c:var(--miss)}.ev-dots .ab{--c:currentColor}
+.ev-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px;margin:30px 0 20px}.ev-dialh{display:flex;flex-direction:column}.ev-dialh b{font-size:17px}
+.ev-dial .ev-plot{cursor:ew-resize;touch-action:pan-y}.ev-dial .fill{fill:currentColor;opacity:.08;stroke:none}.ev-dial .trail{fill:none;stroke:currentColor;stroke-width:3;opacity:1}.ev-dial .knob{fill:var(--miss);stroke:var(--bg);stroke-width:3}
+@media(max-width:720px){.ev-three{grid-template-columns:minmax(0,1fr)}}
+.ev-gap .ev-big{margin:18px 0 12px}.ev-gap div{display:flex;margin-bottom:26px}.ev-gap i{display:block;font-style:normal;padding:12px 14px 9px;min-height:78px}.ev-gap i b{display:block;font-size:34px;line-height:1;font-weight:800;letter-spacing:-.03em}
+.ev-gap .new{background:#0b4dff;color:#fff}.ev-gap .was{box-shadow:inset 0 0 0 2px var(--ink)}

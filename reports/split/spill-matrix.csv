@@ -1,0 +1,2305 @@
+day,origin,metric,destination,effect
+36,Downtown,completion,Downtown,0.7262996941896025
+36,Downtown,completion,Harlem/East Harlem,0.0
+36,Downtown,completion,Lower/central neighborhoods,0.33200531208499334
+36,Downtown,completion,Midtown East,1.2023217247097844
+36,Downtown,completion,Midtown West,0.4671717171717172
+36,Downtown,completion,Northern Manhattan,0.0
+36,Downtown,completion,Upper East Side,0.06814310051107325
+36,Downtown,completion,Upper West Side,-0.05361930294906166
+36,Downtown,wait,Downtown,-4.908256880733945
+36,Downtown,wait,Harlem/East Harlem,-0.5170321978534764
+36,Downtown,wait,Lower/central neighborhoods,-1.1022576361221779
+36,Downtown,wait,Midtown East,-3.655887230514096
+36,Downtown,wait,Midtown West,-2.5424242424242425
+36,Downtown,wait,Northern Manhattan,-0.30288836846213896
+36,Downtown,wait,Upper East Side,-0.8034071550255537
+36,Downtown,wait,Upper West Side,-8.185522788203754
+36,Harlem/East Harlem,completion,Downtown,0.191131498470948
+36,Harlem/East Harlem,completion,Harlem/East Harlem,0.0
+36,Harlem/East Harlem,completion,Lower/central neighborhoods,0.04426737494466578
+36,Harlem/East Harlem,completion,Midtown East,0.2902155887230514
+36,Harlem/East Harlem,completion,Midtown West,0.0
+36,Harlem/East Harlem,completion,Northern Manhattan,0.0
+36,Harlem/East Harlem,completion,Upper East Side,0.20442930153321975
+36,Harlem/East Harlem,completion,Upper West Side,0.05361930294906166
+36,Harlem/East Harlem,wait,Downtown,-2.1219418960244654
+36,Harlem/East Harlem,wait,Harlem/East Harlem,-9.153056462902473
+36,Harlem/East Harlem,wait,Lower/central neighborhoods,1.5896414342629481
+36,Harlem/East Harlem,wait,Midtown East,-3.269485903814262
+36,Harlem/East Harlem,wait,Midtown West,-1.9011363636363636
+36,Harlem/East Harlem,wait,Northern Manhattan,-2.238095238095238
+36,Harlem/East Harlem,wait,Upper East Side,-3.954344122657581
+36,Harlem/East Harlem,wait,Upper West Side,0.7367292225201072
+36,Lower/central neighborhoods,completion,Downtown,1.1850152905198776
+36,Lower/central neighborhoods,completion,Harlem/East Harlem,0.0
+36,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.7082779991146525
+36,Lower/central neighborhoods,completion,Midtown East,1.1194029850746268
+36,Lower/central neighborhoods,completion,Midtown West,0.6439393939393939
+36,Lower/central neighborhoods,completion,Northern Manhattan,0.0
+36,Lower/central neighborhoods,completion,Upper East Side,0.20442930153321975
+36,Lower/central neighborhoods,completion,Upper West Side,0.05361930294906166
+36,Lower/central neighborhoods,wait,Downtown,-7.271024464831804
+36,Lower/central neighborhoods,wait,Harlem/East Harlem,-3.7550163322445176
+36,Lower/central neighborhoods,wait,Lower/central neighborhoods,1.3014608233731741
+36,Lower/central neighborhoods,wait,Midtown East,-3.3254560530679935
+36,Lower/central neighborhoods,wait,Midtown West,-4.400252525252525
+36,Lower/central neighborhoods,wait,Northern Manhattan,0.3825136612021858
+36,Lower/central neighborhoods,wait,Upper East Side,-1.9056218057921632
+36,Lower/central neighborhoods,wait,Upper West Side,-3.2273458445040215
+36,Midtown East,completion,Downtown,1.1850152905198776
+36,Midtown East,completion,Harlem/East Harlem,0.0
+36,Midtown East,completion,Lower/central neighborhoods,0.4869411243913236
+36,Midtown East,completion,Midtown East,1.5754560530679933
+36,Midtown East,completion,Midtown West,0.9848484848484849
+36,Midtown East,completion,Northern Manhattan,0.0
+36,Midtown East,completion,Upper East Side,0.17035775127768313
+36,Midtown East,completion,Upper West Side,0.05361930294906166
+36,Midtown East,wait,Downtown,-4.257262996941896
+36,Midtown East,wait,Harlem/East Harlem,-2.2748483434437703
+36,Midtown East,wait,Lower/central neighborhoods,1.2084993359893759
+36,Midtown East,wait,Midtown East,-5.341003316749585
+36,Midtown East,wait,Midtown West,-7.25
+36,Midtown East,wait,Northern Manhattan,-0.049960967993754865
+36,Midtown East,wait,Upper East Side,-5.415332197614991
+36,Midtown East,wait,Upper West Side,-3.632171581769437
+36,Midtown West,completion,Downtown,2.2553516819571864
+36,Midtown West,completion,Harlem/East Harlem,0.0
+36,Midtown West,completion,Lower/central neighborhoods,0.4648074369189907
+36,Midtown West,completion,Midtown East,1.8449419568822554
+36,Midtown West,completion,Midtown West,1.4267676767676767
+36,Midtown West,completion,Northern Manhattan,0.0
+36,Midtown West,completion,Upper East Side,0.5110732538330494
+36,Midtown West,completion,Upper West Side,0.0
+36,Midtown West,wait,Downtown,-6.765672782874618
+36,Midtown West,wait,Harlem/East Harlem,-4.985067662155856
+36,Midtown West,wait,Lower/central neighborhoods,0.6679946879150066
+36,Midtown West,wait,Midtown East,-5.662728026533997
+36,Midtown West,wait,Midtown West,-7.995580808080808
+36,Midtown West,wait,Northern Manhattan,-0.8555815768930523
+36,Midtown West,wait,Upper East Side,-4.768654173764906
+36,Midtown West,wait,Upper West Side,-7.294906166219839
+36,Northern Manhattan,completion,Downtown,0.42048929663608564
+36,Northern Manhattan,completion,Harlem/East Harlem,0.0
+36,Northern Manhattan,completion,Lower/central neighborhoods,-0.2434705621956618
+36,Northern Manhattan,completion,Midtown East,-0.04145936981757877
+36,Northern Manhattan,completion,Midtown West,0.10101010101010101
+36,Northern Manhattan,completion,Northern Manhattan,0.0
+36,Northern Manhattan,completion,Upper East Side,0.20442930153321975
+36,Northern Manhattan,completion,Upper West Side,0.05361930294906166
+36,Northern Manhattan,wait,Downtown,-1.900993883792049
+36,Northern Manhattan,wait,Harlem/East Harlem,-1.918338777414839
+36,Northern Manhattan,wait,Lower/central neighborhoods,1.5772465692784419
+36,Northern Manhattan,wait,Midtown East,0.9454809286898839
+36,Northern Manhattan,wait,Midtown West,-0.6136363636363636
+36,Northern Manhattan,wait,Northern Manhattan,-9.686182669789227
+36,Northern Manhattan,wait,Upper East Side,-0.47904599659284497
+36,Northern Manhattan,wait,Upper West Side,-0.8847184986595175
+36,Upper East Side,completion,Downtown,0.42048929663608564
+36,Upper East Side,completion,Harlem/East Harlem,0.0
+36,Upper East Side,completion,Lower/central neighborhoods,0.13280212483399734
+36,Upper East Side,completion,Midtown East,1.1401326699834162
+36,Upper East Side,completion,Midtown West,0.4292929292929293
+36,Upper East Side,completion,Northern Manhattan,0.0
+36,Upper East Side,completion,Upper East Side,0.6473594548551959
+36,Upper East Side,completion,Upper West Side,0.0
+36,Upper East Side,wait,Downtown,-0.7404434250764526
+36,Upper East Side,wait,Harlem/East Harlem,-6.189454036397573
+36,Upper East Side,wait,Lower/central neighborhoods,0.49667994687915007
+36,Upper East Side,wait,Midtown East,-2.3273217247097846
+36,Upper East Side,wait,Midtown West,-3.073989898989899
+36,Upper East Side,wait,Northern Manhattan,-1.4910226385636223
+36,Upper East Side,wait,Upper East Side,-8.9396933560477
+36,Upper East Side,wait,Upper West Side,-5.489008042895442
+36,Upper West Side,completion,Downtown,0.4969418960244648
+36,Upper West Side,completion,Harlem/East Harlem,0.0
+36,Upper West Side,completion,Lower/central neighborhoods,-0.06640106241699867
+36,Upper West Side,completion,Midtown East,0.9950248756218906
+36,Upper West Side,completion,Midtown West,0.39141414141414144
+36,Upper West Side,completion,Northern Manhattan,0.0
+36,Upper West Side,completion,Upper East Side,0.34071550255536626
+36,Upper West Side,completion,Upper West Side,0.0
+36,Upper West Side,wait,Downtown,-3.322247706422018
+36,Upper West Side,wait,Harlem/East Harlem,-4.73401773215119
+36,Upper West Side,wait,Lower/central neighborhoods,1.8942009738822487
+36,Upper West Side,wait,Midtown East,-3.8121890547263684
+36,Upper West Side,wait,Midtown West,-2.5106060606060607
+36,Upper West Side,wait,Northern Manhattan,-1.4574551131928182
+36,Upper West Side,wait,Upper East Side,-1.8402044293015332
+36,Upper West Side,wait,Upper West Side,-6.720643431635389
+36,border,completion,Downtown,-9.594801223241591
+36,border,completion,Harlem/East Harlem,0.0
+36,border,completion,Lower/central neighborhoods,2.0362992474546258
+36,border,completion,Midtown East,-12.313432835820896
+36,border,completion,Midtown West,-5.0
+36,border,completion,Northern Manhattan,0.0
+36,border,completion,Upper East Side,-1.8739352640545144
+36,border,completion,Upper West Side,0.05361930294906166
+36,border,wait,Downtown,27.553899082568808
+36,border,wait,Harlem/East Harlem,-6.707419505366309
+36,border,wait,Lower/central neighborhoods,-78.40017706949978
+36,border,wait,Midtown East,42.57048092868988
+36,border,wait,Midtown West,6.555808080808081
+36,border,wait,Northern Manhattan,-5.6510538641686185
+36,border,wait,Upper East Side,-30.347189097103918
+36,border,wait,Upper West Side,-150.95335120643432
+36,gap,completion,Downtown,-1.452599388379205
+36,gap,completion,Harlem/East Harlem,0.0
+36,gap,completion,Lower/central neighborhoods,-0.6197432492253208
+36,gap,completion,Midtown East,-2.8399668325041456
+36,gap,completion,Midtown West,0.08838383838383865
+36,gap,completion,Northern Manhattan,0.0
+36,gap,completion,Upper East Side,-1.0902896081771722
+36,gap,completion,Upper West Side,-0.1072386058981233
+36,gap,wait,Downtown,17.767201834862384
+36,gap,wait,Harlem/East Harlem,10.687354176388238
+36,gap,wait,Lower/central neighborhoods,-9.935148295706064
+36,gap,wait,Midtown East,8.269485903814262
+36,gap,wait,Midtown West,8.692929292929291
+36,gap,wait,Northern Manhattan,2.765027322404371
+36,gap,wait,Upper East Side,16.003066439523003
+36,gap,wait,Upper West Side,7.1672922252010745
+36,joint,completion,Downtown,5.428134556574924
+36,joint,completion,Harlem/East Harlem,0.0
+36,joint,completion,Lower/central neighborhoods,1.239486498450642
+36,joint,completion,Midtown East,5.286069651741293
+36,joint,completion,Midtown West,4.532828282828283
+36,joint,completion,Northern Manhattan,0.0
+36,joint,completion,Upper East Side,1.2606473594548553
+36,joint,completion,Upper West Side,0.05361930294906166
+36,joint,wait,Downtown,-13.520642201834862
+36,joint,wait,Harlem/East Harlem,-22.839477368175455
+36,joint,wait,Lower/central neighborhoods,-2.301682160247897
+36,joint,wait,Midtown East,-18.17910447761194
+36,joint,wait,Midtown West,-21.59469696969697
+36,joint,wait,Northern Manhattan,-12.933645589383294
+36,joint,wait,Upper East Side,-12.103236797274274
+36,joint,wait,Upper West Side,-27.53029490616622
+36,sum,completion,Downtown,6.8807339449541285
+36,sum,completion,Harlem/East Harlem,0.0
+36,sum,completion,Lower/central neighborhoods,1.8592297476759627
+36,sum,completion,Midtown East,8.12603648424544
+36,sum,completion,Midtown West,4.444444444444445
+36,sum,completion,Northern Manhattan,0.0
+36,sum,completion,Upper East Side,2.3509369676320273
+36,sum,completion,Upper West Side,0.16085790884718495
+36,sum,wait,Downtown,-31.287844036697248
+36,sum,wait,Harlem/East Harlem,-33.5268315445637
+36,sum,wait,Lower/central neighborhoods,7.633466135458168
+36,sum,wait,Midtown East,-26.448590381426204
+36,sum,wait,Midtown West,-30.28762626262626
+36,sum,wait,Northern Manhattan,-15.698672911787666
+36,sum,wait,Upper East Side,-28.106303236797274
+36,sum,wait,Upper West Side,-34.69758713136729
+37,Downtown,completion,Downtown,0.9893733968486625
+37,Downtown,completion,Harlem/East Harlem,0.0
+37,Downtown,completion,Lower/central neighborhoods,0.24075289997811336
+37,Downtown,completion,Midtown East,0.30425963488843816
+37,Downtown,completion,Midtown West,0.5342831700801425
+37,Downtown,completion,Northern Manhattan,0.0
+37,Downtown,completion,Upper East Side,-0.03498950314905528
+37,Downtown,completion,Upper West Side,0.0
+37,Downtown,wait,Downtown,-2.5511176255038475
+37,Downtown,wait,Harlem/East Harlem,-1.8661942476031679
+37,Downtown,wait,Lower/central neighborhoods,-0.21689647625300942
+37,Downtown,wait,Midtown East,-1.4137931034482758
+37,Downtown,wait,Midtown West,-1.6069202391553237
+37,Downtown,wait,Northern Manhattan,-0.46
+37,Downtown,wait,Upper East Side,1.128411476557033
+37,Downtown,wait,Upper West Side,-3.020125786163522
+37,Harlem/East Harlem,completion,Downtown,0.14657383657017223
+37,Harlem/East Harlem,completion,Harlem/East Harlem,0.08336807002917883
+37,Harlem/East Harlem,completion,Lower/central neighborhoods,0.2845261545195885
+37,Harlem/East Harlem,completion,Midtown East,-0.18255578093306288
+37,Harlem/East Harlem,completion,Midtown West,0.16537336216766316
+37,Harlem/East Harlem,completion,Northern Manhattan,-0.16
+37,Harlem/East Harlem,completion,Upper East Side,-0.034989503149055266
+37,Harlem/East Harlem,completion,Upper West Side,0.0
+37,Harlem/East Harlem,wait,Downtown,-2.519237816049835
+37,Harlem/East Harlem,wait,Harlem/East Harlem,-14.500208420175072
+37,Harlem/East Harlem,wait,Lower/central neighborhoods,-0.5167432698621143
+37,Harlem/East Harlem,wait,Midtown East,-1.2703853955375253
+37,Harlem/East Harlem,wait,Midtown West,-1.6894797099605647
+37,Harlem/East Harlem,wait,Northern Manhattan,-5.324
+37,Harlem/East Harlem,wait,Upper East Side,1.9338698390482856
+37,Harlem/East Harlem,wait,Upper West Side,-0.9924528301886792
+37,Lower/central neighborhoods,completion,Downtown,1.6855991205569805
+37,Lower/central neighborhoods,completion,Harlem/East Harlem,-0.041684035014589414
+37,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.8754650908295032
+37,Lower/central neighborhoods,completion,Midtown East,0.8316430020283976
+37,Lower/central neighborhoods,completion,Midtown West,0.7250985879659076
+37,Lower/central neighborhoods,completion,Northern Manhattan,0.0
+37,Lower/central neighborhoods,completion,Upper East Side,0.5598320503848845
+37,Lower/central neighborhoods,completion,Upper West Side,0.0
+37,Lower/central neighborhoods,wait,Downtown,-6.611579333089043
+37,Lower/central neighborhoods,wait,Harlem/East Harlem,1.5835764902042517
+37,Lower/central neighborhoods,wait,Lower/central neighborhoods,-1.4942000437732545
+37,Lower/central neighborhoods,wait,Midtown East,-1.9709939148073021
+37,Lower/central neighborhoods,wait,Midtown West,-5.200228978501463
+37,Lower/central neighborhoods,wait,Northern Manhattan,-0.168
+37,Lower/central neighborhoods,wait,Upper East Side,-2.0262421273617917
+37,Lower/central neighborhoods,wait,Upper West Side,-3.9578616352201257
+37,Midtown East,completion,Downtown,1.8321729571271528
+37,Midtown East,completion,Harlem/East Harlem,-0.041684035014589414
+37,Midtown East,completion,Lower/central neighborhoods,0.3064127817903261
+37,Midtown East,completion,Midtown East,0.7302231237322515
+37,Midtown East,completion,Midtown West,0.7250985879659076
+37,Midtown East,completion,Northern Manhattan,0.0
+37,Midtown East,completion,Upper East Side,0.489853044086774
+37,Midtown East,completion,Upper West Side,0.0
+37,Midtown East,wait,Downtown,-6.773543422499084
+37,Midtown East,wait,Harlem/East Harlem,0.6273447269695707
+37,Midtown East,wait,Lower/central neighborhoods,-2.8098052090172905
+37,Midtown East,wait,Midtown East,-4.5995943204868155
+37,Midtown East,wait,Midtown West,-2.1395496756137895
+37,Midtown East,wait,Northern Manhattan,0.0576
+37,Midtown East,wait,Upper East Side,-2.9636109167249827
+37,Midtown East,wait,Upper West Side,-2.747798742138365
+37,Midtown West,completion,Downtown,2.2718944668376695
+37,Midtown West,completion,Harlem/East Harlem,0.08336807002917883
+37,Midtown West,completion,Lower/central neighborhoods,0.6128255635806522
+37,Midtown West,completion,Midtown East,1.4401622718052738
+37,Midtown West,completion,Midtown West,1.4501971759318153
+37,Midtown West,completion,Northern Manhattan,0.0
+37,Midtown West,completion,Upper East Side,0.979706088173548
+37,Midtown West,completion,Upper West Side,0.0
+37,Midtown West,wait,Downtown,-10.162330524001465
+37,Midtown West,wait,Harlem/East Harlem,-5.1358899541475616
+37,Midtown West,wait,Lower/central neighborhoods,-1.4858831254103742
+37,Midtown West,wait,Midtown East,-4.413590263691684
+37,Midtown West,wait,Midtown West,-4.834245006996565
+37,Midtown West,wait,Northern Manhattan,-1.5984
+37,Midtown West,wait,Upper East Side,-3.3362491252624213
+37,Midtown West,wait,Upper West Side,-9.925786163522012
+37,Northern Manhattan,completion,Downtown,0.03664345914254304
+37,Northern Manhattan,completion,Harlem/East Harlem,0.041684035014589414
+37,Northern Manhattan,completion,Lower/central neighborhoods,-0.1969796454366382
+37,Northern Manhattan,completion,Midtown East,-0.16227180527383367
+37,Northern Manhattan,completion,Midtown West,-0.24169952932196923
+37,Northern Manhattan,completion,Northern Manhattan,0.0
+37,Northern Manhattan,completion,Upper East Side,-0.2099370188943317
+37,Northern Manhattan,completion,Upper West Side,0.0
+37,Northern Manhattan,wait,Downtown,-2.0974716013191643
+37,Northern Manhattan,wait,Harlem/East Harlem,-2.083784910379325
+37,Northern Manhattan,wait,Lower/central neighborhoods,-0.0041584591814401405
+37,Northern Manhattan,wait,Midtown East,1.0158215010141989
+37,Northern Manhattan,wait,Midtown West,0.6717974812364839
+37,Northern Manhattan,wait,Northern Manhattan,-16.3608
+37,Northern Manhattan,wait,Upper East Side,2.1728481455563333
+37,Northern Manhattan,wait,Upper West Side,1.381132075471698
+37,Upper East Side,completion,Downtown,1.245877610846464
+37,Upper East Side,completion,Harlem/East Harlem,0.08336807002917883
+37,Upper East Side,completion,Lower/central neighborhoods,0.1094331363536879
+37,Upper East Side,completion,Midtown East,0.18255578093306293
+37,Upper East Side,completion,Midtown West,0.39435186363058133
+37,Upper East Side,completion,Northern Manhattan,0.0
+37,Upper East Side,completion,Upper East Side,0.8047585724282715
+37,Upper East Side,completion,Upper West Side,0.0
+37,Upper East Side,wait,Downtown,-5.492121656284353
+37,Upper East Side,wait,Harlem/East Harlem,-5.9854105877448935
+37,Upper East Side,wait,Lower/central neighborhoods,-2.5408185598599258
+37,Upper East Side,wait,Midtown East,-1.2407707910750507
+37,Upper East Side,wait,Midtown West,-2.5941992112962726
+37,Upper East Side,wait,Northern Manhattan,-0.9672
+37,Upper East Side,wait,Upper East Side,-3.8166550034989504
+37,Upper East Side,wait,Upper West Side,-5.435849056603773
+37,Upper West Side,completion,Downtown,-0.07328691828508616
+37,Upper West Side,completion,Harlem/East Harlem,0.041684035014589414
+37,Upper West Side,completion,Lower/central neighborhoods,0.15320639089516305
+37,Upper West Side,completion,Midtown East,-0.385395537525355
+37,Upper West Side,completion,Midtown West,0.48339905864393845
+37,Upper West Side,completion,Northern Manhattan,0.0
+37,Upper West Side,completion,Upper East Side,0.06997900629811056
+37,Upper West Side,completion,Upper West Side,0.0
+37,Upper West Side,wait,Downtown,1.4990839135214364
+37,Upper West Side,wait,Harlem/East Harlem,-7.708211754897874
+37,Upper West Side,wait,Lower/central neighborhoods,1.3812650470562486
+37,Upper West Side,wait,Midtown East,1.4947261663286002
+37,Upper West Side,wait,Midtown West,-3.4859432642157486
+37,Upper West Side,wait,Northern Manhattan,-2.3736
+37,Upper West Side,wait,Upper East Side,0.30230930720783766
+37,Upper West Side,wait,Upper West Side,-13.089308176100628
+37,border,completion,Downtown,-6.522535727372664
+37,border,completion,Harlem/East Harlem,0.041684035014589414
+37,border,completion,Lower/central neighborhoods,2.8890347997373604
+37,border,completion,Midtown East,-9.310344827586206
+37,border,completion,Midtown West,-6.780307848874189
+37,border,completion,Northern Manhattan,-0.16
+37,border,completion,Upper East Side,-5.913226032190343
+37,border,completion,Upper West Side,0.0
+37,border,wait,Downtown,15.545621106632467
+37,border,wait,Harlem/East Harlem,-29.217173822426012
+37,border,wait,Lower/central neighborhoods,-99.65681768439484
+37,border,wait,Midtown East,32.183772819472615
+37,border,wait,Midtown West,23.61366238392062
+37,border,wait,Northern Manhattan,-7.348
+37,border,wait,Upper East Side,14.755073477956612
+37,border,wait,Upper West Side,-153.51006289308177
+37,gap,completion,Downtown,-1.6489556614144372
+37,gap,completion,Harlem/East Harlem,-0.16673614005835766
+37,gap,completion,Lower/central neighborhoods,-0.48150579995622667
+37,gap,completion,Midtown East,1.2778904665314401
+37,gap,completion,Midtown West,0.3434677521943775
+37,gap,completion,Northern Manhattan,0.16
+37,gap,completion,Upper East Side,1.119664100769769
+37,gap,completion,Upper West Side,0.0
+37,gap,wait,Downtown,12.515207035544156
+37,gap,wait,Harlem/East Harlem,4.353063776573574
+37,gap,wait,Lower/central neighborhoods,0.26001313197636283
+37,gap,wait,Midtown East,1.3837728194726167
+37,gap,wait,Midtown West,4.991604121613026
+37,gap,wait,Northern Manhattan,7.612
+37,gap,wait,Upper East Side,-5.790762771168652
+37,gap,wait,Upper West Side,20.296855345911943
+37,joint,completion,Downtown,6.4858922682301205
+37,joint,completion,Harlem/East Harlem,0.08336807002917883
+37,joint,completion,Lower/central neighborhoods,1.9041365725541695
+37,joint,completion,Midtown East,4.036511156186613
+37,joint,completion,Midtown West,4.579570029258364
+37,joint,completion,Northern Manhattan,0.0
+37,joint,completion,Upper East Side,3.7438768369489153
+37,joint,completion,Upper West Side,0.0
+37,joint,wait,Downtown,-22.1931110296812
+37,joint,wait,Harlem/East Harlem,-30.7157148812005
+37,joint,wait,Lower/central neighborhoods,-7.427226964324798
+37,joint,wait,Midtown East,-11.014807302231237
+37,joint,wait,Midtown West,-15.887164482890217
+37,joint,wait,Northern Manhattan,-19.5824
+37,joint,wait,Upper East Side,-12.396081175647305
+37,joint,wait,Upper West Side,-17.491194968553458
+37,sum,completion,Downtown,8.13484792964456
+37,sum,completion,Harlem/East Harlem,0.25010421008753647
+37,sum,completion,Lower/central neighborhoods,2.385642372510396
+37,sum,completion,Midtown East,2.7586206896551726
+37,sum,completion,Midtown West,4.236102277063987
+37,sum,completion,Northern Manhattan,-0.16
+37,sum,completion,Upper East Side,2.624212736179146
+37,sum,completion,Upper West Side,0.0
+37,sum,wait,Downtown,-34.708318065225356
+37,sum,wait,Harlem/East Harlem,-35.068778657774075
+37,sum,wait,Lower/central neighborhoods,-7.68724009630116
+37,sum,wait,Midtown East,-12.398580121703853
+37,sum,wait,Midtown West,-20.878768604503243
+37,sum,wait,Northern Manhattan,-27.1944
+37,sum,wait,Upper East Side,-6.605318404478656
+37,sum,wait,Upper West Side,-37.78805031446541
+38,Downtown,completion,Downtown,1.5395381385584326
+38,Downtown,completion,Harlem/East Harlem,0.0
+38,Downtown,completion,Lower/central neighborhoods,0.5554491476728596
+38,Downtown,completion,Midtown East,0.21912350597609562
+38,Downtown,completion,Midtown West,0.930291831273098
+38,Downtown,completion,Northern Manhattan,0.0
+38,Downtown,completion,Upper East Side,0.5031074282332051
+38,Downtown,completion,Upper West Side,-0.6253006253006252
+38,Downtown,wait,Downtown,-3.2095871238628413
+38,Downtown,wait,Harlem/East Harlem,1.2144540455616657
+38,Downtown,wait,Lower/central neighborhoods,-3.5165677073357595
+38,Downtown,wait,Midtown East,-0.4155378486055777
+38,Downtown,wait,Midtown West,-2.018605836625462
+38,Downtown,wait,Northern Manhattan,2.402409638554217
+38,Downtown,wait,Upper East Side,-2.522047943178455
+38,Downtown,wait,Upper West Side,-1.647907647907648
+38,Harlem/East Harlem,completion,Downtown,0.4548635409377187
+38,Harlem/East Harlem,completion,Harlem/East Harlem,0.7069913589945012
+38,Harlem/East Harlem,completion,Lower/central neighborhoods,0.01915341888527102
+38,Harlem/East Harlem,completion,Midtown East,0.3386454183266932
+38,Harlem/East Harlem,completion,Midtown West,0.22938702688925705
+38,Harlem/East Harlem,completion,Northern Manhattan,0.0
+38,Harlem/East Harlem,completion,Upper East Side,0.858242083456644
+38,Harlem/East Harlem,completion,Upper West Side,0.1924001924001924
+38,Harlem/East Harlem,wait,Downtown,-1.0454863540937718
+38,Harlem/East Harlem,wait,Harlem/East Harlem,-0.8637077769049486
+38,Harlem/East Harlem,wait,Lower/central neighborhoods,-0.04347826086956526
+38,Harlem/East Harlem,wait,Midtown East,-2.00398406374502
+38,Harlem/East Harlem,wait,Midtown West,0.23690582388173825
+38,Harlem/East Harlem,wait,Northern Manhattan,-3.157429718875502
+38,Harlem/East Harlem,wait,Upper East Side,-3.280852323172536
+38,Harlem/East Harlem,wait,Upper West Side,-5.168350168350169
+38,Lower/central neighborhoods,completion,Downtown,1.4695591322603219
+38,Lower/central neighborhoods,completion,Harlem/East Harlem,0.31421838177533384
+38,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.11492051331162613
+38,Lower/central neighborhoods,completion,Midtown East,1.0756972111553784
+38,Lower/central neighborhoods,completion,Midtown West,0.7263922518159807
+38,Lower/central neighborhoods,completion,Northern Manhattan,0.0
+38,Lower/central neighborhoods,completion,Upper East Side,0.17756732761171948
+38,Lower/central neighborhoods,completion,Upper West Side,0.2886002886002886
+38,Lower/central neighborhoods,wait,Downtown,-3.7274317704688595
+38,Lower/central neighborhoods,wait,Harlem/East Harlem,-0.23055773762765122
+38,Lower/central neighborhoods,wait,Lower/central neighborhoods,0.38785673242673835
+38,Lower/central neighborhoods,wait,Midtown East,-4.511752988047808
+38,Lower/central neighborhoods,wait,Midtown West,-2.1586593602650694
+38,Lower/central neighborhoods,wait,Northern Manhattan,2.6819277108433734
+38,Lower/central neighborhoods,wait,Upper East Side,1.489197987570287
+38,Lower/central neighborhoods,wait,Upper West Side,-7.476671476671477
+38,Midtown East,completion,Downtown,1.1896431070678797
+38,Midtown East,completion,Harlem/East Harlem,0.19638648860958366
+38,Midtown East,completion,Lower/central neighborhoods,-0.07661367554108409
+38,Midtown East,completion,Midtown East,1.0159362549800797
+38,Midtown East,completion,Midtown West,1.006754173569517
+38,Midtown East,completion,Northern Manhattan,-0.08032128514056225
+38,Midtown East,completion,Upper East Side,-0.05918910920390648
+38,Midtown East,completion,Upper West Side,-0.481000481000481
+38,Midtown East,wait,Downtown,-3.5045486354093773
+38,Midtown East,wait,Harlem/East Harlem,2.8582089552238807
+38,Midtown East,wait,Lower/central neighborhoods,1.2200727829917641
+38,Midtown East,wait,Midtown East,-4.010159362549801
+38,Midtown East,wait,Midtown West,-3.4894864279342426
+38,Midtown East,wait,Northern Manhattan,1.167871485943775
+38,Midtown East,wait,Upper East Side,2.586564072210713
+38,Midtown East,wait,Upper West Side,-2.8003848003848004
+38,Midtown West,completion,Downtown,0.9447165850244926
+38,Midtown West,completion,Harlem/East Harlem,0.2749410840534171
+38,Midtown West,completion,Lower/central neighborhoods,0.24899444550852326
+38,Midtown West,completion,Midtown East,2.231075697211155
+38,Midtown West,completion,Midtown West,1.159678858162355
+38,Midtown West,completion,Northern Manhattan,-0.08032128514056225
+38,Midtown West,completion,Upper East Side,0.2959455460195324
+38,Midtown West,completion,Upper West Side,0.3848003848003848
+38,Midtown West,wait,Downtown,-3.722183344996501
+38,Midtown West,wait,Harlem/East Harlem,3.3978790259230167
+38,Midtown West,wait,Lower/central neighborhoods,0.025857115495115813
+38,Midtown West,wait,Midtown East,-9.302589641434263
+38,Midtown West,wait,Midtown West,-2.6794953485408435
+38,Midtown West,wait,Northern Manhattan,2.936546184738956
+38,Midtown West,wait,Upper East Side,0.3409292690145013
+38,Midtown West,wait,Upper West Side,-10.247715247715247
+38,Northern Manhattan,completion,Downtown,-0.03498950314905528
+38,Northern Manhattan,completion,Harlem/East Harlem,0.1571091908876669
+38,Northern Manhattan,completion,Lower/central neighborhoods,0.1915341888527102
+38,Northern Manhattan,completion,Midtown East,0.1593625498007968
+38,Northern Manhattan,completion,Midtown West,0.1784121320249777
+38,Northern Manhattan,completion,Northern Manhattan,0.24096385542168675
+38,Northern Manhattan,completion,Upper East Side,0.32554010062148564
+38,Northern Manhattan,completion,Upper West Side,0.19240019240019238
+38,Northern Manhattan,wait,Downtown,-0.6990902729181245
+38,Northern Manhattan,wait,Harlem/East Harlem,1.659858601728201
+38,Northern Manhattan,wait,Lower/central neighborhoods,-1.049032752346294
+38,Northern Manhattan,wait,Midtown East,-1.5147410358565736
+38,Northern Manhattan,wait,Midtown West,0.6226583407671722
+38,Northern Manhattan,wait,Northern Manhattan,-20.012048192771083
+38,Northern Manhattan,wait,Upper East Side,-1.387392719739568
+38,Northern Manhattan,wait,Upper West Side,-2.629148629148629
+38,Upper East Side,completion,Downtown,0.5248425472358292
+38,Upper East Side,completion,Harlem/East Harlem,0.3534956794972506
+38,Upper East Side,completion,Lower/central neighborhoods,-0.32560812104960735
+38,Upper East Side,completion,Midtown East,1.1752988047808766
+38,Upper East Side,completion,Midtown West,0.5989550146552822
+38,Upper East Side,completion,Northern Manhattan,-0.08032128514056225
+38,Upper East Side,completion,Upper East Side,0.5622965374371116
+38,Upper East Side,completion,Upper West Side,-1.1063011063011063
+38,Upper East Side,wait,Downtown,1.0531840447865641
+38,Upper East Side,wait,Harlem/East Harlem,1.9241948153967008
+38,Upper East Side,wait,Lower/central neighborhoods,0.41007469833365273
+38,Upper East Side,wait,Midtown East,-5.532669322709164
+38,Upper East Side,wait,Midtown West,-0.5319230279087549
+38,Upper East Side,wait,Northern Manhattan,0.6771084337349398
+38,Upper East Side,wait,Upper East Side,-4.127256584788399
+38,Upper East Side,wait,Upper West Side,-2.9047619047619047
+38,Upper West Side,completion,Downtown,0.244926522043387
+38,Upper West Side,completion,Harlem/East Harlem,0.31421838177533384
+38,Upper West Side,completion,Lower/central neighborhoods,0.11492051331162613
+38,Upper West Side,completion,Midtown East,0.199203187250996
+38,Upper West Side,completion,Midtown West,0.40779915891423474
+38,Upper West Side,completion,Northern Manhattan,-0.08032128514056225
+38,Upper West Side,completion,Upper East Side,0.3847292098253921
+38,Upper West Side,completion,Upper West Side,0.2405002405002405
+38,Upper West Side,wait,Downtown,-1.3058082575227432
+38,Upper West Side,wait,Harlem/East Harlem,3.3295365278868814
+38,Upper West Side,wait,Lower/central neighborhoods,-2.424248228308753
+38,Upper West Side,wait,Midtown East,-1.486653386454183
+38,Upper West Side,wait,Midtown West,-0.17573595004460316
+38,Upper West Side,wait,Northern Manhattan,1.5068273092369477
+38,Upper West Side,wait,Upper East Side,-1.6916247410476473
+38,Upper West Side,wait,Upper West Side,-6.651274651274651
+38,border,completion,Downtown,-1.9944016794961512
+38,border,completion,Harlem/East Harlem,0.03927729772191664
+38,border,completion,Lower/central neighborhoods,3.4476153993487837
+38,border,completion,Midtown East,-5.936254980079681
+38,border,completion,Midtown West,2.2938702688925705
+38,border,completion,Northern Manhattan,0.08032128514056225
+38,border,completion,Upper East Side,-1.1837821840781295
+38,border,completion,Upper West Side,1.9721019721019721
+38,border,wait,Downtown,10.543736878936318
+38,border,wait,Harlem/East Harlem,-7.200314218381775
+38,border,wait,Lower/central neighborhoods,-3.777054204175445
+38,border,wait,Midtown East,21.21235059760956
+38,border,wait,Midtown West,-3.204791640117242
+38,border,wait,Northern Manhattan,-49.81767068273092
+38,border,wait,Upper East Side,5.076945841965078
+38,border,wait,Upper West Side,-34.48725348725349
+38,gap,completion,Downtown,-2.169349195241428
+38,gap,completion,Harlem/East Harlem,-0.31421838177533384
+38,gap,completion,Lower/central neighborhoods,1.6855008619038498
+38,gap,completion,Midtown East,-1.6334661354581674
+38,gap,completion,Midtown West,-1.0449853447177264
+38,gap,completion,Northern Manhattan,0.321285140562249
+38,gap,completion,Upper East Side,1.6572950577093815
+38,gap,completion,Upper West Side,5.868205868205869
+38,gap,wait,Downtown,2.7687193841847457
+38,gap,wait,Harlem/East Harlem,-28.412804399057343
+38,gap,wait,Lower/central neighborhoods,-3.849071059184063
+38,gap,wait,Midtown East,12.60199203187251
+38,gap,wait,Midtown West,-2.287370969797375
+38,gap,wait,Northern Manhattan,-24.922088353413656
+38,gap,wait,Upper East Side,-13.980171648416691
+38,gap,wait,Upper West Side,10.420875420875419
+38,joint,completion,Downtown,4.163750874737579
+38,joint,completion,Harlem/East Harlem,2.0031421838177534
+38,joint,completion,Lower/central neighborhoods,2.5282512928557748
+38,joint,completion,Midtown East,4.780876494023905
+38,joint,completion,Midtown West,4.192685102586976
+38,joint,completion,Northern Manhattan,0.24096385542168675
+38,joint,completion,Upper East Side,4.705534181710565
+38,joint,completion,Upper West Side,4.954304954304955
+38,joint,wait,Downtown,-13.39223233030091
+38,joint,wait,Harlem/East Harlem,-15.1229379418696
+38,joint,wait,Lower/central neighborhoods,-8.838536678797166
+38,joint,wait,Midtown East,-16.17609561752988
+38,joint,wait,Midtown West,-12.48171275646744
+38,joint,wait,Northern Manhattan,-36.71887550200803
+38,joint,wait,Upper East Side,-22.572654631547795
+38,joint,wait,Upper West Side,-29.105339105339105
+38,sum,completion,Downtown,6.3331000699790065
+38,sum,completion,Harlem/East Harlem,2.3173605655930873
+38,sum,completion,Lower/central neighborhoods,0.8427504309519249
+38,sum,completion,Midtown East,6.414342629482071
+38,sum,completion,Midtown West,5.237670447304702
+38,sum,completion,Northern Manhattan,-0.08032128514056225
+38,sum,completion,Upper East Side,3.048239124001184
+38,sum,completion,Upper West Side,-0.9139009139009141
+38,sum,wait,Downtown,-16.160951714485655
+38,sum,wait,Harlem/East Harlem,13.289866457187745
+38,sum,wait,Lower/central neighborhoods,-4.989465619613101
+38,sum,wait,Midtown East,-28.77808764940239
+38,sum,wait,Midtown West,-10.194341786670066
+38,sum,wait,Northern Manhattan,-11.796787148594378
+38,sum,wait,Upper East Side,-8.592482983131104
+38,sum,wait,Upper West Side,-39.526214526214524
+43,Downtown,completion,Downtown,0.045662100456621
+43,Downtown,completion,Harlem/East Harlem,0.05707762557077625
+43,Downtown,completion,Lower/central neighborhoods,0.0
+43,Downtown,completion,Midtown East,-0.0963159162051529
+43,Downtown,completion,Midtown West,0.014297969688304261
+43,Downtown,completion,Northern Manhattan,0.0
+43,Downtown,completion,Upper East Side,-0.1342281879194631
+43,Downtown,completion,Upper West Side,-0.05405405405405406
+43,Downtown,wait,Downtown,-3.0470319634703196
+43,Downtown,wait,Harlem/East Harlem,1.740296803652968
+43,Downtown,wait,Lower/central neighborhoods,-7.139198482333413
+43,Downtown,wait,Midtown East,-3.0683843005056586
+43,Downtown,wait,Midtown West,-2.3720331712896767
+43,Downtown,wait,Northern Manhattan,2.5805047867711055
+43,Downtown,wait,Upper East Side,-0.6791946308724832
+43,Downtown,wait,Upper West Side,-0.5151351351351351
+43,Harlem/East Harlem,completion,Downtown,0.0
+43,Harlem/East Harlem,completion,Harlem/East Harlem,0.05707762557077625
+43,Harlem/East Harlem,completion,Lower/central neighborhoods,0.0
+43,Harlem/East Harlem,completion,Midtown East,-0.024078979051288224
+43,Harlem/East Harlem,completion,Midtown West,0.028595939376608523
+43,Harlem/East Harlem,completion,Northern Manhattan,0.0
+43,Harlem/East Harlem,completion,Upper East Side,0.06711409395973154
+43,Harlem/East Harlem,completion,Upper West Side,0.05405405405405406
+43,Harlem/East Harlem,wait,Downtown,0.05251141552511415
+43,Harlem/East Harlem,wait,Harlem/East Harlem,-25.56107305936073
+43,Harlem/East Harlem,wait,Lower/central neighborhoods,-2.05620109082286
+43,Harlem/East Harlem,wait,Midtown East,-3.478449313749097
+43,Harlem/East Harlem,wait,Midtown West,-4.231913068344295
+43,Harlem/East Harlem,wait,Northern Manhattan,-9.29590948651001
+43,Harlem/East Harlem,wait,Upper East Side,-6.700335570469798
+43,Harlem/East Harlem,wait,Upper West Side,-4.293513513513513
+43,Lower/central neighborhoods,completion,Downtown,0.091324200913242
+43,Lower/central neighborhoods,completion,Harlem/East Harlem,0.0
+43,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.0
+43,Lower/central neighborhoods,completion,Midtown East,-0.07223693715386467
+43,Lower/central neighborhoods,completion,Midtown West,0.042893909064912784
+43,Lower/central neighborhoods,completion,Northern Manhattan,0.0
+43,Lower/central neighborhoods,completion,Upper East Side,-0.03355704697986577
+43,Lower/central neighborhoods,completion,Upper West Side,0.0
+43,Lower/central neighborhoods,wait,Downtown,-0.27214611872146116
+43,Lower/central neighborhoods,wait,Harlem/East Harlem,-1.1015981735159817
+43,Lower/central neighborhoods,wait,Lower/central neighborhoods,-11.859615840645008
+43,Lower/central neighborhoods,wait,Midtown East,-3.9393209727907537
+43,Lower/central neighborhoods,wait,Midtown West,-4.0690591935945095
+43,Lower/central neighborhoods,wait,Northern Manhattan,-0.3785900783289817
+43,Lower/central neighborhoods,wait,Upper East Side,-2.7842281879194632
+43,Lower/central neighborhoods,wait,Upper West Side,-2.591891891891892
+43,Midtown East,completion,Downtown,0.045662100456621
+43,Midtown East,completion,Harlem/East Harlem,0.05707762557077625
+43,Midtown East,completion,Lower/central neighborhoods,0.0
+43,Midtown East,completion,Midtown East,-0.04815795810257645
+43,Midtown East,completion,Midtown West,0.12868172719473836
+43,Midtown East,completion,Northern Manhattan,0.0
+43,Midtown East,completion,Upper East Side,0.0
+43,Midtown East,completion,Upper West Side,0.10810810810810811
+43,Midtown East,wait,Downtown,-1.5940639269406394
+43,Midtown East,wait,Harlem/East Harlem,-12.31906392694064
+43,Midtown East,wait,Lower/central neighborhoods,-5.848233341237846
+43,Midtown East,wait,Midtown East,-8.442330845172165
+43,Midtown East,wait,Midtown West,-6.987989705461825
+43,Midtown East,wait,Northern Manhattan,-2.6979982593559617
+43,Midtown East,wait,Upper East Side,-7.30503355704698
+43,Midtown East,wait,Upper West Side,-5.952972972972973
+43,Midtown West,completion,Downtown,0.0
+43,Midtown West,completion,Harlem/East Harlem,0.05707762557077625
+43,Midtown West,completion,Lower/central neighborhoods,0.0
+43,Midtown West,completion,Midtown East,0.12039489525644112
+43,Midtown West,completion,Midtown West,0.1429796968830426
+43,Midtown West,completion,Northern Manhattan,0.0
+43,Midtown West,completion,Upper East Side,0.06711409395973154
+43,Midtown West,completion,Upper West Side,0.10810810810810811
+43,Midtown West,wait,Downtown,-2.0484018264840183
+43,Midtown West,wait,Harlem/East Harlem,-9.283675799086758
+43,Midtown West,wait,Lower/central neighborhoods,-13.627223144415462
+43,Midtown West,wait,Midtown East,-8.525884902480135
+43,Midtown West,wait,Midtown West,-15.350300257363454
+43,Midtown West,wait,Northern Manhattan,-1.606614447345518
+43,Midtown West,wait,Upper East Side,-9.235234899328859
+43,Midtown West,wait,Upper West Side,-12.64864864864865
+43,Northern Manhattan,completion,Downtown,-0.045662100456621
+43,Northern Manhattan,completion,Harlem/East Harlem,0.05707762557077625
+43,Northern Manhattan,completion,Lower/central neighborhoods,0.0
+43,Northern Manhattan,completion,Midtown East,-0.04815795810257645
+43,Northern Manhattan,completion,Midtown West,0.028595939376608523
+43,Northern Manhattan,completion,Northern Manhattan,0.0
+43,Northern Manhattan,completion,Upper East Side,-0.03355704697986577
+43,Northern Manhattan,completion,Upper West Side,0.10810810810810811
+43,Northern Manhattan,wait,Downtown,-0.6515981735159817
+43,Northern Manhattan,wait,Harlem/East Harlem,-5.8521689497716896
+43,Northern Manhattan,wait,Lower/central neighborhoods,-2.924828076831871
+43,Northern Manhattan,wait,Midtown East,-1.9198169997592103
+43,Northern Manhattan,wait,Midtown West,-1.9187875321704317
+43,Northern Manhattan,wait,Northern Manhattan,-10.006962576153176
+43,Northern Manhattan,wait,Upper East Side,-2.316778523489933
+43,Northern Manhattan,wait,Upper West Side,0.6908108108108109
+43,Upper East Side,completion,Downtown,-0.045662100456621
+43,Upper East Side,completion,Harlem/East Harlem,0.05707762557077625
+43,Upper East Side,completion,Lower/central neighborhoods,0.0
+43,Upper East Side,completion,Midtown East,0.024078979051288224
+43,Upper East Side,completion,Midtown West,0.08578781812982557
+43,Upper East Side,completion,Northern Manhattan,0.0
+43,Upper East Side,completion,Upper East Side,-0.03355704697986577
+43,Upper East Side,completion,Upper West Side,0.10810810810810811
+43,Upper East Side,wait,Downtown,-1.9461187214611873
+43,Upper East Side,wait,Harlem/East Harlem,-15.605593607305936
+43,Upper East Side,wait,Lower/central neighborhoods,-6.644059758121887
+43,Upper East Side,wait,Midtown East,-4.668432458463761
+43,Upper East Side,wait,Midtown West,-6.244638261366886
+43,Upper East Side,wait,Northern Manhattan,-4.570931244560487
+43,Upper East Side,wait,Upper East Side,-12.778523489932885
+43,Upper East Side,wait,Upper West Side,-11.898378378378379
+43,Upper West Side,completion,Downtown,-0.091324200913242
+43,Upper West Side,completion,Harlem/East Harlem,0.05707762557077625
+43,Upper West Side,completion,Lower/central neighborhoods,0.0
+43,Upper West Side,completion,Midtown East,-0.024078979051288224
+43,Upper West Side,completion,Midtown West,0.08578781812982557
+43,Upper West Side,completion,Northern Manhattan,0.0
+43,Upper West Side,completion,Upper East Side,0.0
+43,Upper West Side,completion,Upper West Side,0.10810810810810811
+43,Upper West Side,wait,Downtown,2.6762557077625573
+43,Upper West Side,wait,Harlem/East Harlem,-11.708333333333334
+43,Upper West Side,wait,Lower/central neighborhoods,-2.0569124970358073
+43,Upper West Side,wait,Midtown East,-4.830965567059956
+43,Upper West Side,wait,Midtown West,-3.2413497283385757
+43,Upper West Side,wait,Northern Manhattan,-3.816362053959965
+43,Upper West Side,wait,Upper East Side,-5.215771812080537
+43,Upper West Side,wait,Upper West Side,-10.674594594594595
+43,border,completion,Downtown,-22.922374429223744
+43,border,completion,Harlem/East Harlem,0.05707762557077625
+43,border,completion,Lower/central neighborhoods,0.0
+43,border,completion,Midtown East,-26.799903684083795
+43,border,completion,Midtown West,-1.0294538175579069
+43,border,completion,Northern Manhattan,-2.6109660574412534
+43,border,completion,Upper East Side,-1.8791946308724832
+43,border,completion,Upper West Side,0.10810810810810811
+43,border,wait,Downtown,63.71369863013699
+43,border,wait,Harlem/East Harlem,-21.47888127853881
+43,border,wait,Lower/central neighborhoods,-69.68129001659948
+43,border,wait,Midtown East,104.45701902239345
+43,border,wait,Midtown West,-7.593365742064627
+43,border,wait,Northern Manhattan,8.667536988685816
+43,border,wait,Upper East Side,6.90503355704698
+43,border,wait,Upper West Side,-56.07945945945946
+43,gap,completion,Downtown,0.04566210045662103
+43,gap,completion,Harlem/East Harlem,-0.3424657534246575
+43,gap,completion,Lower/central neighborhoods,0.0
+43,gap,completion,Midtown East,0.28894774861545874
+43,gap,completion,Midtown West,-0.4003431512725193
+43,gap,completion,Northern Manhattan,0.0
+43,gap,completion,Upper East Side,0.20134228187919462
+43,gap,completion,Upper West Side,-0.43243243243243246
+43,gap,wait,Downtown,-0.8442922374429221
+43,gap,wait,Harlem/East Harlem,18.35730593607306
+43,gap,wait,Lower/central neighborhoods,14.068532131847284
+43,gap,wait,Midtown East,24.240549000722368
+43,gap,wait,Midtown West,16.830140120102946
+43,gap,wait,Northern Manhattan,5.912097476066146
+43,gap,wait,Upper East Side,11.253355704697986
+43,gap,wait,Upper West Side,0.2605405405405386
+43,joint,completion,Downtown,0.045662100456621
+43,joint,completion,Harlem/East Harlem,0.05707762557077625
+43,joint,completion,Lower/central neighborhoods,0.0
+43,joint,completion,Midtown East,0.12039489525644112
+43,joint,completion,Midtown West,0.15727766657134687
+43,joint,completion,Northern Manhattan,0.0
+43,joint,completion,Upper East Side,0.10067114093959731
+43,joint,completion,Upper West Side,0.10810810810810811
+43,joint,wait,Downtown,-7.674885844748858
+43,joint,wait,Harlem/East Harlem,-61.33390410958904
+43,joint,wait,Lower/central neighborhoods,-38.08774009959687
+43,joint,wait,Midtown East,-14.633036359258368
+43,joint,wait,Midtown West,-27.58593079782671
+43,joint,wait,Northern Manhattan,-23.88076588337685
+43,joint,wait,Upper East Side,-35.761744966442954
+43,joint,wait,Upper West Side,-47.623783783783786
+43,sum,completion,Downtown,0.0
+43,sum,completion,Harlem/East Harlem,0.3995433789954338
+43,sum,completion,Lower/central neighborhoods,0.0
+43,sum,completion,Midtown East,-0.16855285335901762
+43,sum,completion,Midtown West,0.5576208178438662
+43,sum,completion,Northern Manhattan,0.0
+43,sum,completion,Upper East Side,-0.1006711409395973
+43,sum,completion,Upper West Side,0.5405405405405406
+43,sum,wait,Downtown,-6.830593607305936
+43,sum,wait,Harlem/East Harlem,-79.6912100456621
+43,sum,wait,Lower/central neighborhoods,-52.156272231444156
+43,sum,wait,Midtown East,-38.87358535998074
+43,sum,wait,Midtown West,-44.41607091792965
+43,sum,wait,Northern Manhattan,-29.792863359442993
+43,sum,wait,Upper East Side,-47.01510067114094
+43,sum,wait,Upper West Side,-47.884324324324325
+44,Downtown,completion,Downtown,0.3785271851342051
+44,Downtown,completion,Harlem/East Harlem,0.4051316677920324
+44,Downtown,completion,Lower/central neighborhoods,0.34710170079833386
+44,Downtown,completion,Midtown East,0.8998659774076201
+44,Downtown,completion,Midtown West,0.12445550715619166
+44,Downtown,completion,Northern Manhattan,-0.3132832080200501
+44,Downtown,completion,Upper East Side,-0.4704498676859747
+44,Downtown,completion,Upper West Side,-0.12620950778291964
+44,Downtown,wait,Downtown,-1.919476944253269
+44,Downtown,wait,Harlem/East Harlem,-1.361580013504389
+44,Downtown,wait,Lower/central neighborhoods,-1.7129468934397778
+44,Downtown,wait,Midtown East,-3.2848937392303275
+44,Downtown,wait,Midtown West,1.0749222153080273
+44,Downtown,wait,Northern Manhattan,1.4862155388471179
+44,Downtown,wait,Upper East Side,0.766539253160835
+44,Downtown,wait,Upper West Side,-0.4059739167017249
+44,Harlem/East Harlem,completion,Downtown,0.1720578114246387
+44,Harlem/East Harlem,completion,Harlem/East Harlem,0.5739365293720459
+44,Harlem/East Harlem,completion,Lower/central neighborhoods,0.3123915307185005
+44,Harlem/East Harlem,completion,Midtown East,0.4595060310166571
+44,Harlem/East Harlem,completion,Midtown West,0.44803982576228996
+44,Harlem/East Harlem,completion,Northern Manhattan,1.0025062656641603
+44,Harlem/East Harlem,completion,Upper East Side,0.20582181711261396
+44,Harlem/East Harlem,completion,Upper West Side,0.1682793437105595
+44,Harlem/East Harlem,wait,Downtown,-1.0643496214728148
+44,Harlem/East Harlem,wait,Harlem/East Harlem,-2.812626603646185
+44,Harlem/East Harlem,wait,Lower/central neighborhoods,-1.53540437348143
+44,Harlem/East Harlem,wait,Midtown East,-2.270917097453571
+44,Harlem/East Harlem,wait,Midtown West,-1.5477286869943996
+44,Harlem/East Harlem,wait,Northern Manhattan,-3.661654135338346
+44,Harlem/East Harlem,wait,Upper East Side,-1.0002940311673036
+44,Harlem/East Harlem,wait,Upper West Side,0.6802692469499368
+44,Lower/central neighborhoods,completion,Downtown,0.3785271851342051
+44,Lower/central neighborhoods,completion,Harlem/East Harlem,0.4051316677920324
+44,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.9024644220756681
+44,Lower/central neighborhoods,completion,Midtown East,1.225349416044419
+44,Lower/central neighborhoods,completion,Midtown West,0.42314872433105166
+44,Lower/central neighborhoods,completion,Northern Manhattan,0.0
+44,Lower/central neighborhoods,completion,Upper East Side,0.029403116730373418
+44,Lower/central neighborhoods,completion,Upper West Side,0.2944888514934792
+44,Lower/central neighborhoods,wait,Downtown,-2.3479008947006195
+44,Lower/central neighborhoods,wait,Harlem/East Harlem,-3.858879135719109
+44,Lower/central neighborhoods,wait,Lower/central neighborhoods,-3.7127733425893785
+44,Lower/central neighborhoods,wait,Midtown East,-4.782500478652116
+44,Lower/central neighborhoods,wait,Midtown West,-1.9520846297448662
+44,Lower/central neighborhoods,wait,Northern Manhattan,-1.1491228070175439
+44,Lower/central neighborhoods,wait,Upper East Side,0.4783887092031754
+44,Lower/central neighborhoods,wait,Upper West Side,0.11653344551956267
+44,Midtown East,completion,Downtown,0.5505849965588437
+44,Midtown East,completion,Harlem/East Harlem,0.2025658338960162
+44,Midtown East,completion,Lower/central neighborhoods,0.9718847622353349
+44,Midtown East,completion,Midtown East,0.9573042312847023
+44,Midtown East,completion,Midtown West,0.29869321717485997
+44,Midtown East,completion,Northern Manhattan,0.18796992481203006
+44,Midtown East,completion,Upper East Side,-0.3234342840341076
+44,Midtown East,completion,Upper West Side,-0.37862852334875896
+44,Midtown East,wait,Downtown,-3.4287680660702
+44,Midtown East,wait,Harlem/East Harlem,-0.7829169480081026
+44,Midtown East,wait,Lower/central neighborhoods,-4.993231516834433
+44,Midtown East,wait,Midtown East,-2.708213670304423
+44,Midtown East,wait,Midtown West,-2.9503422526446794
+44,Midtown East,wait,Northern Manhattan,-2.8464912280701755
+44,Midtown East,wait,Upper East Side,2.793296089385475
+44,Midtown East,wait,Upper West Side,2.091712242322255
+44,Midtown West,completion,Downtown,1.1355815554026152
+44,Midtown West,completion,Harlem/East Harlem,0.5064145847400405
+44,Midtown West,completion,Lower/central neighborhoods,1.2322110378340854
+44,Midtown West,completion,Midtown East,1.4933946008041357
+44,Midtown West,completion,Midtown West,1.0703173615432482
+44,Midtown West,completion,Northern Manhattan,0.18796992481203006
+44,Midtown West,completion,Upper East Side,0.17641870038224053
+44,Midtown West,completion,Upper West Side,0.33655868742111905
+44,Midtown West,wait,Downtown,-5.070543702684102
+44,Midtown West,wait,Harlem/East Harlem,-5.12525320729237
+44,Midtown West,wait,Lower/central neighborhoods,-6.727351614022909
+44,Midtown West,wait,Midtown East,-8.169059927244879
+44,Midtown West,wait,Midtown West,-6.0657125077784695
+44,Midtown West,wait,Northern Manhattan,-0.9404761904761905
+44,Midtown West,wait,Upper East Side,-2.7106733313731257
+44,Midtown West,wait,Upper West Side,-1.1564997896508205
+44,Northern Manhattan,completion,Downtown,-0.20646937370956642
+44,Northern Manhattan,completion,Harlem/East Harlem,0.3713706954760297
+44,Northern Manhattan,completion,Lower/central neighborhoods,0.052065255119750097
+44,Northern Manhattan,completion,Midtown East,0.36377560788818686
+44,Northern Manhattan,completion,Midtown West,-0.11200995644057249
+44,Northern Manhattan,completion,Northern Manhattan,1.3157894736842106
+44,Northern Manhattan,completion,Upper East Side,0.2940311673037342
+44,Northern Manhattan,completion,Upper West Side,0.5889777029869584
+44,Northern Manhattan,wait,Downtown,3.0925671025464556
+44,Northern Manhattan,wait,Harlem/East Harlem,-1.137407157326131
+44,Northern Manhattan,wait,Lower/central neighborhoods,-0.8320027768136063
+44,Northern Manhattan,wait,Midtown East,-2.183228029867892
+44,Northern Manhattan,wait,Midtown West,-0.5606720597386434
+44,Northern Manhattan,wait,Northern Manhattan,-5.443609022556391
+44,Northern Manhattan,wait,Upper East Side,-2.1978829755954132
+44,Northern Manhattan,wait,Upper West Side,-0.7135044173327724
+44,Upper East Side,completion,Downtown,0.653819683413627
+44,Upper East Side,completion,Harlem/East Harlem,0.2025658338960162
+44,Upper East Side,completion,Lower/central neighborhoods,0.31239153071850057
+44,Upper East Side,completion,Midtown East,0.4595060310166571
+44,Upper East Side,completion,Midtown West,0.6720597386434349
+44,Upper East Side,completion,Northern Manhattan,0.43859649122807015
+44,Upper East Side,completion,Upper East Side,0.7056748015289621
+44,Upper East Side,completion,Upper West Side,-0.5469078670593185
+44,Upper East Side,wait,Downtown,-5.4934618031658635
+44,Upper East Side,wait,Harlem/East Harlem,-2.973666441593518
+44,Upper East Side,wait,Lower/central neighborhoods,-1.7570288094411664
+44,Upper East Side,wait,Midtown East,-1.2556002297530156
+44,Upper East Side,wait,Midtown West,-4.423024268823895
+44,Upper East Side,wait,Northern Manhattan,-4.1911027568922306
+44,Upper East Side,wait,Upper East Side,-3.780652749191414
+44,Upper East Side,wait,Upper West Side,4.7206562894404716
+44,Upper West Side,completion,Downtown,0.4817618719889883
+44,Upper West Side,completion,Harlem/East Harlem,0.10128291694800812
+44,Upper West Side,completion,Lower/central neighborhoods,0.06942034015966678
+44,Upper West Side,completion,Midtown East,0.9190120620333142
+44,Upper West Side,completion,Midtown West,0.11200995644057249
+44,Upper West Side,completion,Northern Manhattan,0.5639097744360902
+44,Upper West Side,completion,Upper East Side,0.11761246692149367
+44,Upper West Side,completion,Upper West Side,0.4627681952040387
+44,Upper West Side,wait,Downtown,-1.2081899518238128
+44,Upper West Side,wait,Harlem/East Harlem,-2.0692099932478056
+44,Upper West Side,wait,Lower/central neighborhoods,-1.285664699757029
+44,Upper West Side,wait,Midtown East,-3.910970706490523
+44,Upper West Side,wait,Midtown West,-1.9503422526446794
+44,Upper West Side,wait,Northern Manhattan,-0.16541353383458646
+44,Upper West Side,wait,Upper East Side,0.8426933254925022
+44,Upper West Side,wait,Upper West Side,-2.2717711400925538
+44,border,completion,Downtown,-1.445285615966965
+44,border,completion,Harlem/East Harlem,-3.6461850101282915
+44,border,completion,Lower/central neighborhoods,2.3082263103089207
+44,border,completion,Midtown East,-4.192992533026996
+44,border,completion,Midtown West,-0.14934660858742999
+44,border,completion,Northern Manhattan,0.5012531328320802
+44,border,completion,Upper East Side,0.9408997353719494
+44,border,completion,Upper West Side,4.753891459823307
+44,border,wait,Downtown,6.279421885753613
+44,border,wait,Harlem/East Harlem,9.257258609047941
+44,border,wait,Lower/central neighborhoods,-11.530892051371051
+44,border,wait,Midtown East,18.777522496649436
+44,border,wait,Midtown West,6.428749222153081
+44,border,wait,Northern Manhattan,-52.704887218045116
+44,border,wait,Upper East Side,-2.098206409879447
+44,border,wait,Upper West Side,-34.616743794699204
+44,gap,completion,Downtown,-0.03441156228492758
+44,gap,completion,Harlem/East Harlem,-0.13504388926401065
+44,gap,completion,Lower/central neighborhoods,-1.7355085039916696
+44,gap,completion,Midtown East,-2.8144744399770247
+44,gap,completion,Midtown West,1.1200995644057246
+44,gap,completion,Northern Manhattan,-0.9398496240601504
+44,gap,completion,Upper East Side,2.587474272272861
+44,gap,completion,Upper West Side,1.7669331089608755
+44,gap,wait,Downtown,2.40846524432209
+44,gap,wait,Harlem/East Harlem,9.302835921674545
+44,gap,wait,Lower/central neighborhoods,10.456785838250607
+44,gap,wait,Midtown East,11.439019720467163
+44,gap,wait,Midtown West,-0.5345364032358427
+44,gap,wait,Northern Manhattan,2.293233082706767
+44,gap,wait,Upper East Side,-9.96295207291973
+44,gap,wait,Upper West Side,-11.800168279343708
+44,joint,completion,Downtown,3.509979353062629
+44,joint,completion,Harlem/East Harlem,2.6333558406482105
+44,joint,completion,Lower/central neighborhoods,2.4644220756681707
+44,joint,completion,Midtown East,3.9632395175186677
+44,joint,completion,Midtown West,4.156813939016802
+44,joint,completion,Northern Manhattan,2.443609022556391
+44,joint,completion,Upper East Side,3.322552190532196
+44,joint,completion,Upper West Side,2.566259991586033
+44,joint,wait,Downtown,-15.031658637302133
+44,joint,wait,Harlem/East Harlem,-10.818703578663065
+44,joint,wait,Lower/central neighborhoods,-12.099618188129122
+44,joint,wait,Midtown East,-17.12636415852958
+44,joint,wait,Midtown West,-18.909520846297447
+44,joint,wait,Northern Manhattan,-14.61842105263158
+44,joint,wait,Upper East Side,-14.771537783004998
+44,joint,wait,Upper West Side,-8.738746318889357
+44,sum,completion,Downtown,3.544390915347557
+44,sum,completion,Harlem/East Harlem,2.7683997299122214
+44,sum,completion,Lower/central neighborhoods,4.19993057965984
+44,sum,completion,Midtown East,6.777713957495692
+44,sum,completion,Midtown West,3.0367143746110767
+44,sum,completion,Northern Manhattan,3.3834586466165413
+44,sum,completion,Upper East Side,0.7350779182593352
+44,sum,completion,Upper West Side,0.7993268826251577
+44,sum,wait,Downtown,-17.440123881624224
+44,sum,wait,Harlem/East Harlem,-20.121539500337608
+44,sum,wait,Lower/central neighborhoods,-22.55640402637973
+44,sum,wait,Midtown East,-28.565383878996744
+44,sum,wait,Midtown West,-18.374984443061606
+44,sum,wait,Northern Manhattan,-16.911654135338345
+44,sum,wait,Upper East Side,-4.808585710085269
+44,sum,wait,Upper West Side,3.0614219604543536
+45,Downtown,completion,Downtown,-0.24441340782122906
+45,Downtown,completion,Harlem/East Harlem,0.1138519924098672
+45,Downtown,completion,Lower/central neighborhoods,1.178318931657502
+45,Downtown,completion,Midtown East,0.21492770613520906
+45,Downtown,completion,Midtown West,-0.17291832934291035
+45,Downtown,completion,Northern Manhattan,-0.06944444444444445
+45,Downtown,completion,Upper East Side,-0.5663939584644431
+45,Downtown,completion,Upper West Side,-0.5774783445620789
+45,Downtown,wait,Downtown,0.40432960893854747
+45,Downtown,wait,Harlem/East Harlem,0.12447817836812144
+45,Downtown,wait,Lower/central neighborhoods,-6.077769049489395
+45,Downtown,wait,Midtown East,-0.33802266510355616
+45,Downtown,wait,Midtown West,-0.11612130885873903
+45,Downtown,wait,Northern Manhattan,-2.2895833333333333
+45,Downtown,wait,Upper East Side,4.507551919446192
+45,Downtown,wait,Upper West Side,1.848893166506256
+45,Harlem/East Harlem,completion,Downtown,-0.24441340782122906
+45,Harlem/East Harlem,completion,Harlem/East Harlem,0.9108159392789373
+45,Harlem/East Harlem,completion,Lower/central neighborhoods,0.31421838177533384
+45,Harlem/East Harlem,completion,Midtown East,0.48847205939820243
+45,Harlem/East Harlem,completion,Midtown West,0.013301409949454642
+45,Harlem/East Harlem,completion,Northern Manhattan,0.625
+45,Harlem/East Harlem,completion,Upper East Side,2.076777847702958
+45,Harlem/East Harlem,completion,Upper West Side,1.2030798845043311
+45,Harlem/East Harlem,wait,Downtown,-0.4713687150837989
+45,Harlem/East Harlem,wait,Harlem/East Harlem,-5.303225806451613
+45,Harlem/East Harlem,wait,Lower/central neighborhoods,-0.7782796543597801
+45,Harlem/East Harlem,wait,Midtown East,-1.2409144196951933
+45,Harlem/East Harlem,wait,Midtown West,0.5569300345836659
+45,Harlem/East Harlem,wait,Northern Manhattan,-0.2111111111111111
+45,Harlem/East Harlem,wait,Upper East Side,-9.576777847702958
+45,Harlem/East Harlem,wait,Upper West Side,-3.9109720885466794
+45,Lower/central neighborhoods,completion,Downtown,0.3840782122905028
+45,Lower/central neighborhoods,completion,Harlem/East Harlem,4.314490995127743e-17
+45,Lower/central neighborhoods,completion,Lower/central neighborhoods,1.0604870384917517
+45,Lower/central neighborhoods,completion,Midtown East,0.8401719421649082
+45,Lower/central neighborhoods,completion,Midtown West,0.5586592178770949
+45,Lower/central neighborhoods,completion,Northern Manhattan,-0.3472222222222222
+45,Lower/central neighborhoods,completion,Upper East Side,0.6607929515418502
+45,Lower/central neighborhoods,completion,Upper West Side,0.19249278152069296
+45,Lower/central neighborhoods,wait,Downtown,-3.743715083798883
+45,Lower/central neighborhoods,wait,Harlem/East Harlem,2.293358633776091
+45,Lower/central neighborhoods,wait,Lower/central neighborhoods,-6.4279261586802825
+45,Lower/central neighborhoods,wait,Midtown East,-1.8690894880812818
+45,Lower/central neighborhoods,wait,Midtown West,-1.246874168661878
+45,Lower/central neighborhoods,wait,Northern Manhattan,-1.3166666666666667
+45,Lower/central neighborhoods,wait,Upper East Side,-1.9908747640025173
+45,Lower/central neighborhoods,wait,Upper West Side,2.525505293551492
+45,Midtown East,completion,Downtown,-0.41899441340782123
+45,Midtown East,completion,Harlem/East Harlem,0.7969639468690702
+45,Midtown East,completion,Lower/central neighborhoods,0.7659073055773763
+45,Midtown East,completion,Midtown East,0.5470887065259867
+45,Midtown East,completion,Midtown West,0.27932960893854747
+45,Midtown East,completion,Northern Manhattan,0.1388888888888889
+45,Midtown East,completion,Upper East Side,0.06293266205160475
+45,Midtown East,completion,Upper West Side,0.48123195380173245
+45,Midtown East,wait,Downtown,-0.18331005586592178
+45,Midtown East,wait,Harlem/East Harlem,-1.2967741935483872
+45,Midtown East,wait,Lower/central neighborhoods,-2.7299685781618224
+45,Midtown East,wait,Midtown East,-2.1158655724892537
+45,Midtown East,wait,Midtown West,-0.3245544027666933
+45,Midtown East,wait,Northern Manhattan,0.3819444444444444
+45,Midtown East,wait,Upper East Side,1.172435494021397
+45,Midtown East,wait,Upper West Side,-3.4133782483156883
+45,Midtown West,completion,Downtown,-0.13966480446927373
+45,Midtown West,completion,Harlem/East Harlem,0.4174573055028463
+45,Midtown West,completion,Lower/central neighborhoods,1.1586802827965437
+45,Midtown West,completion,Midtown East,1.1137162954279016
+45,Midtown West,completion,Midtown West,0.42564511838254854
+45,Midtown West,completion,Northern Manhattan,0.0
+45,Midtown West,completion,Upper East Side,0.3461296412838263
+45,Midtown West,completion,Upper West Side,-0.04812319538017324
+45,Midtown West,wait,Downtown,-0.5921787709497206
+45,Midtown West,wait,Harlem/East Harlem,-0.7184060721062618
+45,Midtown West,wait,Lower/central neighborhoods,-5.340926944226237
+45,Midtown West,wait,Midtown East,-4.225869480265729
+45,Midtown West,wait,Midtown West,-1.011439212556531
+45,Midtown West,wait,Northern Manhattan,-1.9784722222222226
+45,Midtown West,wait,Upper East Side,-0.17778477029578352
+45,Midtown West,wait,Upper West Side,-1.5168431183830606
+45,Northern Manhattan,completion,Downtown,-0.7681564245810056
+45,Northern Manhattan,completion,Harlem/East Harlem,0.6072106261859582
+45,Northern Manhattan,completion,Lower/central neighborhoods,0.5106048703849175
+45,Northern Manhattan,completion,Midtown East,-0.13677217663149668
+45,Northern Manhattan,completion,Midtown West,0.37243947858473
+45,Northern Manhattan,completion,Northern Manhattan,0.7638888888888888
+45,Northern Manhattan,completion,Upper East Side,1.0069225928256764
+45,Northern Manhattan,completion,Upper West Side,-0.09624639076034648
+45,Northern Manhattan,wait,Downtown,1.3990921787709498
+45,Northern Manhattan,wait,Harlem/East Harlem,-1.5935483870967742
+45,Northern Manhattan,wait,Lower/central neighborhoods,-2.232521602513747
+45,Northern Manhattan,wait,Midtown East,0.5224697147323172
+45,Northern Manhattan,wait,Midtown West,-1.1284916201117319
+45,Northern Manhattan,wait,Northern Manhattan,-5.403472222222222
+45,Northern Manhattan,wait,Upper East Side,-4.961296412838263
+45,Northern Manhattan,wait,Upper West Side,0.11453320500481232
+45,Upper East Side,completion,Downtown,-0.10474860335195531
+45,Upper East Side,completion,Harlem/East Harlem,0.6072106261859582
+45,Upper East Side,completion,Lower/central neighborhoods,0.6873527101335428
+45,Upper East Side,completion,Midtown East,0.3516998827667058
+45,Upper East Side,completion,Midtown West,0.4123437084330939
+45,Upper East Side,completion,Northern Manhattan,0.0
+45,Upper East Side,completion,Upper East Side,1.7306482064191315
+45,Upper East Side,completion,Upper West Side,0.3849855630413859
+45,Upper East Side,wait,Downtown,1.2863128491620113
+45,Upper East Side,wait,Harlem/East Harlem,-1.0592030360531308
+45,Upper East Side,wait,Lower/central neighborhoods,-2.9903770620581303
+45,Upper East Side,wait,Midtown East,-1.0338022665103554
+45,Upper East Side,wait,Midtown West,-0.7871774408087258
+45,Upper East Side,wait,Northern Manhattan,-2.454861111111111
+45,Upper East Side,wait,Upper East Side,-7.94430459408433
+45,Upper East Side,wait,Upper West Side,1.3845043310875842
+45,Upper West Side,completion,Downtown,-0.31424581005586594
+45,Upper West Side,completion,Harlem/East Harlem,0.3036053130929791
+45,Upper West Side,completion,Lower/central neighborhoods,0.9819324430479183
+45,Upper West Side,completion,Midtown East,0.6838608831574834
+45,Upper West Side,completion,Midtown West,0.7980845969672785
+45,Upper West Side,completion,Northern Manhattan,0.3472222222222222
+45,Upper West Side,completion,Upper East Side,1.1327879169288861
+45,Upper West Side,completion,Upper West Side,0.8662175168431184
+45,Upper West Side,wait,Downtown,0.42493016759776536
+45,Upper West Side,wait,Harlem/East Harlem,0.3377609108159393
+45,Upper West Side,wait,Lower/central neighborhoods,-3.242144540455617
+45,Upper West Side,wait,Midtown East,-2.569363032434545
+45,Upper West Side,wait,Midtown West,-1.3854748603351956
+45,Upper West Side,wait,Northern Manhattan,-1.5708333333333333
+45,Upper West Side,wait,Upper East Side,-4.033983637507866
+45,Upper West Side,wait,Upper West Side,-2.935514918190568
+45,border,completion,Downtown,-2.060055865921788
+45,border,completion,Harlem/East Harlem,0.7590132827324478
+45,border,completion,Lower/central neighborhoods,1.1194029850746268
+45,border,completion,Midtown East,-2.6963657678780772
+45,border,completion,Midtown West,0.1596169193934557
+45,border,completion,Northern Manhattan,0.06944444444444445
+45,border,completion,Upper East Side,-0.9754562617998741
+45,border,completion,Upper West Side,5.0529355149181905
+45,border,wait,Downtown,7.989175977653631
+45,border,wait,Harlem/East Harlem,2.9977229601518025
+45,border,wait,Lower/central neighborhoods,-3.892380204241948
+45,border,wait,Midtown East,10.627002735443533
+45,border,wait,Midtown West,1.3705772811918064
+45,border,wait,Northern Manhattan,-38.83402777777778
+45,border,wait,Upper East Side,1.7684078036500943
+45,border,wait,Upper West Side,-51.77093358999038
+45,gap,completion,Downtown,3.8058659217877095
+45,gap,completion,Harlem/East Harlem,-1.5939278937381405
+45,gap,completion,Lower/central neighborhoods,-3.2010997643362136
+45,gap,completion,Midtown East,-1.0746385306760455
+45,gap,completion,Midtown West,1.0242085661080074
+45,gap,completion,Northern Manhattan,0.1388888888888889
+45,gap,completion,Upper East Side,-1.353052234109503
+45,gap,completion,Upper West Side,1.7805582290664104
+45,gap,wait,Downtown,-9.120810055865922
+45,gap,wait,Harlem/East Harlem,-2.765844402277038
+45,gap,wait,Lower/central neighborhoods,14.944029850746269
+45,gap,wait,Midtown East,0.22372020320437636
+45,gap,wait,Midtown West,-8.182628358606012
+45,gap,wait,Northern Manhattan,0.3402777777777777
+45,gap,wait,Upper East Side,5.684392699811202
+45,gap,wait,Upper West Side,-17.09480269489894
+45,joint,completion,Downtown,1.9553072625698324
+45,joint,completion,Harlem/East Harlem,2.163187855787476
+45,joint,completion,Lower/central neighborhoods,3.4564021995286724
+45,joint,completion,Midtown East,3.028526768268855
+45,joint,completion,Midtown West,3.7110933758978453
+45,joint,completion,Northern Manhattan,1.5972222222222223
+45,joint,completion,Upper East Side,5.097545626179987
+45,joint,completion,Upper West Side,4.186717998075072
+45,joint,wait,Downtown,-10.596717877094973
+45,joint,wait,Harlem/East Harlem,-9.981404174573054
+45,joint,wait,Lower/central neighborhoods,-14.875883739198743
+45,joint,wait,Midtown East,-12.64673700664322
+45,joint,wait,Midtown West,-13.625831338121841
+45,joint,wait,Northern Manhattan,-14.502777777777778
+45,joint,wait,Upper East Side,-17.320641913152926
+45,joint,wait,Upper West Side,-22.998075072184793
+45,sum,completion,Downtown,-1.8505586592178773
+45,sum,completion,Harlem/East Harlem,3.757115749525617
+45,sum,completion,Lower/central neighborhoods,6.6575019638648865
+45,sum,completion,Midtown East,4.103165298944901
+45,sum,completion,Midtown West,2.686884809789838
+45,sum,completion,Northern Manhattan,1.4583333333333333
+45,sum,completion,Upper East Side,6.4505978602894904
+45,sum,completion,Upper West Side,2.406159769008662
+45,sum,wait,Downtown,-1.4759078212290477
+45,sum,wait,Harlem/East Harlem,-7.215559772296015
+45,sum,wait,Lower/central neighborhoods,-29.819913589945013
+45,sum,wait,Midtown East,-12.870457209847597
+45,sum,wait,Midtown West,-5.443202979515829
+45,sum,wait,Northern Manhattan,-14.843055555555555
+45,sum,wait,Upper East Side,-23.005034612964128
+45,sum,wait,Upper West Side,-5.9032723772858535
+50,Downtown,completion,Downtown,1.6201620162016201
+50,Downtown,completion,Harlem/East Harlem,0.0
+50,Downtown,completion,Lower/central neighborhoods,0.4769854519437157
+50,Downtown,completion,Midtown East,0.18038331454340473
+50,Downtown,completion,Midtown West,0.614298784472618
+50,Downtown,completion,Northern Manhattan,0.0
+50,Downtown,completion,Upper East Side,0.1190003966679889
+50,Downtown,completion,Upper West Side,0.0
+50,Downtown,wait,Downtown,-2.267776777677768
+50,Downtown,wait,Harlem/East Harlem,1.1245916938870741
+50,Downtown,wait,Lower/central neighborhoods,-1.6160267111853088
+50,Downtown,wait,Midtown East,-3.3264937993235626
+50,Downtown,wait,Midtown West,-1.2061168474709185
+50,Downtown,wait,Northern Manhattan,2.0065843621399178
+50,Downtown,wait,Upper East Side,1.9107497024990083
+50,Downtown,wait,Upper West Side,3.679083094555874
+50,Harlem/East Harlem,completion,Downtown,-0.09000900090008998
+50,Harlem/East Harlem,completion,Harlem/East Harlem,0.0
+50,Harlem/East Harlem,completion,Lower/central neighborhoods,0.09539709038874314
+50,Harlem/East Harlem,completion,Midtown East,0.5411499436302142
+50,Harlem/East Harlem,completion,Midtown West,0.05228074761469089
+50,Harlem/East Harlem,completion,Northern Manhattan,0.08230452674897118
+50,Harlem/East Harlem,completion,Upper East Side,5.636991160333996e-18
+50,Harlem/East Harlem,completion,Upper West Side,0.0
+50,Harlem/East Harlem,wait,Downtown,0.11341134113411341
+50,Harlem/East Harlem,wait,Harlem/East Harlem,-24.545030331311246
+50,Harlem/East Harlem,wait,Lower/central neighborhoods,-1.5804912950155021
+50,Harlem/East Harlem,wait,Midtown East,-2.6708004509582866
+50,Harlem/East Harlem,wait,Midtown West,-1.9231473010064044
+50,Harlem/East Harlem,wait,Northern Manhattan,-4.51522633744856
+50,Harlem/East Harlem,wait,Upper East Side,1.6275287584291949
+50,Harlem/East Harlem,wait,Upper West Side,-4.51919770773639
+50,Lower/central neighborhoods,completion,Downtown,1.9351935193519352
+50,Lower/central neighborhoods,completion,Harlem/East Harlem,0.0
+50,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.7870259957071309
+50,Lower/central neighborhoods,completion,Midtown East,0.8117249154453213
+50,Lower/central neighborhoods,completion,Midtown West,0.7319304666056725
+50,Lower/central neighborhoods,completion,Northern Manhattan,0.0
+50,Lower/central neighborhoods,completion,Upper East Side,0.07933359777865927
+50,Lower/central neighborhoods,completion,Upper West Side,0.0
+50,Lower/central neighborhoods,wait,Downtown,-3.9482448244824484
+50,Lower/central neighborhoods,wait,Harlem/East Harlem,-7.3415772281847875
+50,Lower/central neighborhoods,wait,Lower/central neighborhoods,-4.68423563081326
+50,Lower/central neighborhoods,wait,Midtown East,-7.080721533258173
+50,Lower/central neighborhoods,wait,Midtown West,-2.0793360345052934
+50,Lower/central neighborhoods,wait,Northern Manhattan,-0.5506172839506172
+50,Lower/central neighborhoods,wait,Upper East Side,-1.2733042443474811
+50,Lower/central neighborhoods,wait,Upper West Side,-2.0607449856733524
+50,Midtown East,completion,Downtown,1.125112511251125
+50,Midtown East,completion,Harlem/East Harlem,0.0
+50,Midtown East,completion,Lower/central neighborhoods,0.3577390889577868
+50,Midtown East,completion,Midtown East,1.2401352874859075
+50,Midtown East,completion,Midtown West,0.49666710233956346
+50,Midtown East,completion,Northern Manhattan,0.0
+50,Midtown East,completion,Upper East Side,0.2380007933359778
+50,Midtown East,completion,Upper West Side,0.0
+50,Midtown East,wait,Downtown,-0.5715571557155715
+50,Midtown East,wait,Harlem/East Harlem,-11.154456369575362
+50,Midtown East,wait,Lower/central neighborhoods,-0.03100405437634152
+50,Midtown East,wait,Midtown East,-4.064937993235626
+50,Midtown East,wait,Midtown West,-3.1215527382041564
+50,Midtown East,wait,Northern Manhattan,1.0181069958847737
+50,Midtown East,wait,Upper East Side,1.119397064656882
+50,Midtown East,wait,Upper West Side,-4.551289398280803
+50,Midtown West,completion,Downtown,1.7101710171017102
+50,Midtown West,completion,Harlem/East Harlem,0.0
+50,Midtown West,completion,Lower/central neighborhoods,0.7393274505127594
+50,Midtown West,completion,Midtown East,2.7282976324689967
+50,Midtown West,completion,Midtown West,1.1109658868121814
+50,Midtown West,completion,Northern Manhattan,0.0
+50,Midtown West,completion,Upper East Side,0.19833399444664815
+50,Midtown West,completion,Upper West Side,0.0
+50,Midtown West,wait,Downtown,1.0675067506750675
+50,Midtown West,wait,Harlem/East Harlem,-9.095660289314045
+50,Midtown West,wait,Lower/central neighborhoods,-2.409730503219652
+50,Midtown West,wait,Midtown East,-12.728523111612176
+50,Midtown West,wait,Midtown West,-7.3174748398902105
+50,Midtown West,wait,Northern Manhattan,-2.077366255144033
+50,Midtown West,wait,Upper East Side,0.11582705275684252
+50,Midtown West,wait,Upper West Side,-8.500859598853868
+50,Northern Manhattan,completion,Downtown,0.31503150315031503
+50,Northern Manhattan,completion,Harlem/East Harlem,0.0
+50,Northern Manhattan,completion,Lower/central neighborhoods,0.0
+50,Northern Manhattan,completion,Midtown East,0.20293122886133033
+50,Northern Manhattan,completion,Midtown West,-0.05228074761469089
+50,Northern Manhattan,completion,Northern Manhattan,0.08230452674897118
+50,Northern Manhattan,completion,Upper East Side,0.0
+50,Northern Manhattan,completion,Upper West Side,0.0
+50,Northern Manhattan,wait,Downtown,-1.3087308730873086
+50,Northern Manhattan,wait,Harlem/East Harlem,-10.557629491367242
+50,Northern Manhattan,wait,Lower/central neighborhoods,0.7593608394943954
+50,Northern Manhattan,wait,Midtown East,-0.826381059751973
+50,Northern Manhattan,wait,Midtown West,0.21095281662527773
+50,Northern Manhattan,wait,Northern Manhattan,-15.57037037037037
+50,Northern Manhattan,wait,Upper East Side,0.3562078540261801
+50,Northern Manhattan,wait,Upper West Side,1.963323782234957
+50,Upper East Side,completion,Downtown,1.125112511251125
+50,Upper East Side,completion,Harlem/East Harlem,0.0
+50,Upper East Side,completion,Lower/central neighborhoods,0.04769854519437157
+50,Upper East Side,completion,Midtown East,1.7587373167981961
+50,Upper East Side,completion,Midtown West,0.4051757940138544
+50,Upper East Side,completion,Northern Manhattan,0.0
+50,Upper East Side,completion,Upper East Side,0.1190003966679889
+50,Upper East Side,completion,Upper West Side,0.0
+50,Upper East Side,wait,Downtown,-3.6917191719171916
+50,Upper East Side,wait,Harlem/East Harlem,-15.231917872141857
+50,Upper East Side,wait,Lower/central neighborhoods,-1.1805389935606965
+50,Upper East Side,wait,Midtown East,-7.80293122886133
+50,Upper East Side,wait,Midtown West,-2.4081819370016992
+50,Upper East Side,wait,Northern Manhattan,-3.3234567901234566
+50,Upper East Side,wait,Upper East Side,-4.536295120983737
+50,Upper East Side,wait,Upper West Side,-6.9765042979942695
+50,Upper West Side,completion,Downtown,0.6750675067506751
+50,Upper West Side,completion,Harlem/East Harlem,0.0
+50,Upper West Side,completion,Lower/central neighborhoods,0.21464345337467208
+50,Upper West Side,completion,Midtown East,0.5862457722660653
+50,Upper West Side,completion,Midtown West,0.19605280355509083
+50,Upper West Side,completion,Northern Manhattan,0.0
+50,Upper West Side,completion,Upper East Side,0.15866719555731854
+50,Upper West Side,completion,Upper West Side,0.0
+50,Upper West Side,wait,Downtown,0.6224122412241224
+50,Upper West Side,wait,Harlem/East Harlem,-11.342977134857676
+50,Upper West Side,wait,Lower/central neighborhoods,1.006200810875268
+50,Upper West Side,wait,Midtown East,-3.3307779030439684
+50,Upper West Side,wait,Midtown West,-0.413932819239315
+50,Upper West Side,wait,Northern Manhattan,-0.7390946502057614
+50,Upper West Side,wait,Upper East Side,-0.7215390717969059
+50,Upper West Side,wait,Upper West Side,-11.911174785100286
+50,border,completion,Downtown,-9.18091809180918
+50,border,completion,Harlem/East Harlem,0.0
+50,border,completion,Lower/central neighborhoods,2.790364893870737
+50,border,completion,Midtown East,-15.80608793686584
+50,border,completion,Midtown West,-4.313161678211999
+50,border,completion,Northern Manhattan,-2.962962962962963
+50,border,completion,Upper East Side,-0.15866719555731854
+50,border,completion,Upper West Side,0.0
+50,border,wait,Downtown,27.588208820882087
+50,border,wait,Harlem/East Harlem,-29.789080727951468
+50,border,wait,Lower/central neighborhoods,-91.6060100166945
+50,border,wait,Midtown East,44.822773393461105
+50,border,wait,Midtown West,1.2055940399947715
+50,border,wait,Northern Manhattan,27.403292181069958
+50,border,wait,Upper East Side,-26.532328441094805
+50,border,wait,Upper West Side,-117.09226361031519
+50,gap,completion,Downtown,-2.025202520252025
+50,gap,completion,Harlem/East Harlem,0.0
+50,gap,completion,Lower/central neighborhoods,-1.2163129024564752
+50,gap,completion,Midtown East,-0.8793686583990978
+50,gap,completion,Midtown West,0.18298261665141824
+50,gap,completion,Northern Manhattan,-0.08230452674897118
+50,gap,completion,Upper East Side,-0.5950019833399445
+50,gap,completion,Upper West Side,0.0
+50,gap,wait,Downtown,-5.036003600360039
+50,gap,wait,Harlem/East Harlem,29.783947736817545
+50,gap,wait,Lower/central neighborhoods,1.9966611018363922
+50,gap,wait,Midtown East,15.580157835400225
+50,gap,wait,Midtown West,2.499803947196445
+50,gap,wait,Northern Manhattan,3.416460905349794
+50,gap,wait,Upper East Side,-5.906783022610074
+50,gap,wait,Upper West Side,-4.169054441260744
+50,joint,completion,Downtown,6.390639063906391
+50,joint,completion,Harlem/East Harlem,0.0
+50,joint,completion,Lower/central neighborhoods,1.5025041736227045
+50,joint,completion,Midtown East,7.170236753100339
+50,joint,completion,Midtown West,3.7380734544503986
+50,joint,completion,Northern Manhattan,0.08230452674897118
+50,joint,completion,Upper East Side,0.31733439111463707
+50,joint,completion,Upper West Side,0.0
+50,joint,wait,Downtown,-15.02070207020702
+50,joint,wait,Harlem/East Harlem,-58.360709286047594
+50,joint,wait,Lower/central neighborhoods,-7.739804435964703
+50,joint,wait,Midtown East,-26.25140924464487
+50,joint,wait,Midtown West,-15.758985753496274
+50,joint,wait,Northern Manhattan,-20.33497942386831
+50,joint,wait,Upper East Side,-7.308211027370091
+50,joint,wait,Upper West Side,-37.046418338108886
+50,sum,completion,Downtown,8.415841584158416
+50,sum,completion,Harlem/East Harlem,0.0
+50,sum,completion,Lower/central neighborhoods,2.7188170760791794
+50,sum,completion,Midtown East,8.049605411499437
+50,sum,completion,Midtown West,3.5550908377989807
+50,sum,completion,Northern Manhattan,0.16460905349794236
+50,sum,completion,Upper East Side,0.9123363744545815
+50,sum,completion,Upper West Side,0.0
+50,sum,wait,Downtown,-9.98469846984698
+50,sum,wait,Harlem/East Harlem,-88.14465702286515
+50,sum,wait,Lower/central neighborhoods,-9.736465537801093
+50,sum,wait,Midtown East,-41.8315670800451
+50,sum,wait,Midtown West,-18.25878970069272
+50,sum,wait,Northern Manhattan,-23.751440329218106
+50,sum,wait,Upper East Side,-1.4014280047600158
+50,sum,wait,Upper West Side,-32.87736389684814
+51,Downtown,completion,Downtown,1.9138755980861244
+51,Downtown,completion,Harlem/East Harlem,0.0
+51,Downtown,completion,Lower/central neighborhoods,0.5734450816056462
+51,Downtown,completion,Midtown East,0.6719865602687947
+51,Downtown,completion,Midtown West,0.33843068438205065
+51,Downtown,completion,Northern Manhattan,0.0
+51,Downtown,completion,Upper East Side,-0.07102272727272728
+51,Downtown,completion,Upper West Side,0.10741138560687433
+51,Downtown,wait,Downtown,-5.1419457735247205
+51,Downtown,wait,Harlem/East Harlem,3.205726872246696
+51,Downtown,wait,Lower/central neighborhoods,0.8665637406263784
+51,Downtown,wait,Midtown East,-4.6186476270474595
+51,Downtown,wait,Midtown West,2.102907996991727
+51,Downtown,wait,Northern Manhattan,-0.13723978411719354
+51,Downtown,wait,Upper East Side,-0.5134943181818182
+51,Downtown,wait,Upper West Side,0.2577873254564984
+51,Harlem/East Harlem,completion,Downtown,-0.0398724082934609
+51,Harlem/East Harlem,completion,Harlem/East Harlem,0.0
+51,Harlem/East Harlem,completion,Lower/central neighborhoods,0.33083370092633435
+51,Harlem/East Harlem,completion,Midtown East,0.5249895002099958
+51,Harlem/East Harlem,completion,Midtown West,0.012534469791927802
+51,Harlem/East Harlem,completion,Northern Manhattan,0.0
+51,Harlem/East Harlem,completion,Upper East Side,0.10653409090909091
+51,Harlem/East Harlem,completion,Upper West Side,0.21482277121374865
+51,Harlem/East Harlem,wait,Downtown,3.38755980861244
+51,Harlem/East Harlem,wait,Harlem/East Harlem,-13.931277533039648
+51,Harlem/East Harlem,wait,Lower/central neighborhoods,-2.254300838112042
+51,Harlem/East Harlem,wait,Midtown East,-3.627257454850903
+51,Harlem/East Harlem,wait,Midtown West,0.432815241915267
+51,Harlem/East Harlem,wait,Northern Manhattan,-2.6684656900539707
+51,Harlem/East Harlem,wait,Upper East Side,1.2109374999999998
+51,Harlem/East Harlem,wait,Upper West Side,4.674006444683136
+51,Lower/central neighborhoods,completion,Downtown,1.7145135566188199
+51,Lower/central neighborhoods,completion,Harlem/East Harlem,0.0
+51,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.882223202470225
+51,Lower/central neighborhoods,completion,Midtown East,0.7349853002939941
+51,Lower/central neighborhoods,completion,Midtown West,1.0904988718977187
+51,Lower/central neighborhoods,completion,Northern Manhattan,0.0
+51,Lower/central neighborhoods,completion,Upper East Side,0.10653409090909091
+51,Lower/central neighborhoods,completion,Upper West Side,0.21482277121374865
+51,Lower/central neighborhoods,wait,Downtown,-1.9258373205741626
+51,Lower/central neighborhoods,wait,Harlem/East Harlem,-1.494273127753304
+51,Lower/central neighborhoods,wait,Lower/central neighborhoods,-1.8879576532862814
+51,Lower/central neighborhoods,wait,Midtown East,-4.764384712305754
+51,Lower/central neighborhoods,wait,Midtown West,-3.1769867134620204
+51,Lower/central neighborhoods,wait,Northern Manhattan,0.0
+51,Lower/central neighborhoods,wait,Upper East Side,-3.9272017045454546
+51,Lower/central neighborhoods,wait,Upper West Side,0.44790547798066593
+51,Midtown East,completion,Downtown,1.7145135566188199
+51,Midtown East,completion,Harlem/East Harlem,0.0
+51,Midtown East,completion,Lower/central neighborhoods,0.48522276135862374
+51,Midtown East,completion,Midtown East,1.1759764804703905
+51,Midtown East,completion,Midtown West,0.7771371270995237
+51,Midtown East,completion,Northern Manhattan,0.0
+51,Midtown East,completion,Upper East Side,0.3196022727272727
+51,Midtown East,completion,Upper West Side,0.10741138560687433
+51,Midtown East,wait,Downtown,1.2667464114832543
+51,Midtown East,wait,Harlem/East Harlem,-2.9325991189427314
+51,Midtown East,wait,Lower/central neighborhoods,1.8050286722540803
+51,Midtown East,wait,Midtown East,-5.581268374632507
+51,Midtown East,wait,Midtown West,-2.4974931060416146
+51,Midtown East,wait,Northern Manhattan,0.5451040863531226
+51,Midtown East,wait,Upper East Side,-4.690340909090909
+51,Midtown East,wait,Upper West Side,-0.1552094522019334
+51,Midtown West,completion,Downtown,2.192982456140351
+51,Midtown West,completion,Harlem/East Harlem,0.0
+51,Midtown West,completion,Lower/central neighborhoods,0.7057785619761799
+51,Midtown West,completion,Midtown East,1.5539689206215876
+51,Midtown West,completion,Midtown West,1.830032589621459
+51,Midtown West,completion,Northern Manhattan,0.0
+51,Midtown West,completion,Upper East Side,0.6392045454545454
+51,Midtown West,completion,Upper West Side,0.10741138560687433
+51,Midtown West,wait,Downtown,-5.249601275917065
+51,Midtown West,wait,Harlem/East Harlem,-10.462114537444934
+51,Midtown West,wait,Lower/central neighborhoods,-1.6479929422143802
+51,Midtown West,wait,Midtown East,-7.388492230155397
+51,Midtown West,wait,Midtown West,-6.523439458510905
+51,Midtown West,wait,Northern Manhattan,-1.0061680801850423
+51,Midtown West,wait,Upper East Side,-4.922230113636363
+51,Midtown West,wait,Upper West Side,-3.441997851772288
+51,Northern Manhattan,completion,Downtown,0.39872408293460926
+51,Northern Manhattan,completion,Harlem/East Harlem,0.0
+51,Northern Manhattan,completion,Lower/central neighborhoods,-0.06616674018526687
+51,Northern Manhattan,completion,Midtown East,-0.041999160016799666
+51,Northern Manhattan,completion,Midtown West,-0.08774128854349461
+51,Northern Manhattan,completion,Northern Manhattan,0.0
+51,Northern Manhattan,completion,Upper East Side,0.17755681818181818
+51,Northern Manhattan,completion,Upper West Side,-0.05370569280343716
+51,Northern Manhattan,wait,Downtown,0.8201754385964912
+51,Northern Manhattan,wait,Harlem/East Harlem,-0.9920704845814978
+51,Northern Manhattan,wait,Lower/central neighborhoods,1.5696956329951477
+51,Northern Manhattan,wait,Midtown East,0.4290214195716085
+51,Northern Manhattan,wait,Midtown West,0.3221358736525445
+51,Northern Manhattan,wait,Northern Manhattan,-8.010794140323824
+51,Northern Manhattan,wait,Upper East Side,-0.265625
+51,Northern Manhattan,wait,Upper West Side,-0.1326530612244898
+51,Upper East Side,completion,Downtown,0.9170653907496013
+51,Upper East Side,completion,Harlem/East Harlem,0.0
+51,Upper East Side,completion,Lower/central neighborhoods,0.4190560211733569
+51,Upper East Side,completion,Midtown East,0.9239815203695926
+51,Upper East Side,completion,Midtown West,0.6392579593883179
+51,Upper East Side,completion,Northern Manhattan,0.0
+51,Upper East Side,completion,Upper East Side,1.0298295454545454
+51,Upper East Side,completion,Upper West Side,0.10741138560687433
+51,Upper East Side,wait,Downtown,-0.6044657097288676
+51,Upper East Side,wait,Harlem/East Harlem,-6.617180616740088
+51,Upper East Side,wait,Lower/central neighborhoods,-0.47243052492280546
+51,Upper East Side,wait,Midtown East,-3.0497690046199075
+51,Upper East Side,wait,Midtown West,-2.268613687641013
+51,Upper East Side,wait,Northern Manhattan,-0.6391673091750193
+51,Upper East Side,wait,Upper East Side,-7.633167613636363
+51,Upper East Side,wait,Upper West Side,3.661654135338346
+51,Upper West Side,completion,Downtown,0.8771929824561403
+51,Upper West Side,completion,Harlem/East Harlem,0.0
+51,Upper West Side,completion,Lower/central neighborhoods,0.15438906043228937
+51,Upper West Side,completion,Midtown East,0.5459890802183957
+51,Upper West Side,completion,Midtown West,0.48884432188518423
+51,Upper West Side,completion,Northern Manhattan,0.0
+51,Upper West Side,completion,Upper East Side,0.42613636363636365
+51,Upper West Side,completion,Upper West Side,0.21482277121374865
+51,Upper West Side,wait,Downtown,-3.3859649122807016
+51,Upper West Side,wait,Harlem/East Harlem,-5.550220264317181
+51,Upper West Side,wait,Lower/central neighborhoods,2.640494044993383
+51,Upper West Side,wait,Midtown East,0.17450650986980265
+51,Upper West Side,wait,Midtown West,-0.39659062421659563
+51,Upper West Side,wait,Northern Manhattan,-1.3107170393215113
+51,Upper West Side,wait,Upper East Side,-4.149857954545454
+51,Upper West Side,wait,Upper West Side,-1.3238453276047262
+51,border,completion,Downtown,-6.89792663476874
+51,border,completion,Harlem/East Harlem,-0.04405286343612335
+51,border,completion,Lower/central neighborhoods,4.78606087340097
+51,border,completion,Midtown East,-8.294834103317934
+51,border,completion,Midtown West,-4.474805715718225
+51,border,completion,Northern Manhattan,0.0
+51,border,completion,Upper East Side,3.835227272727273
+51,border,completion,Upper West Side,0.322234156820623
+51,border,wait,Downtown,24.370813397129186
+51,border,wait,Harlem/East Harlem,-14.849339207048459
+51,border,wait,Lower/central neighborhoods,-73.39170710189678
+51,border,wait,Midtown East,24.861192776144478
+51,border,wait,Midtown West,17.478566056655804
+51,border,wait,Northern Manhattan,-6.3138010794140325
+51,border,wait,Upper East Side,-68.57102272727273
+51,border,wait,Upper West Side,-109.22287862513427
+51,gap,completion,Downtown,-3.668261562998406
+51,gap,completion,Harlem/East Harlem,0.0
+51,gap,completion,Lower/central neighborhoods,-1.05866784296427
+51,gap,completion,Midtown East,-0.5669886602267955
+51,gap,completion,Midtown West,0.35096515417397844
+51,gap,completion,Northern Manhattan,0.0
+51,gap,completion,Upper East Side,0.5326704545454546
+51,gap,completion,Upper West Side,-0.8055853920515573
+51,gap,wait,Downtown,-4.614433811802236
+51,gap,wait,Harlem/East Harlem,1.6537444933920713
+51,gap,wait,Lower/central neighborhoods,-8.692545213939127
+51,gap,wait,Midtown East,7.305753884922302
+51,gap,wait,Midtown West,-4.92704938581098
+51,gap,wait,Northern Manhattan,1.2629144178874316
+51,gap,wait,Upper East Side,2.4247159090909096
+51,gap,wait,Upper West Side,-11.994629430719657
+51,joint,completion,Downtown,6.020733652312599
+51,joint,completion,Harlem/East Harlem,0.0
+51,joint,completion,Lower/central neighborhoods,2.4261138067931185
+51,joint,completion,Midtown East,5.522889542209156
+51,joint,completion,Midtown West,5.439959889696666
+51,joint,completion,Northern Manhattan,0.0
+51,joint,completion,Upper East Side,3.2670454545454546
+51,joint,completion,Upper West Side,0.21482277121374865
+51,joint,wait,Downtown,-15.447767145135566
+51,joint,wait,Harlem/East Harlem,-37.12026431718062
+51,joint,wait,Lower/central neighborhoods,-8.073445081605646
+51,joint,wait,Midtown East,-21.120537589248215
+51,joint,wait,Midtown West,-16.93231386312359
+51,joint,wait,Northern Manhattan,-11.964533538936006
+51,joint,wait,Upper East Side,-22.466264204545453
+51,joint,wait,Upper West Side,-8.006981740064447
+51,sum,completion,Downtown,9.688995215311005
+51,sum,completion,Harlem/East Harlem,0.0
+51,sum,completion,Lower/central neighborhoods,3.4847816497573887
+51,sum,completion,Midtown East,6.089878202435951
+51,sum,completion,Midtown West,5.088994735522688
+51,sum,completion,Northern Manhattan,0.0
+51,sum,completion,Upper East Side,2.734375
+51,sum,completion,Upper West Side,1.020408163265306
+51,sum,wait,Downtown,-10.833333333333332
+51,sum,wait,Harlem/East Harlem,-38.77400881057269
+51,sum,wait,Lower/central neighborhoods,0.6191001323334804
+51,sum,wait,Midtown East,-28.426291474170515
+51,sum,wait,Midtown West,-12.00526447731261
+51,sum,wait,Northern Manhattan,-13.227447956823438
+51,sum,wait,Upper East Side,-24.890980113636363
+51,sum,wait,Upper West Side,3.9876476906552085
+52,Downtown,completion,Downtown,0.3707823507601038
+52,Downtown,completion,Harlem/East Harlem,0.3009781790820166
+52,Downtown,completion,Lower/central neighborhoods,0.29256875365710944
+52,Downtown,completion,Midtown East,0.0606918875177018
+52,Downtown,completion,Midtown West,0.05118362124120281
+52,Downtown,completion,Northern Manhattan,0.0
+52,Downtown,completion,Upper East Side,0.12586532410320955
+52,Downtown,completion,Upper West Side,-0.5628517823639775
+52,Downtown,wait,Downtown,0.2254356692621431
+52,Downtown,wait,Harlem/East Harlem,-0.19036869826937547
+52,Downtown,wait,Lower/central neighborhoods,-0.6210259410961576
+52,Downtown,wait,Midtown East,1.3143839773416952
+52,Downtown,wait,Midtown West,0.6798464491362763
+52,Downtown,wait,Northern Manhattan,-2.6669019054340155
+52,Downtown,wait,Upper East Side,0.947136563876652
+52,Downtown,wait,Upper West Side,0.5609756097560976
+52,Harlem/East Harlem,completion,Downtown,0.22246941045606228
+52,Harlem/East Harlem,completion,Harlem/East Harlem,1.1662904439428141
+52,Harlem/East Harlem,completion,Lower/central neighborhoods,-0.01950458357714063
+52,Harlem/East Harlem,completion,Midtown East,-0.14161440420797086
+52,Harlem/East Harlem,completion,Midtown West,0.23032629558541268
+52,Harlem/East Harlem,completion,Northern Manhattan,0.35285815102328866
+52,Harlem/East Harlem,completion,Upper East Side,0.6293266205160478
+52,Harlem/East Harlem,completion,Upper West Side,0.9380863039399625
+52,Harlem/East Harlem,wait,Downtown,-1.1290322580645162
+52,Harlem/East Harlem,wait,Harlem/East Harlem,-6.581640331075997
+52,Harlem/East Harlem,wait,Lower/central neighborhoods,-0.4591378974058904
+52,Harlem/East Harlem,wait,Midtown East,0.6059073437183896
+52,Harlem/East Harlem,wait,Midtown West,-0.9256557901471529
+52,Harlem/East Harlem,wait,Northern Manhattan,1.7727593507410022
+52,Harlem/East Harlem,wait,Upper East Side,-1.7960981749528004
+52,Harlem/East Harlem,wait,Upper West Side,-2.5558161350844277
+52,Lower/central neighborhoods,completion,Downtown,0.14831294030404155
+52,Lower/central neighborhoods,completion,Harlem/East Harlem,0.5643340857787811
+52,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.23405500292568754
+52,Lower/central neighborhoods,completion,Midtown East,0.5057657293141816
+52,Lower/central neighborhoods,completion,Midtown West,0.3710812539987204
+52,Lower/central neighborhoods,completion,Northern Manhattan,0.07057163020465773
+52,Lower/central neighborhoods,completion,Upper East Side,-0.3775959723096287
+52,Lower/central neighborhoods,completion,Upper West Side,0.797373358348968
+52,Lower/central neighborhoods,wait,Downtown,-1.5205784204671857
+52,Lower/central neighborhoods,wait,Harlem/East Harlem,-2.141459744168548
+52,Lower/central neighborhoods,wait,Lower/central neighborhoods,-1.2436122488784864
+52,Lower/central neighborhoods,wait,Midtown East,-0.6799514464899858
+52,Lower/central neighborhoods,wait,Midtown West,-0.15419065898912349
+52,Lower/central neighborhoods,wait,Northern Manhattan,0.5568101623147494
+52,Lower/central neighborhoods,wait,Upper East Side,1.593455003146633
+52,Lower/central neighborhoods,wait,Upper West Side,-0.5084427767354597
+52,Midtown East,completion,Downtown,0.5561735261401557
+52,Midtown East,completion,Harlem/East Harlem,-0.07524454477050413
+52,Midtown East,completion,Lower/central neighborhoods,0.5461283401599376
+52,Midtown East,completion,Midtown East,0.5057657293141816
+52,Midtown East,completion,Midtown West,0.2943058221369162
+52,Midtown East,completion,Northern Manhattan,0.07057163020465773
+52,Midtown East,completion,Upper East Side,0.06293266205160478
+52,Midtown East,completion,Upper West Side,1.9230769230769231
+52,Midtown East,wait,Downtown,-2.318502039302929
+52,Midtown East,wait,Harlem/East Harlem,-1.1290443942814146
+52,Midtown East,wait,Lower/central neighborhoods,-3.451336063975034
+52,Midtown East,wait,Midtown East,-2.7821161238114507
+52,Midtown East,wait,Midtown West,-0.3383237364043506
+52,Midtown East,wait,Northern Manhattan,-1.5765702187720536
+52,Midtown East,wait,Upper East Side,0.25267463813719326
+52,Midtown East,wait,Upper West Side,-8.50703564727955
+52,Midtown West,completion,Downtown,0.0
+52,Midtown West,completion,Harlem/East Harlem,0.3762227238525207
+52,Midtown West,completion,Lower/central neighborhoods,0.29256875365710944
+52,Midtown West,completion,Midtown East,0.6069188751770179
+52,Midtown West,completion,Midtown West,1.1004478566858604
+52,Midtown West,completion,Northern Manhattan,0.14114326040931546
+52,Midtown West,completion,Upper East Side,0.5663939584644431
+52,Midtown West,completion,Upper West Side,0.42213883677298314
+52,Midtown West,wait,Downtown,0.20949202817945867
+52,Midtown West,wait,Harlem/East Harlem,0.050790067720090294
+52,Midtown West,wait,Lower/central neighborhoods,-4.269748390871855
+52,Midtown West,wait,Midtown East,-2.417155573538337
+52,Midtown West,wait,Midtown West,-3.7698016634676903
+52,Midtown West,wait,Northern Manhattan,-1.2660550458715596
+52,Midtown West,wait,Upper East Side,-2.2193203272498425
+52,Midtown West,wait,Upper West Side,-3.1951219512195124
+52,Northern Manhattan,completion,Downtown,0.14831294030404152
+52,Northern Manhattan,completion,Harlem/East Harlem,0.3386004514672687
+52,Northern Manhattan,completion,Lower/central neighborhoods,0.03900916715428126
+52,Northern Manhattan,completion,Midtown East,-0.08092251669026906
+52,Northern Manhattan,completion,Midtown West,-0.03838771593090211
+52,Northern Manhattan,completion,Northern Manhattan,0.9174311926605505
+52,Northern Manhattan,completion,Upper East Side,-0.2517306482064191
+52,Northern Manhattan,completion,Upper West Side,0.46904315196998125
+52,Northern Manhattan,wait,Downtown,-1.0489432703003336
+52,Northern Manhattan,wait,Harlem/East Harlem,-0.057938299473288185
+52,Northern Manhattan,wait,Lower/central neighborhoods,-0.45426175151160525
+52,Northern Manhattan,wait,Midtown East,-0.02670443050778879
+52,Northern Manhattan,wait,Midtown West,0.23378119001919387
+52,Northern Manhattan,wait,Northern Manhattan,-5.817219477769936
+52,Northern Manhattan,wait,Upper East Side,0.5245437382001259
+52,Northern Manhattan,wait,Upper West Side,-2.4943714821763603
+52,Upper East Side,completion,Downtown,0.5932517612161661
+52,Upper East Side,completion,Harlem/East Harlem,0.45146726862302483
+52,Upper East Side,completion,Lower/central neighborhoods,-0.25355958650282817
+52,Upper East Side,completion,Midtown East,0.10115314586283633
+52,Upper East Side,completion,Midtown West,0.42226487523992323
+52,Upper East Side,completion,Northern Manhattan,0.14114326040931546
+52,Upper East Side,completion,Upper East Side,0.3461296412838263
+52,Upper East Side,completion,Upper West Side,-0.14071294559099437
+52,Upper East Side,wait,Downtown,0.28476084538375973
+52,Upper East Side,wait,Harlem/East Harlem,-1.6474793077501881
+52,Upper East Side,wait,Lower/central neighborhoods,-1.230934269553345
+52,Upper East Side,wait,Midtown East,-0.18591948209589312
+52,Upper East Side,wait,Midtown West,-0.8386436340371082
+52,Upper East Side,wait,Northern Manhattan,1.247000705716302
+52,Upper East Side,wait,Upper East Side,-1.7359974826935178
+52,Upper East Side,wait,Upper West Side,-3.551125703564728
+52,Upper West Side,completion,Downtown,0.44493882091212456
+52,Upper West Side,completion,Harlem/East Harlem,0.3009781790820166
+52,Upper West Side,completion,Lower/central neighborhoods,0.19504583577140627
+52,Upper West Side,completion,Midtown East,0.6473801335221525
+52,Upper West Side,completion,Midtown West,0.6142034548944337
+52,Upper West Side,completion,Northern Manhattan,0.2822865208186309
+52,Upper West Side,completion,Upper East Side,0.06293266205160478
+52,Upper West Side,completion,Upper West Side,0.04690431519699812
+52,Upper West Side,wait,Downtown,-0.008527994067482388
+52,Upper West Side,wait,Harlem/East Harlem,-1.8397291196388261
+52,Upper West Side,wait,Lower/central neighborhoods,-0.056173200702165006
+52,Upper West Side,wait,Midtown East,-1.999393081124823
+52,Upper West Side,wait,Midtown West,-2.548432501599488
+52,Upper West Side,wait,Northern Manhattan,1.7134791813690897
+52,Upper West Side,wait,Upper East Side,0.013215859030837005
+52,Upper West Side,wait,Upper West Side,-3.1411819887429644
+52,border,completion,Downtown,-2.335928809788654
+52,border,completion,Harlem/East Harlem,-1.9563581640331076
+52,border,completion,Lower/central neighborhoods,0.15603666861712503
+52,border,completion,Midtown East,-5.361116730730326
+52,border,completion,Midtown West,-0.4094689699296225
+52,border,completion,Northern Manhattan,0.6351446718419196
+52,border,completion,Upper East Side,-1.9509125235997482
+52,border,completion,Upper West Side,4.2682926829268295
+52,border,wait,Downtown,9.048943270300335
+52,border,wait,Harlem/East Harlem,0.9744168547780286
+52,border,wait,Lower/central neighborhoods,2.8498147064560166
+52,border,wait,Midtown East,19.392676512239532
+52,border,wait,Midtown West,9.622904670505438
+52,border,wait,Northern Manhattan,-60.86097388849682
+52,border,wait,Upper East Side,3.219949653870359
+52,border,wait,Upper West Side,-52.048780487804876
+52,gap,completion,Downtown,-0.6674082313681865
+52,gap,completion,Harlem/East Harlem,-0.6019563581640335
+52,gap,completion,Lower/central neighborhoods,0.7996879266627658
+52,gap,completion,Midtown East,0.9508395711106615
+52,gap,completion,Midtown West,0.21753039027511195
+52,gap,completion,Northern Manhattan,0.07057163020465773
+52,gap,completion,Upper East Side,2.8634361233480177
+52,gap,completion,Upper West Side,0.5159474671669794
+52,gap,wait,Downtown,0.27474972191323627
+52,gap,wait,Harlem/East Harlem,5.765237020316027
+52,gap,wait,Lower/central neighborhoods,3.765359859566999
+52,gap,wait,Midtown East,-5.822577382156585
+52,gap,wait,Midtown West,-4.423032629558541
+52,gap,wait,Northern Manhattan,-16.922371206774873
+52,gap,wait,Upper East Side,-11.203587161736941
+52,gap,wait,Upper West Side,7.101313320825518
+52,joint,completion,Downtown,1.8168335187245088
+52,joint,completion,Harlem/East Harlem,2.8216704288939054
+52,joint,completion,Lower/central neighborhoods,2.1259996099083285
+52,joint,completion,Midtown East,3.1559781509204936
+52,joint,completion,Midtown West,3.2629558541266794
+52,joint,completion,Northern Manhattan,2.046577275935074
+52,joint,completion,Upper East Side,4.027690371302706
+52,joint,completion,Upper West Side,4.409005628517824
+52,joint,wait,Downtown,-5.031145717463849
+52,joint,wait,Harlem/East Harlem,-7.77163280662152
+52,joint,wait,Lower/central neighborhoods,-8.02086990442754
+52,joint,wait,Midtown East,-11.993526198664778
+52,joint,wait,Midtown West,-12.084452975047984
+52,joint,wait,Northern Manhattan,-22.959068454481297
+52,joint,wait,Upper East Side,-13.623977344241661
+52,joint,wait,Upper West Side,-16.29080675422139
+52,sum,completion,Downtown,2.4842417500926954
+52,sum,completion,Harlem/East Harlem,3.423626787057939
+52,sum,completion,Lower/central neighborhoods,1.3263116832455628
+52,sum,completion,Midtown East,2.205138579809832
+52,sum,completion,Midtown West,3.0454254638515676
+52,sum,completion,Northern Manhattan,1.9760056457304165
+52,sum,completion,Upper East Side,1.1642542479546887
+52,sum,completion,Upper West Side,3.893058161350844
+52,sum,wait,Downtown,-5.305895439377085
+52,sum,wait,Harlem/East Harlem,-13.536869826937547
+52,sum,wait,Lower/central neighborhoods,-11.78622976399454
+52,sum,wait,Midtown East,-6.170948816508194
+52,sum,wait,Midtown West,-7.661420345489445
+52,sum,wait,Northern Manhattan,-6.036697247706422
+52,sum,wait,Upper East Side,-2.420390182504719
+52,sum,wait,Upper West Side,-23.392120075046904
+57,Downtown,completion,Downtown,0.41639974375400385
+57,Downtown,completion,Harlem/East Harlem,0.03690036900369004
+57,Downtown,completion,Lower/central neighborhoods,0.10712372790573112
+57,Downtown,completion,Midtown East,0.1251788268955651
+57,Downtown,completion,Midtown West,0.3219360568383659
+57,Downtown,completion,Northern Manhattan,0.12618296529968454
+57,Downtown,completion,Upper East Side,-0.49318247751668115
+57,Downtown,completion,Upper West Side,0.4835164835164835
+57,Downtown,wait,Downtown,-0.026905829596412703
+57,Downtown,wait,Harlem/East Harlem,3.6763837638376384
+57,Downtown,wait,Lower/central neighborhoods,-4.230673094090341
+57,Downtown,wait,Midtown East,-2.4742489270386265
+57,Downtown,wait,Midtown West,-0.2740896980461813
+57,Downtown,wait,Northern Manhattan,-0.9785488958990536
+57,Downtown,wait,Upper East Side,3.096895851465042
+57,Downtown,wait,Upper West Side,-2.533186813186813
+57,Harlem/East Harlem,completion,Downtown,-0.09609224855861627
+57,Harlem/East Harlem,completion,Harlem/East Harlem,0.8118081180811808
+57,Harlem/East Harlem,completion,Lower/central neighborhoods,-0.6605963220853419
+57,Harlem/East Harlem,completion,Midtown East,0.0536480686695279
+57,Harlem/East Harlem,completion,Midtown West,0.15541740674955595
+57,Harlem/East Harlem,completion,Northern Manhattan,0.25236593059936907
+57,Harlem/East Harlem,completion,Upper East Side,0.4351610095735422
+57,Harlem/East Harlem,completion,Upper West Side,1.054945054945055
+57,Harlem/East Harlem,wait,Downtown,-1.1844971172325431
+57,Harlem/East Harlem,wait,Harlem/East Harlem,-7.140959409594096
+57,Harlem/East Harlem,wait,Lower/central neighborhoods,0.8275307980717729
+57,Harlem/East Harlem,wait,Midtown East,-1.4821173104434906
+57,Harlem/East Harlem,wait,Midtown West,-0.3322602131438721
+57,Harlem/East Harlem,wait,Northern Manhattan,-4.948895899053627
+57,Harlem/East Harlem,wait,Upper East Side,-1.9321148825065275
+57,Harlem/East Harlem,wait,Upper West Side,-1.728791208791209
+57,Lower/central neighborhoods,completion,Downtown,0.3843689942344651
+57,Lower/central neighborhoods,completion,Harlem/East Harlem,0.0
+57,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.8748437778968041
+57,Lower/central neighborhoods,completion,Midtown East,0.1430615164520744
+57,Lower/central neighborhoods,completion,Midtown West,0.9547069271758437
+57,Lower/central neighborhoods,completion,Northern Manhattan,0.06309148264984227
+57,Lower/central neighborhoods,completion,Upper East Side,0.2901073397156948
+57,Lower/central neighborhoods,completion,Upper West Side,0.5274725274725275
+57,Lower/central neighborhoods,wait,Downtown,0.09320948110185778
+57,Lower/central neighborhoods,wait,Harlem/East Harlem,3.241328413284133
+57,Lower/central neighborhoods,wait,Lower/central neighborhoods,-10.179967862881629
+57,Lower/central neighborhoods,wait,Midtown East,-1.556151645207439
+57,Lower/central neighborhoods,wait,Midtown West,-2.677841918294849
+57,Lower/central neighborhoods,wait,Northern Manhattan,0.39305993690851737
+57,Lower/central neighborhoods,wait,Upper East Side,-0.03278212938787351
+57,Lower/central neighborhoods,wait,Upper West Side,0.9512087912087912
+57,Midtown East,completion,Downtown,0.5124919923126201
+57,Midtown East,completion,Harlem/East Harlem,0.25830258302583026
+57,Midtown East,completion,Lower/central neighborhoods,0.6070344581324764
+57,Midtown East,completion,Midtown East,0.3397711015736767
+57,Midtown East,completion,Midtown West,1.1878330373001775
+57,Midtown East,completion,Northern Manhattan,-0.06309148264984227
+57,Midtown East,completion,Upper East Side,0.2901073397156948
+57,Midtown East,completion,Upper West Side,0.8351648351648352
+57,Midtown East,wait,Downtown,0.6784112748238309
+57,Midtown East,wait,Harlem/East Harlem,-2.1937269372693726
+57,Midtown East,wait,Lower/central neighborhoods,-6.66131048027138
+57,Midtown East,wait,Midtown East,-3.4329399141630903
+57,Midtown East,wait,Midtown West,-4.6511989342806395
+57,Midtown East,wait,Northern Manhattan,-6.947003154574133
+57,Midtown East,wait,Upper East Side,-4.720046417174355
+57,Midtown East,wait,Upper West Side,-4.080439560439561
+57,Midtown West,completion,Downtown,0.9929532351057014
+57,Midtown West,completion,Harlem/East Harlem,0.18450184501845018
+57,Midtown West,completion,Lower/central neighborhoods,0.5177646848777004
+57,Midtown West,completion,Midtown East,1.502145922746781
+57,Midtown West,completion,Midtown West,1.2322380106571935
+57,Midtown West,completion,Northern Manhattan,0.06309148264984227
+57,Midtown West,completion,Upper East Side,0.6382361473745286
+57,Midtown West,completion,Upper West Side,0.7032967032967034
+57,Midtown West,wait,Downtown,-2.390775144138373
+57,Midtown West,wait,Harlem/East Harlem,1.3169741697416975
+57,Midtown West,wait,Lower/central neighborhoods,-5.229423317264774
+57,Midtown West,wait,Midtown East,-7.140379113018598
+57,Midtown West,wait,Midtown West,-7.156416518650089
+57,Midtown West,wait,Northern Manhattan,-3.2839116719242902
+57,Midtown West,wait,Upper East Side,-2.360603423266609
+57,Midtown West,wait,Upper West Side,-5.13010989010989
+57,Northern Manhattan,completion,Downtown,-0.5124919923126201
+57,Northern Manhattan,completion,Harlem/East Harlem,0.5535055350553506
+57,Northern Manhattan,completion,Lower/central neighborhoods,-0.5891805034815212
+57,Northern Manhattan,completion,Midtown East,0.0536480686695279
+57,Northern Manhattan,completion,Midtown West,0.11101243339253997
+57,Northern Manhattan,completion,Northern Manhattan,1.0094637223974763
+57,Northern Manhattan,completion,Upper East Side,-0.08703220191470844
+57,Northern Manhattan,completion,Upper West Side,0.3956043956043956
+57,Northern Manhattan,wait,Downtown,2.428891736066624
+57,Northern Manhattan,wait,Harlem/East Harlem,-1.8191881918819188
+57,Northern Manhattan,wait,Lower/central neighborhoods,0.1767541510444563
+57,Northern Manhattan,wait,Midtown East,-1.136802575107296
+57,Northern Manhattan,wait,Midtown West,-0.6155639431616341
+57,Northern Manhattan,wait,Northern Manhattan,-8.281388012618297
+57,Northern Manhattan,wait,Upper East Side,2.281404119524224
+57,Northern Manhattan,wait,Upper West Side,0.4712087912087912
+57,Upper East Side,completion,Downtown,0.3843689942344651
+57,Upper East Side,completion,Harlem/East Harlem,0.33210332103321033
+57,Upper East Side,completion,Lower/central neighborhoods,-0.17853954650955187
+57,Upper East Side,completion,Midtown East,0.1072961373390558
+57,Upper East Side,completion,Midtown West,0.6549733570159858
+57,Upper East Side,completion,Northern Manhattan,0.06309148264984228
+57,Upper East Side,completion,Upper East Side,0.31911807368726436
+57,Upper East Side,completion,Upper West Side,1.2307692307692308
+57,Upper East Side,wait,Downtown,1.3161434977578474
+57,Upper East Side,wait,Harlem/East Harlem,-3.3339483394833946
+57,Upper East Side,wait,Lower/central neighborhoods,0.15675772183538653
+57,Upper East Side,wait,Midtown East,-1.7487482117310444
+57,Upper East Side,wait,Midtown West,-1.3763321492007106
+57,Upper East Side,wait,Northern Manhattan,-5.466876971608833
+57,Upper East Side,wait,Upper East Side,-1.0652741514360313
+57,Upper East Side,wait,Upper West Side,-3.0087912087912088
+57,Upper West Side,completion,Downtown,-0.4484304932735426
+57,Upper West Side,completion,Harlem/East Harlem,0.18450184501845018
+57,Upper West Side,completion,Lower/central neighborhoods,0.2678093197643278
+57,Upper West Side,completion,Midtown East,-0.26824034334763946
+57,Upper West Side,completion,Midtown West,0.7215808170515098
+57,Upper West Side,completion,Northern Manhattan,0.06309148264984227
+57,Upper West Side,completion,Upper East Side,-0.37713954163040325
+57,Upper West Side,completion,Upper West Side,0.967032967032967
+57,Upper West Side,wait,Downtown,2.3721973094170403
+57,Upper West Side,wait,Harlem/East Harlem,-1.388929889298893
+57,Upper West Side,wait,Lower/central neighborhoods,-2.595250848062846
+57,Upper West Side,wait,Midtown East,0.10264663805436337
+57,Upper West Side,wait,Midtown West,-1.6541962699822381
+57,Upper West Side,wait,Northern Manhattan,-1.1772870662460568
+57,Upper West Side,wait,Upper East Side,3.5822454308093996
+57,Upper West Side,wait,Upper West Side,-4.182417582417583
+57,border,completion,Downtown,-9.03267136450993
+57,border,completion,Harlem/East Harlem,1.1439114391143912
+57,border,completion,Lower/central neighborhoods,7.284413497589716
+57,border,completion,Midtown East,-8.100858369098713
+57,border,completion,Midtown West,-1.1323268206039077
+57,border,completion,Northern Manhattan,-3.8485804416403786
+57,border,completion,Upper East Side,-3.7713954163040326
+57,border,completion,Upper West Side,-0.04395604395604401
+57,border,wait,Downtown,23.017616912235745
+57,border,wait,Harlem/East Harlem,-60.49188191881919
+57,border,wait,Lower/central neighborhoods,-60.86056061417604
+57,border,wait,Midtown East,32.88519313304721
+57,border,wait,Midtown West,-0.5286412078152753
+57,border,wait,Northern Manhattan,-10.75646687697161
+57,border,wait,Upper East Side,5.943719176095155
+57,border,wait,Upper West Side,-14.636483516483516
+57,gap,completion,Downtown,1.6655989750160152
+57,gap,completion,Harlem/East Harlem,-1.2177121771217712
+57,gap,completion,Lower/central neighborhoods,1.5711480092840564
+57,gap,completion,Midtown East,2.1816881258941345
+57,gap,completion,Midtown West,-1.2100355239786853
+57,gap,completion,Northern Manhattan,-0.5047318611987383
+57,gap,completion,Upper East Side,1.6246011024078906
+57,gap,completion,Upper West Side,-3.4285714285714284
+57,gap,wait,Downtown,-10.242793081358107
+57,gap,wait,Harlem/East Harlem,-8.826568265682656
+57,gap,wait,Lower/central neighborhoods,6.963042313872522
+57,gap,wait,Midtown East,0.4229256080114451
+57,gap,wait,Midtown West,0.0016651865008883015
+57,gap,wait,Northern Manhattan,5.586750788643536
+57,gap,wait,Upper East Side,-12.916158978822164
+57,gap,wait,Upper West Side,7.803956043956044
+57,joint,completion,Downtown,3.299167200512492
+57,joint,completion,Harlem/East Harlem,1.1439114391143912
+57,joint,completion,Lower/central neighborhoods,2.5174076057846815
+57,joint,completion,Midtown East,4.238197424892704
+57,joint,completion,Midtown West,4.129662522202486
+57,joint,completion,Northern Manhattan,1.0725552050473186
+57,joint,completion,Upper East Side,2.6399767914128227
+57,joint,completion,Upper West Side,2.769230769230769
+57,joint,wait,Downtown,-6.956117873158232
+57,joint,wait,Harlem/East Harlem,-16.468634686346864
+57,joint,wait,Lower/central neighborhoods,-20.77254061774683
+57,joint,wait,Midtown East,-18.445815450643778
+57,joint,wait,Midtown West,-18.736234458259325
+57,joint,wait,Northern Manhattan,-25.104100946372238
+57,joint,wait,Upper East Side,-14.066434580794894
+57,joint,wait,Upper West Side,-11.437362637362638
+57,sum,completion,Downtown,1.6335682254964765
+57,sum,completion,Harlem/East Harlem,2.3616236162361623
+57,sum,completion,Lower/central neighborhoods,0.9462595965006249
+57,sum,completion,Midtown East,2.0565092989985696
+57,sum,completion,Midtown West,5.339698046181172
+57,sum,completion,Northern Manhattan,1.5772870662460567
+57,sum,completion,Upper East Side,1.015375689004932
+57,sum,completion,Upper West Side,6.197802197802198
+57,sum,wait,Downtown,3.2866752081998736
+57,sum,wait,Harlem/East Harlem,-7.642066420664206
+57,sum,wait,Lower/central neighborhoods,-27.735582931619355
+57,sum,wait,Midtown East,-18.86874105865522
+57,sum,wait,Midtown West,-18.737899644760212
+57,sum,wait,Northern Manhattan,-30.690851735015773
+57,sum,wait,Upper East Side,-1.1502756019727298
+57,sum,wait,Upper West Side,-19.24131868131868
+58,Downtown,completion,Downtown,0.49982149232416995
+58,Downtown,completion,Harlem/East Harlem,-0.03806623524933384
+58,Downtown,completion,Lower/central neighborhoods,0.3399818676337262
+58,Downtown,completion,Midtown East,0.3522504892367906
+58,Downtown,completion,Midtown West,0.48499147987940755
+58,Downtown,completion,Northern Manhattan,0.0
+58,Downtown,completion,Upper East Side,0.0
+58,Downtown,completion,Upper West Side,0.13986013986013987
+58,Downtown,wait,Downtown,2.984648339878615
+58,Downtown,wait,Harlem/East Harlem,1.2303007232584697
+58,Downtown,wait,Lower/central neighborhoods,2.3812330009066183
+58,Downtown,wait,Midtown East,0.6896281800391387
+58,Downtown,wait,Midtown West,-2.736400576746625
+58,Downtown,wait,Northern Manhattan,-1.7680851063829788
+58,Downtown,wait,Upper East Side,0.1308641975308642
+58,Downtown,wait,Upper West Side,0.689044289044289
+58,Harlem/East Harlem,completion,Downtown,-0.24991074616208497
+58,Harlem/East Harlem,completion,Harlem/East Harlem,0.07613247049866768
+58,Harlem/East Harlem,completion,Lower/central neighborhoods,-0.04533091568449683
+58,Harlem/East Harlem,completion,Midtown East,0.43052837573385516
+58,Harlem/East Harlem,completion,Midtown West,0.19661816751867872
+58,Harlem/East Harlem,completion,Northern Manhattan,0.07092198581560284
+58,Harlem/East Harlem,completion,Upper East Side,0.8641975308641975
+58,Harlem/East Harlem,completion,Upper West Side,0.4662004662004662
+58,Harlem/East Harlem,wait,Downtown,4.741520885398072
+58,Harlem/East Harlem,wait,Harlem/East Harlem,-9.146174343357442
+58,Harlem/East Harlem,wait,Lower/central neighborhoods,1.1548050770625566
+58,Harlem/East Harlem,wait,Midtown East,-1.7093933463796478
+58,Harlem/East Harlem,wait,Midtown West,-1.017171319963298
+58,Harlem/East Harlem,wait,Northern Manhattan,-5.95531914893617
+58,Harlem/East Harlem,wait,Upper East Side,-3.525
+58,Harlem/East Harlem,wait,Upper West Side,0.1445221445221445
+58,Lower/central neighborhoods,completion,Downtown,0.7140307033202428
+58,Lower/central neighborhoods,completion,Harlem/East Harlem,0.03806623524933384
+58,Lower/central neighborhoods,completion,Lower/central neighborhoods,0.20398912058023572
+58,Lower/central neighborhoods,completion,Midtown East,0.6653620352250489
+58,Lower/central neighborhoods,completion,Midtown West,0.720933280901822
+58,Lower/central neighborhoods,completion,Northern Manhattan,0.0
+58,Lower/central neighborhoods,completion,Upper East Side,-0.18518518518518517
+58,Lower/central neighborhoods,completion,Upper West Side,0.32634032634032634
+58,Lower/central neighborhoods,wait,Downtown,-0.10103534451981436
+58,Lower/central neighborhoods,wait,Harlem/East Harlem,-2.342215454891511
+58,Lower/central neighborhoods,wait,Lower/central neighborhoods,0.5108794197642792
+58,Lower/central neighborhoods,wait,Midtown East,-0.418003913894325
+58,Lower/central neighborhoods,wait,Midtown West,-4.561148250098309
+58,Lower/central neighborhoods,wait,Northern Manhattan,-1.702127659574468
+58,Lower/central neighborhoods,wait,Upper East Side,-0.7166666666666667
+58,Lower/central neighborhoods,wait,Upper West Side,-1.5272727272727273
+58,Midtown East,completion,Downtown,0.3570153516601214
+58,Midtown East,completion,Harlem/East Harlem,5.4095373868298456e-18
+58,Midtown East,completion,Lower/central neighborhoods,0.3626473254759746
+58,Midtown East,completion,Midtown East,0.9001956947162426
+58,Midtown East,completion,Midtown West,0.7078254030672434
+58,Midtown East,completion,Northern Manhattan,-0.07092198581560284
+58,Midtown East,completion,Upper East Side,0.21604938271604943
+58,Midtown East,completion,Upper West Side,0.5594405594405595
+58,Midtown East,wait,Downtown,1.9496608354159228
+58,Midtown East,wait,Harlem/East Harlem,-4.379901027788351
+58,Midtown East,wait,Lower/central neighborhoods,0.016772438803263828
+58,Midtown East,wait,Midtown East,-0.8009784735812133
+58,Midtown East,wait,Midtown West,-3.3615152706776774
+58,Midtown East,wait,Northern Manhattan,-5.642553191489362
+58,Midtown East,wait,Upper East Side,-4.666049382716049
+58,Midtown East,wait,Upper West Side,-1.7445221445221446
+58,Midtown West,completion,Downtown,0.8925383791503034
+58,Midtown West,completion,Harlem/East Harlem,-0.038066235249333835
+58,Midtown West,completion,Lower/central neighborhoods,0.7932910244786945
+58,Midtown West,completion,Midtown East,0.9001956947162426
+58,Midtown West,completion,Midtown West,0.6947175252326648
+58,Midtown West,completion,Northern Manhattan,0.0
+58,Midtown West,completion,Upper East Side,0.18518518518518517
+58,Midtown West,completion,Upper West Side,0.7925407925407926
+58,Midtown West,wait,Downtown,-0.5969296679757228
+58,Midtown West,wait,Harlem/East Harlem,-2.7183098591549295
+58,Midtown West,wait,Lower/central neighborhoods,-3.269492293744334
+58,Midtown West,wait,Midtown East,-6.1090019569471625
+58,Midtown West,wait,Midtown West,-2.550137632717263
+58,Midtown West,wait,Northern Manhattan,-4.236170212765957
+58,Midtown West,wait,Upper East Side,-4.366358024691358
+58,Midtown West,wait,Upper West Side,-1.4722610722610723
+58,Northern Manhattan,completion,Downtown,0.10710460549803641
+58,Northern Manhattan,completion,Harlem/East Harlem,0.0
+58,Northern Manhattan,completion,Lower/central neighborhoods,0.04533091568449683
+58,Northern Manhattan,completion,Midtown East,0.3131115459882583
+58,Northern Manhattan,completion,Midtown West,0.15729453401494298
+58,Northern Manhattan,completion,Northern Manhattan,1.0638297872340425
+58,Northern Manhattan,completion,Upper East Side,0.030864197530864196
+58,Northern Manhattan,completion,Upper West Side,-0.046620046620046623
+58,Northern Manhattan,wait,Downtown,0.6526240628347019
+58,Northern Manhattan,wait,Harlem/East Harlem,-3.364674533688618
+58,Northern Manhattan,wait,Lower/central neighborhoods,1.7876246600181325
+58,Northern Manhattan,wait,Midtown East,-1.116242661448141
+58,Northern Manhattan,wait,Midtown West,-1.241709267269629
+58,Northern Manhattan,wait,Northern Manhattan,-17.680851063829788
+58,Northern Manhattan,wait,Upper East Side,-0.7925925925925926
+58,Northern Manhattan,wait,Upper West Side,1.604662004662005
+58,Upper East Side,completion,Downtown,0.1071046054980364
+58,Upper East Side,completion,Harlem/East Harlem,0.07613247049866768
+58,Upper East Side,completion,Lower/central neighborhoods,0.11332728921124206
+58,Upper East Side,completion,Midtown East,0.8806262230919765
+58,Upper East Side,completion,Midtown West,0.4980993577139861
+58,Upper East Side,completion,Northern Manhattan,0.07092198581560284
+58,Upper East Side,completion,Upper East Side,0.7098765432098766
+58,Upper East Side,completion,Upper West Side,0.372960372960373
+58,Upper East Side,wait,Downtown,1.7183148875401641
+58,Upper East Side,wait,Harlem/East Harlem,-1.24628854206319
+58,Upper East Side,wait,Lower/central neighborhoods,1.229827742520399
+58,Upper East Side,wait,Midtown East,-4.687866927592955
+58,Upper East Side,wait,Midtown West,-3.3924498623672825
+58,Upper East Side,wait,Northern Manhattan,-1.6156028368794326
+58,Upper East Side,wait,Upper East Side,-3.471604938271605
+58,Upper East Side,wait,Upper West Side,-1.7445221445221446
+58,Upper West Side,completion,Downtown,1.035344519814352
+58,Upper West Side,completion,Harlem/East Harlem,0.03806623524933384
+58,Upper West Side,completion,Lower/central neighborhoods,-0.1586582048957389
+58,Upper West Side,completion,Midtown East,0.43052837573385516
+58,Upper West Side,completion,Midtown West,0.0
+58,Upper West Side,completion,Northern Manhattan,0.14184397163120568
+58,Upper West Side,completion,Upper East Side,0.4012345679012346
+58,Upper West Side,completion,Upper West Side,0.5128205128205128
+58,Upper West Side,wait,Downtown,-1.2252766868975367
+58,Upper West Side,wait,Harlem/East Harlem,-4.672630376855729
+58,Upper West Side,wait,Lower/central neighborhoods,2.1790571169537625
+58,Upper West Side,wait,Midtown East,-0.5904109589041097
+58,Upper West Side,wait,Midtown West,-0.41814130292305673
+58,Upper West Side,wait,Northern Manhattan,-2.8617021276595747
+58,Upper West Side,wait,Upper East Side,-0.9083333333333333
+58,Upper West Side,wait,Upper West Side,-1.6265734265734266
+58,border,completion,Downtown,-6.3548732595501605
+58,border,completion,Harlem/East Harlem,-0.22839741149600304
+58,border,completion,Lower/central neighborhoods,3.9211242067089755
+58,border,completion,Midtown East,-6.8493150684931505
+58,border,completion,Midtown West,-3.3425088478175384
+58,border,completion,Northern Manhattan,-1.1347517730496455
+58,border,completion,Upper East Side,-1.3580246913580247
+58,border,completion,Upper West Side,2.5641025641025643
+58,border,wait,Downtown,21.044269903605855
+58,border,wait,Harlem/East Harlem,-49.95317853064332
+58,border,wait,Lower/central neighborhoods,-53.58794197642792
+58,border,wait,Midtown East,21.770254403131116
+58,border,wait,Midtown West,10.520775986367807
+58,border,wait,Northern Manhattan,-6.154609929078014
+58,border,wait,Upper East Side,-0.5314814814814809
+58,border,wait,Upper West Side,-132.7804195804196
+58,gap,completion,Downtown,0.2856122813280973
+58,gap,completion,Harlem/East Harlem,-8.655259818927753e-17
+58,gap,completion,Lower/central neighborhoods,1.6104776422486405e-16
+58,gap,completion,Midtown East,-0.9784735812133072
+58,gap,completion,Midtown West,0.5898545025560359
+58,gap,completion,Northern Manhattan,-0.14184397163120563
+58,gap,completion,Upper East Side,1.3271604938271604
+58,gap,completion,Upper West Side,-1.0256410256410255
+58,gap,wait,Downtown,-18.220992502677618
+58,gap,wait,Harlem/East Harlem,-10.336124857251617
+58,gap,wait,Lower/central neighborhoods,-14.264959202175884
+58,gap,wait,Midtown East,-0.7005870841487284
+58,gap,wait,Midtown West,3.9723423777690403
+58,gap,wait,Northern Manhattan,6.853191489361702
+58,gap,wait,Upper East Side,4.068209876543209
+58,gap,wait,Upper West Side,-7.949650349650355
+58,joint,completion,Downtown,3.7486611924312747
+58,joint,completion,Harlem/East Harlem,0.15226494099733537
+58,joint,completion,Lower/central neighborhoods,1.6545784224841342
+58,joint,completion,Midtown East,3.8943248532289627
+58,joint,completion,Midtown West,4.050334250884782
+58,joint,completion,Northern Manhattan,1.1347517730496455
+58,joint,completion,Upper East Side,3.549382716049383
+58,joint,completion,Upper West Side,2.097902097902098
+58,joint,wait,Downtown,-8.097465191003213
+58,joint,wait,Harlem/East Harlem,-36.97601827179292
+58,joint,wait,Lower/central neighborhoods,-8.274252039891206
+58,joint,wait,Midtown East,-15.442857142857143
+58,joint,wait,Midtown West,-15.3063311049941
+58,joint,wait,Northern Manhattan,-34.60921985815603
+58,joint,wait,Upper East Side,-14.24753086419753
+58,joint,wait,Upper West Side,-13.626573426573426
+58,sum,completion,Downtown,3.4630489111031775
+58,sum,completion,Harlem/East Harlem,0.15226494099733545
+58,sum,completion,Lower/central neighborhoods,1.654578422484134
+58,sum,completion,Midtown East,4.87279843444227
+58,sum,completion,Midtown West,3.4604797483287455
+58,sum,completion,Northern Manhattan,1.2765957446808511
+58,sum,completion,Upper East Side,2.2222222222222223
+58,sum,completion,Upper West Side,3.1235431235431235
+58,sum,wait,Downtown,10.123527311674401
+58,sum,wait,Harlem/East Harlem,-26.6398934145413
+58,sum,wait,Lower/central neighborhoods,5.990707162284679
+58,sum,wait,Midtown East,-14.742270058708415
+58,sum,wait,Midtown West,-19.27867348276314
+58,sum,wait,Northern Manhattan,-41.46241134751773
+58,sum,wait,Upper East Side,-18.31574074074074
+58,sum,wait,Upper West Side,-5.676923076923074
+59,Downtown,completion,Downtown,-0.8704735376044568
+59,Downtown,completion,Harlem/East Harlem,0.306044376434583
+59,Downtown,completion,Lower/central neighborhoods,0.18277822908204705
+59,Downtown,completion,Midtown East,0.23032629558541262
+59,Downtown,completion,Midtown West,0.20196580045778914
+59,Downtown,completion,Northern Manhattan,0.0
+59,Downtown,completion,Upper East Side,0.6169031462060457
+59,Downtown,completion,Upper West Side,0.602688919796013
+59,Downtown,wait,Downtown,1.2064763231197773
+59,Downtown,wait,Harlem/East Harlem,-2.5562356541698548
+59,Downtown,wait,Lower/central neighborhoods,0.4612103980503656
+59,Downtown,wait,Midtown East,1.198464491362764
+59,Downtown,wait,Midtown West,1.54598088057089
+59,Downtown,wait,Northern Manhattan,0.4156133828996282
+59,Downtown,wait,Upper East Side,-3.285009253547193
+59,Downtown,wait,Upper West Side,-1.237366713027353
+59,Harlem/East Harlem,completion,Downtown,-0.6267409470752089
+59,Harlem/East Harlem,completion,Harlem/East Harlem,1.0328997704667178
+59,Harlem/East Harlem,completion,Lower/central neighborhoods,0.0
+59,Harlem/East Harlem,completion,Midtown East,0.03838771593090211
+59,Harlem/East Harlem,completion,Midtown West,-0.24235896054934697
+59,Harlem/East Harlem,completion,Northern Manhattan,0.0
+59,Harlem/East Harlem,completion,Upper East Side,1.5114127082048119
+59,Harlem/East Harlem,completion,Upper West Side,1.1126564673157162
+59,Harlem/East Harlem,wait,Downtown,2.997910863509749
+59,Harlem/East Harlem,wait,Harlem/East Harlem,-5.84238714613619
+59,Harlem/East Harlem,wait,Lower/central neighborhoods,2.4285134037367992
+59,Harlem/East Harlem,wait,Midtown East,0.8928982725527831
+59,Harlem/East Harlem,wait,Midtown West,0.9870741887707015
+59,Harlem/East Harlem,wait,Northern Manhattan,-11.818587360594796
+59,Harlem/East Harlem,wait,Upper East Side,-6.736273904996915
+59,Harlem/East Harlem,wait,Upper West Side,-3.1849791376912377
+59,Lower/central neighborhoods,completion,Downtown,-0.6267409470752089
+59,Lower/central neighborhoods,completion,Harlem/East Harlem,-0.07651109410864576
+59,Lower/central neighborhoods,completion,Lower/central neighborhoods,1.2997562956945572
+59,Lower/central neighborhoods,completion,Midtown East,0.5566218809980806
+59,Lower/central neighborhoods,completion,Midtown West,0.44432476100713614
+59,Lower/central neighborhoods,completion,Northern Manhattan,0.0
+59,Lower/central neighborhoods,completion,Upper East Side,0.24676125848241826
+59,Lower/central neighborhoods,completion,Upper West Side,1.205377839592026
+59,Lower/central neighborhoods,wait,Downtown,0.9153899721448467
+59,Lower/central neighborhoods,wait,Harlem/East Harlem,-1.6885998469778118
+59,Lower/central neighborhoods,wait,Lower/central neighborhoods,-3.3251421608448415
+59,Lower/central neighborhoods,wait,Midtown East,-0.540307101727447
+59,Lower/central neighborhoods,wait,Midtown West,-1.5411337013599031
+59,Lower/central neighborhoods,wait,Northern Manhattan,-0.8832713754646841
+59,Lower/central neighborhoods,wait,Upper East Side,-0.3099938309685379
+59,Lower/central neighborhoods,wait,Upper West Side,-4.598980064904961
+59,Midtown East,completion,Downtown,-0.8356545961002786
+59,Midtown East,completion,Harlem/East Harlem,0.5738332058148432
+59,Midtown East,completion,Lower/central neighborhoods,0.3655564581640942
+59,Midtown East,completion,Midtown East,0.3838771593090211
+59,Midtown East,completion,Midtown West,0.7809344284367847
+59,Midtown East,completion,Northern Manhattan,0.0
+59,Midtown East,completion,Upper East Side,1.4805675508945095
+59,Midtown East,completion,Upper West Side,0.5563282336578581
+59,Midtown East,wait,Downtown,2.9676183844011144
+59,Midtown East,wait,Harlem/East Harlem,-4.161438408569243
+59,Midtown East,wait,Lower/central neighborhoods,-0.25243704305442727
+59,Midtown East,wait,Midtown East,-1.6416506717850288
+59,Midtown East,wait,Midtown West,-3.5074727346169383
+59,Midtown East,wait,Northern Manhattan,-1.996282527881041
+59,Midtown East,wait,Upper East Side,-4.509561998766194
+59,Midtown East,wait,Upper West Side,-2.527584608252202
+59,Midtown West,completion,Downtown,-0.24373259052924792
+59,Midtown West,completion,Harlem/East Harlem,0.42081101759755163
+59,Midtown West,completion,Lower/central neighborhoods,0.8732737611697806
+59,Midtown West,completion,Midtown East,0.6142034548944337
+59,Midtown West,completion,Midtown West,0.6732193348592972
+59,Midtown West,completion,Northern Manhattan,0.0
+59,Midtown West,completion,Upper East Side,1.5731030228254164
+59,Midtown West,completion,Upper West Side,1.483541956420955
+59,Midtown West,wait,Downtown,2.104456824512535
+59,Midtown West,wait,Harlem/East Harlem,-0.653787299158378
+59,Midtown West,wait,Lower/central neighborhoods,-1.494922826969943
+59,Midtown West,wait,Midtown East,-3.4303262955854126
+59,Midtown West,wait,Midtown West,-2.8769355055877206
+59,Midtown West,wait,Northern Manhattan,-3.9613382899628253
+59,Midtown West,wait,Upper East Side,-4.55305367057372
+59,Midtown West,wait,Upper West Side,-7.893834028743625
+59,Northern Manhattan,completion,Downtown,0.1392757660167131
+59,Northern Manhattan,completion,Harlem/East Harlem,0.38255547054322875
+59,Northern Manhattan,completion,Lower/central neighborhoods,0.34524776604386676
+59,Northern Manhattan,completion,Midtown East,0.19193857965451058
+59,Northern Manhattan,completion,Midtown West,-0.13464386697185943
+59,Northern Manhattan,completion,Northern Manhattan,0.0
+59,Northern Manhattan,completion,Upper East Side,0.6169031462060457
+59,Northern Manhattan,completion,Upper West Side,-0.3245248029670839
+59,Northern Manhattan,wait,Downtown,-0.4293175487465181
+59,Northern Manhattan,wait,Harlem/East Harlem,0.1541698546289212
+59,Northern Manhattan,wait,Lower/central neighborhoods,-1.2132412672623882
+59,Northern Manhattan,wait,Midtown East,-0.8852207293666029
+59,Northern Manhattan,wait,Midtown West,1.4670795745253804
+59,Northern Manhattan,wait,Northern Manhattan,-15.891449814126394
+59,Northern Manhattan,wait,Upper East Side,-4.844848858729179
+59,Northern Manhattan,wait,Upper West Side,1.2429299953639315
+59,Upper East Side,completion,Downtown,-0.766016713091922
+59,Upper East Side,completion,Harlem/East Harlem,-0.03825554705432287
+59,Upper East Side,completion,Lower/central neighborhoods,0.12185215272136475
+59,Upper East Side,completion,Midtown East,0.710172744721689
+59,Upper East Side,completion,Midtown West,0.22889457385216103
+59,Upper East Side,completion,Northern Manhattan,0.0
+59,Upper East Side,completion,Upper East Side,2.405922270203578
+59,Upper East Side,completion,Upper West Side,0.1854427445526194
+59,Upper East Side,wait,Downtown,0.8927576601671309
+59,Upper East Side,wait,Harlem/East Harlem,-4.151109410864575
+59,Upper East Side,wait,Lower/central neighborhoods,0.159017059301381
+59,Upper East Side,wait,Midtown East,-3.168138195777351
+59,Upper East Side,wait,Midtown West,-1.3749831695166286
+59,Upper East Side,wait,Northern Manhattan,-3.166542750929368
+59,Upper East Side,wait,Upper East Side,-7.706971005552128
+59,Upper East Side,wait,Upper West Side,3.7654149281409364
+59,Upper West Side,completion,Downtown,-0.1392757660167131
+59,Upper West Side,completion,Harlem/East Harlem,0.2295332823259373
+59,Upper West Side,completion,Lower/central neighborhoods,0.6295694557270511
+59,Upper West Side,completion,Midtown East,-0.23032629558541268
+59,Upper West Side,completion,Midtown West,0.13464386697185943
+59,Upper West Side,completion,Northern Manhattan,0.0
+59,Upper West Side,completion,Upper East Side,0.4626773596545342
+59,Upper West Side,completion,Upper West Side,1.205377839592026
+59,Upper West Side,wait,Downtown,-2.356197771587744
+59,Upper West Side,wait,Harlem/East Harlem,-1.8909716908951797
+59,Upper West Side,wait,Lower/central neighborhoods,-0.08773354995938243
+59,Upper West Side,wait,Midtown East,0.9241842610364683
+59,Upper West Side,wait,Midtown West,-0.8916116870876531
+59,Upper West Side,wait,Northern Manhattan,-3.1546468401486987
+59,Upper West Side,wait,Upper East Side,-0.7060456508328191
+59,Upper West Side,wait,Upper West Side,-4.833565136764024
+59,border,completion,Downtown,-1.149025069637883
+59,border,completion,Harlem/East Harlem,-2.295332823259373
+59,border,completion,Lower/central neighborhoods,2.8635255889520717
+59,border,completion,Midtown East,-3.800383877159309
+59,border,completion,Midtown West,-0.4712535344015081
+59,border,completion,Northern Manhattan,0.0
+59,border,completion,Upper East Side,0.863664404688464
+59,border,completion,Upper West Side,7.417709782104775
+59,border,wait,Downtown,2.0532729805013927
+59,border,wait,Harlem/East Harlem,3.070390206579954
+59,border,wait,Lower/central neighborhoods,-12.191307879772543
+59,border,wait,Midtown East,13.285604606525911
+59,border,wait,Midtown West,2.674565773529016
+59,border,wait,Northern Manhattan,-63.16951672862454
+59,border,wait,Upper East Side,-3.436150524367674
+59,border,wait,Upper West Side,-80.4371812702828
+59,gap,completion,Downtown,5.884401114206129
+59,gap,completion,Harlem/East Harlem,-1.224177505738332
+59,gap,completion,Lower/central neighborhoods,-1.0357432981316004
+59,gap,completion,Midtown East,0.575815738963532
+59,gap,completion,Midtown West,1.3733674431129659
+59,gap,completion,Northern Manhattan,0.0
+59,gap,completion,Upper East Side,-3.732264034546576
+59,gap,completion,Upper West Side,-0.09272137227630964
+59,gap,wait,Downtown,-14.051532033426186
+59,gap,wait,Harlem/East Harlem,3.650726855394032
+59,gap,wait,Lower/central neighborhoods,-6.4646628757108076
+59,gap,wait,Midtown East,-2.5188099808061426
+59,gap,wait,Midtown West,-7.20129258112293
+59,gap,wait,Northern Manhattan,-1.0936802973977695
+59,gap,wait,Upper East Side,15.09592843923504
+59,gap,wait,Upper West Side,-9.02410755679184
+59,joint,completion,Downtown,1.915041782729805
+59,joint,completion,Harlem/East Harlem,1.6067329762815608
+59,joint,completion,Lower/central neighborhoods,2.782290820471162
+59,joint,completion,Midtown East,3.071017274472169
+59,joint,completion,Midtown West,3.4603473811767875
+59,joint,completion,Northern Manhattan,0.0
+59,joint,completion,Upper East Side,5.1819864281307835
+59,joint,completion,Upper West Side,5.93416782568382
+59,joint,wait,Downtown,-5.7524373259052926
+59,joint,wait,Harlem/East Harlem,-17.13963274674828
+59,joint,wait,Lower/central neighborhoods,-9.789398862713242
+59,joint,wait,Midtown East,-9.168905950095969
+59,joint,wait,Midtown West,-13.393294735424801
+59,joint,wait,Northern Manhattan,-41.55018587360595
+59,joint,wait,Upper East Side,-17.555829734731645
+59,joint,wait,Upper West Side,-28.292072322670375
+59,sum,completion,Downtown,-3.969359331476323
+59,sum,completion,Harlem/East Harlem,2.8309104820198927
+59,sum,completion,Lower/central neighborhoods,3.8180341186027618
+59,sum,completion,Midtown East,2.495201535508637
+59,sum,completion,Midtown West,2.0869799380638216
+59,sum,completion,Northern Manhattan,0.0
+59,sum,completion,Upper East Side,8.91425046267736
+59,sum,completion,Upper West Side,6.02688919796013
+59,sum,wait,Downtown,8.299094707520894
+59,sum,wait,Harlem/East Harlem,-20.79035960214231
+59,sum,wait,Lower/central neighborhoods,-3.324735987002435
+59,sum,wait,Midtown East,-6.650095969289827
+59,sum,wait,Midtown West,-6.192002154301871
+59,sum,wait,Northern Manhattan,-40.45650557620818
+59,sum,wait,Upper East Side,-32.651758173966684
+59,sum,wait,Upper West Side,-19.267964765878535

@@ -1,0 +1,21 @@
+3d55350ca727b3ee33e91a8e860cd31de1441b4cb2ce1129e2518b2dc1545edc  docs/planning/GATES_PROTOCOL.md
+9530d8396753bec8055e54dc01b9d987d1382ad5b5b154794d634da8bd88cedd  src/manhattan_matching/gates/analyze2.py
+
+# With amendment 1 and the fleet note, before any test result
+97686efa39d535b246ce016c75abcacbfca441d55d5614d07e7b665f531dfd87  docs/planning/GATES_PROTOCOL.md
+# With the engine note, before any test result was read
+a8a3fca2b6d297b1412cdc55287d23411a5afd557cb5414749c3ffab72bec165  docs/planning/GATES_PROTOCOL.md
+aa55d27ab4f1b7d4d1525db4c63a9d58b37d76833aa0b8251ff437b357acaec3  experiments/tenx/memo.cpp
+# With results added
+823457bf40e822aef49a02de1be7d8f8164604410acd130cada40f1dc0175bec  docs/planning/GATES_PROTOCOL.md
+# With amendment 2, before the 7,000-car runs
+5c6e553848a96daea49ba5fff3ea7bcef1046a0afdeae175d893301c8368df35  docs/planning/GATES_PROTOCOL.md
+c9ae7ffedc3cfb2baad23ad82602eaeb0f709636528928cf878590b2a5817034  src/manhattan_matching/gates/matched.py
+# Results at 7,000 added, and amendment 3, before the fit or any run at another size
+0306df651ce0e64106c10287c80e05acff3235620fe0051483b618a61eb9a201  docs/planning/GATES_PROTOCOL.md
+9530d8396753bec8055e54dc01b9d987d1382ad5b5b154794d634da8bd88cedd  src/manhattan_matching/gates/analyze2.py
+4f05ea2702091489888ecc1d6a9526e7880e421722fda0ca30ad160d676d7638  src/manhattan_matching/gates/matched.py
+# Time corrected from 00:45 to 00:35
+bdc318a8845ee42de5035fa4e83d9d7f791451ca79694a1cc2ff6b092112bdb9  docs/planning/GATES_PROTOCOL.md
+# With the 5,000-car results
+8ddfd22710f634761f6c0cd05d76af80b882403b1dca2bca47ea5adf1b8f5219  docs/planning/GATES_PROTOCOL.md

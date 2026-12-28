@@ -1,0 +1,20 @@
+{
+  "completed_batches": 640,
+  "completed_runs": 4960,
+  "completion_scope": "Simulation stage; final report and replay verification are separate",
+  "elapsed_seconds": 8521.603431224823,
+  "error": null,
+  "expected_runs": 4960,
+  "failed_runs": 0,
+  "maximum_runs": 6400,
+  "output_bytes": 2862586933,
+  "phase": "complete",
+  "pid": 77535,
+  "plan_hash": "0e3afb0003401293c424ae3e1f600a6c4a65bd86d8823eb8ad740fa227703705",
+  "run_index_path": "run-index.json",
+  "selection_hash": "313bd14ee43200f370bebbbd4c2425e3ca4cf7ff5c65870a689a2c15efc66fdd",
+  "source_hash": "c8e0e821a011c419707de5b9cad6afad64c047259cd34919bb044a4a6bc680ec",
+  "started_epoch": 1792049579.278354,
+  "status": "complete",
+  "updated_utc": "2026-10-15T09:55:00.881775+00:00"
+}

@@ -1,0 +1,164 @@
+{
+ "5000": {
+  "stay": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 0.0,
+   "wait": 298.406209742371,
+   "early": 85.1838780969481,
+   "hours": 0.0,
+   "misplaced": 0.7516457899022915,
+   "zero": 0,
+   "saving_vs_stay": 0.0,
+   "replan_saving": 0.10549067990320775,
+   "replan_wins": 1,
+   "ties": 5
+  },
+  "once100": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 6.433101851851852,
+   "wait": 298.04468590899893,
+   "early": 85.21644953170282,
+   "hours": 7.989259259259259,
+   "misplaced": 0.7687515599640578,
+   "zero": 0,
+   "saving_vs_stay": 0.3615238333720754,
+   "replan_saving": -0.2560331534688676,
+   "replan_wins": 1,
+   "ties": 0
+  },
+  "simple": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 39.05296296296296,
+   "wait": 295.9046376844226,
+   "early": 85.32437366508623,
+   "hours": 265.3424074074074,
+   "misplaced": 0.6535068651228001,
+   "zero": 0,
+   "saving_vs_stay": 2.501572057948408,
+   "replan_saving": -2.3960813780452006,
+   "replan_wins": 2,
+   "ties": 0
+  },
+  "replan100": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 2.0425925925925927,
+   "wait": 298.3007190624678,
+   "early": 85.18638745686059,
+   "hours": 1.4175462962962964,
+   "misplaced": 0.7385769572458301,
+   "zero": 0,
+   "saving_vs_stay": 0.10549067990319827,
+   "replan_saving": 0.0,
+   "replan_wins": 0,
+   "ties": 6
+  }
+ },
+ "7000": {
+  "stay": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 0.0,
+   "wait": 242.1090433397443,
+   "early": 95.70820660440465,
+   "hours": 0.0,
+   "misplaced": 0.7168155565609717,
+   "zero": 0,
+   "saving_vs_stay": 0.0,
+   "replan_saving": 11.140261017230648,
+   "replan_wins": 6,
+   "ties": 0
+  },
+  "once100": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 37.664537037037036,
+   "wait": 240.05217356209877,
+   "early": 95.81839765852285,
+   "hours": 64.75222222222222,
+   "misplaced": 0.6971372267020977,
+   "zero": 0,
+   "saving_vs_stay": 2.0568697776455167,
+   "replan_saving": 9.083391239585131,
+   "replan_wins": 6,
+   "ties": 0
+  },
+  "simple": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 293.3786111111111,
+   "wait": 225.31262761377354,
+   "early": 96.3359253598906,
+   "hours": 779.88125,
+   "misplaced": 0.4399308274431238,
+   "zero": 0,
+   "saving_vs_stay": 16.796415725970746,
+   "replan_saving": -5.656154708740114,
+   "replan_wins": 1,
+   "ties": 0
+  },
+  "replan100": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 194.2277777777778,
+   "wait": 230.96878232251365,
+   "early": 96.1152809703052,
+   "hours": 269.0585185185185,
+   "misplaced": 0.4985127635457258,
+   "zero": 0,
+   "saving_vs_stay": 11.140261017230642,
+   "replan_saving": 0.0,
+   "replan_wins": 0,
+   "ties": 6
+  }
+ },
+ "10000": {
+  "stay": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 0.0,
+   "wait": 165.09744939788644,
+   "early": 99.70933279838343,
+   "hours": 0.0,
+   "misplaced": 0.6012212153021222,
+   "zero": 0,
+   "saving_vs_stay": 0.0,
+   "replan_saving": 30.74044952696561,
+   "replan_wins": 6,
+   "ties": 0
+  },
+  "once100": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 316.3295833333333,
+   "wait": 147.76487005401773,
+   "early": 99.90543136631881,
+   "hours": 325.39050925925926,
+   "misplaced": 0.4826348429970741,
+   "zero": 0,
+   "saving_vs_stay": 17.3325793438687,
+   "replan_saving": 13.407870183096925,
+   "replan_wins": 6,
+   "ties": 0
+  },
+  "simple": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 650.1237037037037,
+   "wait": 129.7961864163462,
+   "early": 99.96955785701189,
+   "hours": 1185.5991666666666,
+   "misplaced": 0.15584321883678257,
+   "zero": 0,
+   "saving_vs_stay": 35.30126298154025,
+   "replan_saving": -4.560813454574618,
+   "replan_wins": 0,
+   "ties": 0
+  },
+  "replan100": {
+   "mean_requests": 66359.5,
+   "saved_rider_hours": 564.854212962963,
+   "wait": 134.35699987092082,
+   "early": 99.92458038811684,
+   "hours": 847.3367129629629,
+   "misplaced": 0.14124393486144565,
+   "zero": 0,
+   "saving_vs_stay": 30.74044952696562,
+   "replan_saving": 0.0,
+   "replan_wins": 0,
+   "ties": 6
+  }
+ }
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The city in 3D</title>
+<meta name="claude:search" content="An interactive 3D map that replays a simulated Manhattan ride-hailing evening. Play or scrub time, tap a rider who got no car to see the matching graph that explains it, compare dispatch rules across a draggable divider, and drop ten extra drivers on a zone. Pale city model with moving cars, plus charts from twelve evenings.">
+<link rel="stylesheet" href="src/city/base.css">
+<link rel="stylesheet" href="src/city/shell.css">
+<link rel="stylesheet" href="src/city/evidence.css">
+<link rel="stylesheet" href="src/city/scenes.css">
+<link rel="stylesheet" href="src/city/skin.css">
+</head>
+<body>
+<canvas id="map" tabindex="0" aria-label="Map of the simulated evening in Manhattan"></canvas>
+<svg id="overlay" aria-hidden="true"></svg>
+<div id="ui"></div>
+<a class="home" href="index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><circle class="a" cx="11" cy="11" r="11"/><circle class="b" cx="23" cy="11" r="11"/></svg>One city, two apps</a>
+<script src="src/city/store.js"></script>
+<script src="src/world.js"></script>
+<script src="src/city/map.js"></script>
+<script src="src/city/rider.js"></script>
+<script src="src/city/drivers.js"></script>
+<script src="data/moves.js"></script>
+<script src="src/city/evidence.js"></script>
+<script src="src/city/shell.js"></script>
+<script src="src/city/main.js"></script>
+</body>
+</html>

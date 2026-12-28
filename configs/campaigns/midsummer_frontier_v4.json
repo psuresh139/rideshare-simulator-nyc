@@ -1,0 +1,622 @@
+{
+  "authorization": "User explicitly authorized the proposed overnight experiment and answering its core question.",
+  "campaign_id": "midsummer-frontier-v4",
+  "configs": {
+    "frontier": {
+      "hash": "7ddd6ab36fe5bcaa02d3764775d0bec062347d0947c3b5cb3029b2a5c1c88773",
+      "path": "configs/scenarios/midsummer_frontier_v4.toml"
+    },
+    "pickup_stress": {
+      "hash": "033e94c23bca53b216e12c7cd30d418907c09b747b05890257bd907f99832237",
+      "path": "configs/scenarios/midsummer_pickup_stress_v4.toml"
+    }
+  },
+  "confirmation": {
+    "cvs": [
+      0.25,
+      0.5
+    ],
+    "max_runs": 2880,
+    "methods": "up to4 frozen policies",
+    "seeds": 60,
+    "timings": [
+      "fixed5",
+      "adaptive0",
+      "immediate"
+    ]
+  },
+  "confirmation_seeds": [
+    14001,
+    14002,
+    14003,
+    14004,
+    14005,
+    14006,
+    14007,
+    14008,
+    14009,
+    14010,
+    14011,
+    14012,
+    14013,
+    14014,
+    14015,
+    14016,
+    14017,
+    14018,
+    14019,
+    14020,
+    14021,
+    14022,
+    14023,
+    14024,
+    14025,
+    14026,
+    14027,
+    14028,
+    14029,
+    14030,
+    14031,
+    14032,
+    14033,
+    14034,
+    14035,
+    14036,
+    14037,
+    14038,
+    14039,
+    14040,
+    14041,
+    14042,
+    14043,
+    14044,
+    14045,
+    14046,
+    14047,
+    14048,
+    14049,
+    14050,
+    14051,
+    14052,
+    14053,
+    14054,
+    14055,
+    14056,
+    14057,
+    14058,
+    14059,
+    14060
+  ],
+  "dependence_contract": {
+    "bin_seconds": 900,
+    "groups": [
+      [
+        "P1",
+        "N1"
+      ],
+      [
+        "P2",
+        "N2"
+      ],
+      [
+        "P3",
+        "N3"
+      ],
+      [
+        "O1"
+      ],
+      [
+        "O2"
+      ]
+    ],
+    "marginal": "Same rounded mean-preserving lognormal law for each fixed request/driver-zone/decision-time query; endogenous assigned/served averages need not match.",
+    "persistence": 0.8,
+    "shared_normal_variance_fraction": 0.5,
+    "visibility": "Marginal mean/CV and law public; realized latent states private. No posterior congestion estimator is added."
+  },
+  "development": {
+    "cv": 0.25,
+    "max_runs": 640,
+    "methods": 16,
+    "seeds": 20,
+    "timing": "adaptive0"
+  },
+  "development_seeds": [
+    13001,
+    13002,
+    13003,
+    13004,
+    13005,
+    13006,
+    13007,
+    13008,
+    13009,
+    13010,
+    13011,
+    13012,
+    13013,
+    13014,
+    13015,
+    13016,
+    13017,
+    13018,
+    13019,
+    13020
+  ],
+  "environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "idle_sleep": "caffeinate -i while campaign and final analysis execute"
+  },
+  "expected_runs_after_selection": "640 +1440*K unique selected policies",
+  "fleets": [
+    30,
+    40
+  ],
+  "grid": [
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.0,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.1,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.2,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.0,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.4,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.05,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.0,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.05,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.1,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.05,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.2,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.05,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.4,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.1,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.0,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.1,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.1,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.1,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.2,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.1,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.4,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.2,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.0,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.2,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.1,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.2,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.2,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    },
+    {
+      "adaptive_index": 0,
+      "anticipation_weight": 0.2,
+      "continuation_mode": "duration",
+      "fixed_seconds": 5,
+      "long_trip_protection": 0.4,
+      "protection_threshold_seconds": 900,
+      "risk_penalty": 0,
+      "scoring": "forecast",
+      "timing": "adaptive",
+      "urgency_weight": 0.0
+    }
+  ],
+  "historical_april": "reserved",
+  "learned_value": "No training in this experiment; settle objective and coverage tradeoff first.",
+  "limits": {
+    "max_candidate_edges": 250000,
+    "max_events": 150000,
+    "max_memory_bytes": 768000000,
+    "max_output_bytes": 150000000,
+    "max_requests": 20000,
+    "max_runs": 16,
+    "wall_seconds": 240
+  },
+  "maximum_runs": 6400,
+  "minimum_free_bytes": 4000000000,
+  "orchestration_sha256": "206682ec3211ad0354340742e2000ea54e63d86bd053f065c5cdf5e1ff0e5e75",
+  "outcome_contract": {
+    "duration_bands_seconds": [
+      300,
+      900
+    ],
+    "long": "declared expected passenger duration >900 seconds",
+    "patience": 600,
+    "replication_unit": "independent episode"
+  },
+  "output_limit_bytes": 5000000000,
+  "preflights": [
+    {
+      "name": "frontier",
+      "peak_rss": 122109952,
+      "runs": 16,
+      "source_hash": "c8e0e821a011c419707de5b9cad6afad64c047259cd34919bb044a4a6bc680ec",
+      "wall_seconds": 28.23637383291498
+    },
+    {
+      "name": "independent",
+      "peak_rss": 122109952,
+      "runs": 2,
+      "source_hash": "c8e0e821a011c419707de5b9cad6afad64c047259cd34919bb044a4a6bc680ec",
+      "wall_seconds": 4.323389417026192
+    },
+    {
+      "name": "neighborhood",
+      "peak_rss": 122109952,
+      "runs": 2,
+      "source_hash": "c8e0e821a011c419707de5b9cad6afad64c047259cd34919bb044a4a6bc680ec",
+      "wall_seconds": 4.204579541925341
+    },
+    {
+      "name": "district",
+      "peak_rss": 122109952,
+      "runs": 2,
+      "source_hash": "c8e0e821a011c419707de5b9cad6afad64c047259cd34919bb044a4a6bc680ec",
+      "wall_seconds": 4.161988791776821
+    }
+  ],
+  "primary_tests": {
+    "alpha": 0.05,
+    "coverage": {
+      "cells": "confirmation/adaptive/CV.25, one per fleet",
+      "components": [
+        "total completion gain >0",
+        "capped wait difference <0",
+        "long-trip completion difference >-.02",
+        "throughput-policy completion gain >0",
+        "protected completion gain retains >=75% of throughput-policy gain via paired linear contrast"
+      ],
+      "family_size": 2,
+      "slot": "coverage_2pp"
+    },
+    "interaction": {
+      "alternative": "(adaptive-fixed wait effect)shared - (adaptive-fixed wait effect)independent <0",
+      "attribution": "Claim shared delay creates a timing advantage only if BOTH matching Holm-adjusted timing and interaction tests pass",
+      "cells": "2 fleets x2 shared laws vs independent",
+      "family_size": 4
+    },
+    "method": "One-sided intersection-union tests; maximum component p-value, Holm adjustment separately within each prespecified family. Descriptive intervals are two-sided95%.",
+    "secondary": "Other points, regimes, cohorts, timings and two-sided95% intervals are exploratory; report all, including failed coverage targets.",
+    "timing": {
+      "cells": "stress/adaptive vs fixed, 2 fleets x3 dependence laws",
+      "components": [
+        "wait improvement",
+        "completion noninferior within .002",
+        "long-trip completion noninferior within .02"
+      ],
+      "family_size": 6,
+      "slot": "coverage_2pp"
+    }
+  },
+  "protection": {
+    "formula": "utility += coefficient * age/patience for predicted occupied duration >900s",
+    "meaning": "Soft public age bonus; achieved coverage is measured, not guaranteed"
+  },
+  "question": "Can we retain at least 75% of the throughput gain while protecting long-trip service, and does shared pickup delay make adaptive timing useful?",
+  "reserved_original_heldout": [
+    9001,
+    9040
+  ],
+  "retention": "All raw physical/decision ledgers lossless gzip with hashes; compact per-batch checkpoints; complete archive. No prior artifact deletion.",
+  "schema": "frontier-correlated-pickup-campaign-v4",
+  "selection": {
+    "coverage_targets": [
+      0.02,
+      0.05
+    ],
+    "duplicate_slots": "Run unique methods only. Keep all slot labels; do not expand the grid until a preferred outcome appears.",
+    "freeze": "Development only; confirmation and stress cannot reselect policies",
+    "rule": "Common cross-fleet points: maximize mean total completion, then minimize capped wait, then lower coefficients; constrained slots require development mean long-trip loss <= target in BOTH fleets.",
+    "slots": [
+      "baseline",
+      "throughput",
+      "coverage_2pp",
+      "coverage_5pp"
+    ]
+  },
+  "source_hash": "c8e0e821a011c419707de5b9cad6afad64c047259cd34919bb044a4a6bc680ec",
+  "stress": {
+    "cv": 0.5,
+    "laws": [
+      {
+        "bin_seconds": 900,
+        "groups": [
+          [
+            "P1",
+            "N1"
+          ],
+          [
+            "P2",
+            "N2"
+          ],
+          [
+            "P3",
+            "N3"
+          ],
+          [
+            "O1"
+          ],
+          [
+            "O2"
+          ]
+        ],
+        "mode": "independent",
+        "persistence": 0.8,
+        "schema_version": "pickup-dependence-v1",
+        "shared_variance_fraction": 0.0
+      },
+      {
+        "bin_seconds": 900,
+        "groups": [
+          [
+            "P1",
+            "N1"
+          ],
+          [
+            "P2",
+            "N2"
+          ],
+          [
+            "P3",
+            "N3"
+          ],
+          [
+            "O1"
+          ],
+          [
+            "O2"
+          ]
+        ],
+        "mode": "neighborhood",
+        "persistence": 0.8,
+        "schema_version": "pickup-dependence-v1",
+        "shared_variance_fraction": 0.5
+      },
+      {
+        "bin_seconds": 900,
+        "groups": [
+          [
+            "P1",
+            "N1"
+          ],
+          [
+            "P2",
+            "N2"
+          ],
+          [
+            "P3",
+            "N3"
+          ],
+          [
+            "O1"
+          ],
+          [
+            "O2"
+          ]
+        ],
+        "mode": "district",
+        "persistence": 0.8,
+        "schema_version": "pickup-dependence-v1",
+        "shared_variance_fraction": 0.5
+      }
+    ],
+    "max_runs": 2880,
+    "methods": "same frozen policies",
+    "seeds": 60,
+    "timings": [
+      "fixed5",
+      "adaptive0"
+    ]
+  },
+  "stress_seeds": [
+    16001,
+    16002,
+    16003,
+    16004,
+    16005,
+    16006,
+    16007,
+    16008,
+    16009,
+    16010,
+    16011,
+    16012,
+    16013,
+    16014,
+    16015,
+    16016,
+    16017,
+    16018,
+    16019,
+    16020,
+    16021,
+    16022,
+    16023,
+    16024,
+    16025,
+    16026,
+    16027,
+    16028,
+    16029,
+    16030,
+    16031,
+    16032,
+    16033,
+    16034,
+    16035,
+    16036,
+    16037,
+    16038,
+    16039,
+    16040,
+    16041,
+    16042,
+    16043,
+    16044,
+    16045,
+    16046,
+    16047,
+    16048,
+    16049,
+    16050,
+    16051,
+    16052,
+    16053,
+    16054,
+    16055,
+    16056,
+    16057,
+    16058,
+    16059,
+    16060
+  ],
+  "total_wall_limit_seconds": 21600,
+  "workers": 2
+}

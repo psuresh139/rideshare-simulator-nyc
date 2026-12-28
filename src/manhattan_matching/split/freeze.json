@@ -1,0 +1,12 @@
+{
+ "window":"2026-12-27 09:03–14:03 UTC; campaigns stop 13:15; handoff 13:50",
+ "days":"Tue Wed Thu 2024 Jan 09-Feb 01 development; Feb 06-29 confirmation (descriptive exposure); weekend atlas Jan-Feb",
+ "seed":271224, "replicates":[271225,271226], "bootstrap":10000,
+ "prediction":"drive ratio sum(s/sqrt(s*(1-m)+m)); 50/50 1.41,1.15 and 75/25 1.37,1.12 for m=0,.5; about two thirds recovered; 30s x 15330/h ties up 128 cars. Dynamic wait penalty expected larger than snapshot pickup penalty.",
+ "batch":10,"cap":480,"patience":600,"access":[30,0,60],"speed":[1,0.75,1.25],
+ "return_minutes":[60,0,30],"return_share":0.5,"return_zone":"origin",
+ "score":[17,19],"warm":1,"tail":0.5,"fleet":"initial idle, development grid 500,1000,2000,3000,4000,6000,8000,10000,12000,16000; refine crossing by 500; retain split served median 180-300 inclusive; flag if fewer than three",
+ "points":"length weighted, alternate clustered","driver_share":"development starts, alternative 0.5","inbound":"recorded dropoff, fixed app",
+ "atlas":{"idle":[500,1000,2000],"seconds":[60,10],"draws":200,"recent_minutes":30},
+ "tests":"SPLIT_PROTOCOL v1 T1–T15; median absolute percentage error of OD medians, T4 OD-hour; paired day percentile intervals; wait 15 s and completions 0.5 pp; no conclusion on calibrated sign reversal"
+}

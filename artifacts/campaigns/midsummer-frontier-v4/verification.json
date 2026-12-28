@@ -1,0 +1,18 @@
+{
+  "all_declared_seed_roles_verified": true,
+  "all_request_pairings_verified": true,
+  "artifact_hash_checks": 49120,
+  "comparison_bundles": 640,
+  "expected_runs": 4960,
+  "invariant_checks": 38499026,
+  "replayed_assignments": 5682839,
+  "run_index_sha256": "0c71012cd2674ef0d9f4ad5372c646ee4417af06e28a5e12420124838766ebb1",
+  "run_manifests": 4960,
+  "score_checks": 5682839,
+  "source_archive_verified": true,
+  "source_hash": "c8e0e821a011c419707de5b9cad6afad64c047259cd34919bb044a4a6bc680ec",
+  "status": "complete",
+  "terminal_request_evaluations": 6509580,
+  "verification_wall_seconds": 217.80180600006133,
+  "verified_utc": "2026-10-15T09:58:39Z"
+}
