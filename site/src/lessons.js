@@ -13,7 +13,6 @@
   const wide = el => el.clientWidth || 600;
   const T = (x, y, s, a = 'start', c = '') => `<text x="${x}" y="${y}" text-anchor="${a}" class="${c}">${s}</text>`;
   const svg = (el, h, inner, label) => { const w = wide(el); el.innerHTML = `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${label}">${inner}</svg>`; };
-  const redraw = [];
 
   // ---------- why people went without ----------
   const rider = (x, y, got, c = 'ink') => `<circle cx="${x}" cy="${y}" r="9" fill="${got ? `var(--${c})` : 'none'}" stroke="var(--${c})" stroke-width="3.5"/>`;
@@ -26,52 +25,13 @@
   ];
   $('reasons').innerHTML = C.reasons.map(([k, h, w], i) => `<div><svg viewBox="0 0 180 100" aria-hidden="true">${art[i]}</svg><b>${n(k)}</b><strong>${h}</strong><p>${w}</p></div>`).join('');
 
-  // ---------- six riders, six cars: matching worked out live ----------
-  const RA = [0, 0, 0, 1, 1, 1], CA = [1, 0, 0, 0, 0, 1];
-  const L = [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1], [1, 2], [1, 3], [2, 0], [2, 1], [2, 2], [2, 3], [3, 2], [3, 3], [3, 4], [3, 5], [4, 3], [4, 4], [4, 5], [5, 4], [5, 5]];
-  const CUT = L.filter(([r, c]) => RA[r] !== CA[c]).length;
-  function match(links) {
-    const own = Array(6).fill(-1), go = (r, seen) => links.some(([a, c]) => a === r && !seen.has(c) && (seen.add(c), own[c] < 0 || go(own[c], seen)) && (own[c] = r, true));
-    for (let r = 0; r < 6; r++) go(r, new Set());
-    return own;
-  }
-  const tally = [];
-  function toy(mode) {
-    press('t-' + mode, 't-all', 't-random', 't-app');
-    let keep = L;
-    if (mode === 'app') keep = L.filter(([r, c]) => RA[r] === CA[c]);
-    if (mode === 'random') { const mix = L.map(l => [Math.random(), l]).sort((a, b) => a[0] - b[0]).map(x => x[1]); keep = mix.slice(CUT); }
-    const own = match(keep), got = own.filter(r => r >= 0).length, s = $('toy'), w = s.clientWidth, h = s.clientHeight, x0 = w * .24, x1 = w * .76, y = i => 42 + (h - 60) * (i + .5) / 6;
-    if (mode === 'random') tally.push(got);
-    s.innerHTML = T(x0, 18, 'Riders', 'middle', 'h') + T(x1, 18, 'Cars', 'middle', 'h') + L.filter(l => !keep.includes(l)).map(([r, c]) => ln(x0, y(r), x1, y(c), 'ln x')).join('') + keep.map(([r, c]) => ln(x0, y(r), x1, y(c), 'ln ' + (own[c] === r ? 'm' : ''))).join('')
-      + RA.map((a, r) => `<circle cx="${x0}" cy="${y(r)}" r="12" fill="${own.includes(r) ? `var(--${a ? 'red' : 'blue'})` : 'var(--paper)'}" stroke="var(--${a ? 'red' : 'blue'})" stroke-width="4.5"/>`).join('') + CA.map((a, c) => `<rect x="${x1 - 12}" y="${y(c) - 12}" width="24" height="24" rx="4" fill="var(--${a ? 'red' : 'blue'})"/>`).join('');
-    $('t-title').textContent = got === 6 ? 'All six riders get a car' : `${['No', 'One', 'Two', 'Three', 'Four', 'Five'][got]} of six riders get a car`;
-    $('t-sub').textContent = mode === 'all' ? `One pool, ${L.length} possible pairings.` : mode === 'app' ? `Two apps remove ${CUT} of the ${L.length} pairings.` : `${CUT} of the ${L.length} pairings removed at random.`;
-    const k = tally.length;
-    $('t-tally').textContent = k ? `Your ${k === 1 ? 'random cut' : k + ' random cuts'}: ${k === 1 ? '' : 'on average '}${n(tally.reduce((a, b) => a + b) / k, k === 1 ? 0 : 1)} matched. By app: 4, every time.` : 'By app: 4 matched, every time.';
-  }
-  for (const m of ['all', 'random', 'app']) $('t-' + m).onclick = () => toy(m);
-  redraw.push(() => toy($('t-app').getAttribute('aria-pressed') === 'true' ? 'app' : 'all'));
-
   // ---------- the same test on real evenings ----------
   LAB.versus = ev => {
     $('versus').innerHTML = ['4000', '6000'].map(f => {
-      const q = ev.fragmentation[f], r = q.random_loss.mean, a = q.app_loss.mean, w = v => v / 36 * 100;
-      return `<div><span>${n(+f)} cars at the start</span><p><i class="rnd" style="width:${w(r)}%"></i><b>${n(r)}</b> cut at random</p><p><i class="app" style="width:${w(a)}%"></i><b>${n(a)}</b> cut by app</p></div>`;
+      const q = ev.fragmentation[f], r = q.random_loss.mean, a = q.app_loss.mean, w = v => `calc((100% - 165px)*${(v / 36).toFixed(3)})`;
+      return `<div><span>${n(+f)} cars at the start</span><p><i class="rnd" style="width:${w(r)}"></i><b>${n(r)}</b> cut at random</p><p><i class="app" style="width:${w(a)}"></i><b>${n(a)}</b> cut by app</p></div>`;
     }).join('');
   };
-
-  // ---------- own trips against the city's gain ----------
-  function gap() {
-    const T10 = SIZES.map(f => A[f].ten), mid = A[F].ten;
-    $('o-own').textContent = n(mid.own); $('o-net').textContent = n(mid.net); $('o-cars').textContent = n(F);
-    const max = Math.max(...T10.map(q => q.own)) * 1.02, row = (q, f) => {
-      const o = q.own / max * 100, g = q.net / max * 100;
-      const slim = g < 25, more = `${n(q.net)} more ${Math.round(q.net) === 1 ? 'ride' : 'rides'} in the city`;   // a thin bar has no room for its label
-      return `<div><span>${f} cars at the start${slim ? `: ${more}` : ''}</span><div class="bar2"><i class="new${slim ? ' slim' : ''}" style="width:${g}%">${slim ? '' : `<b>${n(q.net)}</b> <em>more rides in the city</em>`}</i><i class="was" style="width:${o - g}%"><b>${n(Math.round(q.own) - Math.round(q.net))}</b> <em>taken from other cars</em></i></div></div>`;
-    };
-    $('gap').innerHTML = T10.map(q => row(q, n(q.fleet))).join('') + `<p>Of every 10 trips a new driver makes, about ${n(mid.ratio * 10, 1)} are extra for the city with ${n(F)} cars out. With ${n(LO)} it is ${n(A[LO].ten.ratio * 10, 1)}, and with ${n(HI)} it is ${n(A[HI].ten.ratio * 10, 1)}. The more cars there already are, the more a new driver takes from the others.</p>`;
-  }
 
   // ---------- how much the headline depends on what we assumed ----------
   const U = M.sure, SHIFT = { patience: { 300: 'Riders give up after 5 minutes, not 10', 900: 'Riders give up after 15 minutes, not 10' }, reach: { 360: 'No pickup longer than 6 minutes, not 8', 600: 'Pickups of up to 10 minutes, not 8' }, step: { 5: 'Match every 5 seconds, not 10', 30: 'Match every 30 seconds, not 10' } };
@@ -94,7 +54,7 @@
     const max = Math.max(...[...Object.values(U.fleets), ...U.starts, ...U.limits].map(v => v.interval[1])) * 1.02, c = v => Math.max(0, v / max * 100) + '%';
     $('s-shift').innerHTML = rows.map(([t, v]) => `<div><span>${t}</span><div class="run"><i style="left:${c(v.interval[0])};width:${c(v.interval[1] - v.interval[0])}"></i><u style="left:${c(v.rides)}"></u></div><b>${n(v.rides)}</b></div>`).join('');
     const quick = U.limits.find(v => v.fleet === sf && v.patience === 300);
-    $('s-shift-lead').textContent = `Rides lost to the split each evening, with the 95% interval over 94 evenings. ${quick ? `Patience matters most: if riders give up after 5 minutes, the loss goes from ${n(at.rides)} to ${n(quick.rides)}.` : ''}`;
+    $('s-shift-lead').textContent = `Patience matters most. If riders give up after 5 minutes, the loss goes from ${n(at.rides)} to ${n(quick.rides)} rides.`;
   }
   sizes('s-size', f => { sf = f; shift(); });
 
@@ -124,28 +84,31 @@
     const S = [['ride_minute', 'Rider in the car', 'ink'], ['with_pickup', 'Plus the drive to the rider', 'blue'], ['with_return', 'Plus coming home empty, as often as it happens', 'red']], lab = ['Under 10', '10–20', '20–30', '30–40', '40–50', '50+'];
     svg(el, h, [.6, .8, 1].map(v => `<path class="grid" d="M42 ${Y(v)}H${w}"/>${T(36, Y(v) + 5, '$' + v.toFixed(2), 'end', 'ax')}`).join('') + lab.map((t, i) => T(X(i), 342, w < 460 ? t.replace('Under ', '<') : t, i ? i === 5 ? 'end' : 'middle' : 'start', 'ax')).join('') + T(X(0), 364, 'Minutes with the rider', 'start', 'ax')
       + S.map(([k, , c]) => `<path d="${b.map((r, i) => (i ? 'L' : 'M') + X(i) + ' ' + Y(r[k])).join('')}" fill="none" stroke="var(--${c})" stroke-width="4" stroke-linejoin="round"/>` + b.map((r, i) => `<circle cx="${X(i)}" cy="${Y(r[k])}" r="5" fill="var(--${c})"><title>${lab[i]} minutes: $${r[k].toFixed(2)} a minute</title></circle>`).join('')).join('')
-      + T(X(1) + 8, Y(b[1].ride_minute) - 14, S[0][1], 'start', 'nm') + T(w, Y(.745), S[1][1], 'end', 'nm blue') + T(X(0), Y(.585), w < 460 ? 'Plus empty trips home' : S[2][1], 'start', 'nm red'), 'Three lines of driver pay per minute by trip length');
+      + T(X(1) + 8, Y(b[1].ride_minute) - 14, S[0][1], 'start', 'nm') + T(X(0), Y(.83), S[1][1], 'start', 'nm blue') + T(X(0), Y(.585), w < 460 ? 'Plus empty trips home' : S[2][1], 'start', 'nm red'), 'Three lines of driver pay per minute by trip length');
   }
 
   // ---------- trips across the edge ----------
   const main = G.gates.filter(g => g.out > 300), total = k => G.gates.reduce((a, g) => a + g[k], 0);
-  $('e-title').textContent = `Each evening ${n(Math.round(total('out') / 100) * 100)} riders leave Manhattan by car. ${n(Math.round(total('back') / 100) * 100)} come in.`;
   $('p-fine').textContent = `${n(G.bins.reduce((a, b) => a + b.trips, 0))} recorded trips from Manhattan, 17:00 to 19:00 on ${G.evenings} evenings, September 2023 to October 2024. Pay before tips. Empty trips home are counted at each gate’s own rate and assumed to take as long as the trip out. Time spent queueing at airports is not on record, so airport pay is a best case.`;
-  $('gates').innerHTML = main.slice().sort((a, b) => b.out - a.out).map(g => `<div><strong>${g.name}</strong><p><b>${n(Math.min(999, g.chance * 100))}</b> riders come in for every 100 who leave</p><div><i style="width:100%"></i><i class="in" style="width:${Math.min(1.1, g.chance) / 1.1 * 100}%"></i></div></div>`).join('');
+  function gate(name) {                                // one place at a time, picked on the map
+    const g = main.find(x => x.name === name), home = G.manhattan.per_minute; LAB.gate = name;
+    $('gate').innerHTML = `<h3>${name}</h3><div><b>${n(Math.round(g.chance * 100))}</b><span>riders come in for every 100 who leave</span></div><div><b>$${g.round_trip.toFixed(2)}</b><span>a minute, there and back. Staying in Manhattan pays $${home.toFixed(2)}</span></div>`;
+    for (const b of $('edge-names').children) b.setAttribute('aria-pressed', b.dataset.g === name);
+  }
   const ends = [...main, { name: 'Stay in Manhattan', round_trip: G.manhattan.per_minute, here: 1 }].sort((a, b) => b.round_trip - a.round_trip);
-  $('ends').innerHTML = ends.map(g => `<div class="${g.here ? 'here' : ''}"><span>${g.name}</span><div><i style="width:${g.round_trip * 100}%"></i><b>$${g.round_trip.toFixed(2)}</b></div></div>`).join('');
+  $('ends').innerHTML = ends.map(g => `<div class="${g.here ? 'here' : ''}"><span>${g.name}</span><div><i style="width:calc((100% - 66px)*${g.round_trip.toFixed(3)})"></i><b>$${g.round_trip.toFixed(2)}</b></div></div>`).join('');
 
   LAB.edge = W => {
     // Gates sit round the island roughly where they are. Dots leave and arrive at the recorded rate, sped up.
     const at = { 'Newark': [-.03, .16, 125], 'Out of town': [.3, -.06, 246], 'Bronx': [1.02, .8, 42], 'LaGuardia': [.8, 1.1, 74], 'Queens': [.55, 1.14, 229], 'JFK': [.33, 1.14, 137], 'Brooklyn': [.06, 1.1, 209] };
     const up = { 'Newark': [-.02, .88, 125], 'Out of town': [-.02, .52, 246], 'Bronx': [.96, .08, 42], 'LaGuardia': [1, .27, 74], 'Queens': [1, .5, 229], 'JFK': [1, .68, 137], 'Brooklyn': [1, .985, 209] };
-    const I = new LAB.Island($('edge-map'), { street: .5, inset: .16, onfit: place }); let seen = false, last = 0, t = 0;
+    const I = new LAB.Island($('edge-map'), { street: .5, inset: .16, stand: LAB.tall() ? 0 : .9, onfit: place }); let seen = false, last = 0, t = 0;
     const still = matchMedia('(prefers-reduced-motion:reduce)').matches, dots = main.flatMap(g => [['out', 0], ['back', 1]].flatMap(([k, inn]) => Array.from({ length: Math.round(g[k] / 10) }, (_, i) => ({ g: g.name, inn, s: (i + .5 * inn + Math.random() * .8) / Math.round(g[k] / 10), o: Math.random() - .5 }))));
     function ends(I, name) {
       const [x, y, z] = (I.up ? up : at)[name], c = W.zones[z]?.center, a = c ? I.at(...c) : [I.w / 2, I.h / 2];
       return [a, [Math.max(34, Math.min(I.w - 34, x * I.w)), Math.max(26, Math.min(I.h - 26, y * I.h))]];
     }
-    function place(I) { $('edge-names').innerHTML = main.map(g => { const [, b] = ends(I, g.name), l = b[0] < I.w * .12, r = b[0] > I.w * .88; return `<span class="${l ? 'l' : r ? 'r' : ''}" style="left:${b[0]}px;top:${b[1]}px"><b>${g.name}</b>${n(g.out)} out, ${n(g.back)} in</span>`; }).join(''); }
+    function place(I) { $('edge-names').innerHTML = main.map(g => { const [, b] = ends(I, g.name), l = b[0] < I.w * .12, r = b[0] > I.w * .88; return `<button data-g="${g.name}" class="${l ? 'l' : r ? 'r' : ''}" style="left:${b[0]}px;top:${b[1]}px">${g.name}</button>`; }).join(''); gate(LAB.gate || 'LaGuardia'); }
     I.draw = () => {
       const g = I.start(), css = { out: LAB.Island.ink('ink'), inn: LAB.Island.ink('blue'), line: LAB.Island.ink('rule') };
       for (const m of main) {
@@ -153,15 +116,17 @@
         for (const [k, inn] of [['out', 0], ['back', 1]]) {
           const wd = m[k] / 2300 * (I.up ? 15 : 24), side = (inn ? 1 : -1) * (wd / 2 + 2), p = q => [a[0] + dx * q + u[0] * side, a[1] + dy * q + u[1] * side];
           if (wd < .5) continue;
-          g.globalAlpha = .13; g.strokeStyle = inn ? css.inn : css.out; g.lineWidth = wd; g.lineCap = 'butt'; g.beginPath(); g.moveTo(...p(0)); g.lineTo(...p(.86)); g.stroke(); g.globalAlpha = 1; g.fillStyle = inn ? css.inn : css.out; g.beginPath();
+          const lit = m.name === LAB.gate; g.globalAlpha = lit ? .2 : .07; g.strokeStyle = inn ? css.inn : css.out; g.lineWidth = wd; g.lineCap = 'butt'; g.beginPath(); g.moveTo(...p(0)); g.lineTo(...p(.86)); g.stroke(); g.globalAlpha = lit ? 1 : .35; g.fillStyle = inn ? css.inn : css.out; g.beginPath();
           for (const s of dots) if (s.g === m.name && s.inn === inn) { const f = (s.s + t) % 1, q = p((inn ? 1 - f : f) * .86), o = s.o * (wd - 3); g.moveTo(q[0] + u[0] * o + 1.9, q[1] + u[1] * o); g.arc(q[0] + u[0] * o, q[1] + u[1] * o, 1.9, 0, 7); }
           g.fill();
         }
       }
+      g.globalAlpha = 1;
     };
     const step = now => { if (!seen) return; t += last ? Math.min(.05, (now - last) / 1000) / 9 : 0; last = now; I.draw(); requestAnimationFrame(step); };
     new IntersectionObserver(([e]) => { const was = seen; seen = e.isIntersecting && !still; last = 0; if (seen && !was) requestAnimationFrame(step); }).observe($('edge-map'));
-    I.draw(); place(I); return I;
+    $('edge-names').onclick = e => { if (e.target.dataset.g) { gate(e.target.dataset.g); if (still) I.draw(); } };
+    LAB.on.borders = () => I.fit(); place(I); return I;
   };
 
   // ---------- drivers who refuse long trips ----------
@@ -176,7 +141,6 @@
   for (const v of [0, 5]) $('r-' + v).onclick = () => { both = v / 10; press('r-' + v, 'r-0', 'r-5'); refuse(); };
   sizes('r-size', f => { size = f; refuse(); });
 
-  $('ledger').innerHTML = C.ledger.map(([h, l]) => `<div><h3>${h}</h3><ul>${l.map(([a, b]) => `<li><strong>${a}</strong>${b}</li>`).join('')}</ul></div>`).join('');
 
   // ---------- moving ten drivers ----------
   LAB.moving = W => {
@@ -196,11 +160,11 @@
     function show() {
       $('m-from').value = from; $('m-to').value = to; I.draw();
       const i = at[from], j = at[to], l = P.loss[i], g = P.gain[j], m = P.minutes[i][j], c = m * Math.max(0, P.cost), net = g - l - c, e = P.error;
-      const cell = (v, t, k = '') => `<div class="${k}"><b>${v}</b><span>${t}</span></div>`;
-      $('m-sum').innerHTML = from === to ? '<p>Pick two different areas.</p>' : cell(signed(g), `rides gained in and around ${name(to)}`) + cell(signed(-l), `rides lost by leaving ${name(from)}`) + cell(signed(-c), `rides lost while driving ${n(m)} minutes empty${P.cost > 0 ? '' : '. Too small to measure'}`) + cell(signed(net), Math.abs(net) < e ? 'net. Too close to zero to call' : 'net for the city, on average', 'net');
+      const cell = (v, t) => `<li><b>${v}</b> ${t}</li>`;
+      $('m-sum').innerHTML = from === to ? '<p>Pick two different areas.</p>' : `<p class="big"><b>${signed(net)}</b><span>${Math.abs(net) < e ? 'rides. Too close to zero to call' : 'rides for the city'}</span></p><ul>${cell(signed(g), 'where they go') + cell(signed(-l), 'where they left') + cell(signed(-c), `driving ${n(m)} min empty`)}</ul>`;
     }
     const note = f => { const a = A[f], g = a.g5.new, ci = `95% interval ${signed(g.interval[0], 1)} to ${signed(g.interval[1], 1)}`; $('m-fine').textContent = (g.interval[0] > 0 ? `With ${n(f)} cars out, the 100 best moves added ${n(g.mean, 1)} rides each on new evenings (${ci}). ${a.ends.downtown === 100 ? 'All of them end in Lower Manhattan.' : `${a.ends.north} start in Harlem or further north.`}` : `With ${n(f)} cars out, even the 100 best moves added almost nothing on new evenings (${signed(g.mean, 1)} rides, ${ci}). Almost every car is needed where it is, so each empty minute costs more. The sum above is also too hopeful here: real moves came out at about ${n(a.g4.slope * 100)}% of it.`) + ' On the map, ten cars are worth more in darker areas.'; };
-    note(F);
+    note(F); LAB.on.move = () => { I.fit(); show(); };
     sizes('m-size', f => { note(f); P = A[f].moves; weigh(); I.fit(); show(); });
     $('m-from').onchange = v => { from = v.target.value; show(); }; $('m-to').onchange = v => { to = v.target.value; show(); };
     $('moves').onclick = v => { const b = $('moves').getBoundingClientRect(), z = W.zoneAt(...I.back(v.clientX - b.left, v.clientY - b.top)); if (!z || !(z in at)) return; if (turn++ % 2) to = String(z); else from = String(z); show(); };
@@ -211,23 +175,18 @@
   const hh = A[F].ten.areas[116], fd = A[F].ten.areas[87];
   $('l-title').textContent = `Why one place adds ${n(hh.net)} rides and another ${n(fd.net)}`;
   $('l-text').innerHTML = `<p>Ten cars in Hamilton Heights make ${n(hh.own)} trips and add ${n(hh.net)} rides. In the northern Financial District they make only ${n(fd.own)} trips but add ${n(fd.net)}. The difference is how many of those riders another car would have picked up anyway.</p>
-    <p>Then there is the evening. Each bar shows where eight runs in ten land. Moving ten cars to other kerbs in the same area, with nobody added, already shifts the count by about ${n(A[F].ten.luck.shuffle_sd)} rides either way. So the same place can add 5 one evening and 23 the next.</p>
-    <p class="fine">Dots are averages over ${A[F].ten.evenings} evenings with ${n(F)} cars out.</p>`;
+    <p>Then there is luck. Moving ten cars to other kerbs in the same area shifts the count by about ${n(A[F].ten.luck.shuffle_sd)} rides either way. Dots are averages with ${n(F)} cars out. Bars show where eight runs in ten land.</p>`;
   const top = A[HI], mid = A[F], low = A[LO], pays = (a, v = .25) => { const t = a.taste.find(t => !t.both && t.picky === v).who; return [t.picky.pay, t.rest.pay]; };
-  $('m-title').textContent = 'Moving ten drivers can pay, unless cars are very scarce';
-  $('m-lead').textContent = `Nobody new is added here: one area loses ten drivers and another gains them. We picked the 100 best moves using ${M.known} evenings, then tried them on ${mid.g5.new.n} others. With ${n(F)} cars out they added ${n(mid.g5.new.mean, 1)} rides on average, after a ${n(mid.g5.drive)}-minute drive, and ${mid.ends.north} of the 100 start in Harlem or further north.`;
+  $('m-lead').textContent = `We picked the 100 best moves on ${M.known} evenings, then tried them on ${mid.g5.new.n} others. Rides gained per move of ten drivers:`;
+  $('m-each').innerHTML = `<table><tbody>${SIZES.map(f => { const q = A[f].g5.new; return `<tr><th>${n(f)} cars</th><td><b>${signed(q.mean, 1)}</b></td><td>${signed(q.interval[0], 1)} to ${signed(q.interval[1], 1)}</td></tr>`; }).join('')}</tbody></table>`;
 
   const [p7, q7] = pays(mid), [p10, q10] = pays(top), [p5, q5] = pays(low), miss = v => mid.taste.find(t => !t.both && t.picky === v).missed[2];
   $('r-title').textContent = 'Refusing long trips can pay, when cars are scarce';
-  $('r-text').textContent = `Say a quarter of drivers refuse. With ${n(F)} cars out, those drivers average $${n(p7)} over two hours and the others $${n(q7)}. With ${n(HI)} it flips to $${n(p10)} against $${n(q10)}. Riders lose either way: at ${n(F)}, about ${n(miss(.25))}% of those going 20 to 30 minutes get no car, and ${n(miss(.5))}% when half refuse. No public record shows a declined trip, so the shares are made up.`;
+  $('r-text').textContent = `If a quarter refuse with ${n(F)} cars out, they average $${n(p7)} over two hours and the others $${n(q7)}. With ${n(HI)} it flips to $${n(p10)} against $${n(q10)}. Riders lose either way: at ${n(F)}, about ${n(miss(.25))}% of those going 20 to 30 minutes get no car, and ${n(miss(.5))}% when half refuse. No public record shows a declined trip, so the shares are made up.`;
   const K = Object.keys(U.fleets).map(Number), R = K.map(k => U.fleets[k].rides), peak = K[R.indexOf(Math.max(...R))], left = k => n(100 - U.fit[k].served_share * 100, U.fit[k].served_share > .99 ? 1 : 0);
-  $('s-title').textContent = `The split hurts most at about ${n(peak)} cars`;
-  $('s-lead').textContent = `With very few cars out, every car is busy under either rule, so sharing them changes less. With many, a spare one is always close. In between, the split costs up to ${n(Math.max(...R))} rides an evening. We ran each size five times with fresh random draws on all 118 evenings.`;
-  $('s-fit-title').textContent = 'So how many cars were really out?';
-  $('s-fit').innerHTML = `<p>Nobody publishes it, and the clues disagree. People on record typically waited ${n(U.fit[LO].recorded_median)} seconds. The simulator matches that at ${n(U.fitted)} cars, but there it leaves ${left(U.fitted)}% of riders with nothing, and everyone on record got a trip.</p><p>At ${n(F)} cars ${left(F)}% go without and at ${n(HI)} it is ${left(HI)}%, but the wait is too short. The city’s own figure for how often drivers have a rider also points to about ${n(HI)}.</p><p>We cannot settle it from public records, so the main results are shown for more than one size.</p>`;
+  $('s-fit').innerHTML = `<p>The clues disagree. Recorded waits match ${n(U.fitted)} cars, but there ${left(U.fitted)}% of riders get nothing, and everyone on record got a trip. At ${n(HI)} almost nobody is left out, but the wait is too short.</p>`;
 
-  redraw.push(gap, tale, pay, sure, shift);
-  redraw.forEach(f => f()); refuse();
-  LAB.lessons = { redraw: () => { redraw.forEach(f => f()); luck(); }, luck, toy };
-  addEventListener('resize', () => { clearTimeout(gap.w); gap.w = setTimeout(LAB.lessons.redraw, 150); });
+  // Charts live in sheets, so each is drawn when its sheet opens and has a width.
+  Object.assign(LAB.on, { 'd-fleet': () => { shift(); sure(); }, 'd-add': () => { tale(); luck(); }, 'd-borders': () => { pay(); refuse(); } });
+  refuse();
 })();

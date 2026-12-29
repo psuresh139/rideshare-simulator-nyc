@@ -64,7 +64,7 @@ LAB.content = {
     [M.sure.verdict === 'held' ? 'Held' : 'Not held', 'The split costs rides whichever assumption we change', `The loss is above zero in all ${changed.length} versions with one assumption changed, from ${k(Math.min(...changed))} to ${k(Math.max(...changed))} rides an evening`, M.sure.verdict === 'held' ? 'yes' : 'no'],
   ],
   done: ['Traffic in and out of Manhattan, measured at each gate', 'What a new driver adds, settled on 94 new evenings', 'Fleets from 2,000 to 10,000 cars, and every main assumption changed in turn', 'Moving ten drivers between any two areas, and more than a thousand at once', 'New orders for free drivers every ten minutes, tested on eight later Fridays', 'Driver pay by length of trip and by where it ends', 'Exact matching, checked against brute force, and a GPU engine for street value'],
-  part: ['Letting drivers join and leave as pay changes, to see what keeps supply steady'],
-  open: ['A forecast of months the model has never seen. March and April 2024 are untouched for this', 'The January 2025 congestion toll and the 2025 driver pay rule as natural experiments', 'Black, XL and other tiers. The records do not label them', 'A subscription app such as Empower'],
+  part: ['Letting drivers join and leave as pay changes, to see what keeps supply steady.'],
+  open: ['A forecast of months the model has never seen. March and April 2024 are untouched for this.', 'The January 2025 congestion toll and the 2025 driver pay rule as natural experiments.', 'Black, XL and other tiers. The records do not label them.', 'A subscription app such as Empower.'],
 };
 }

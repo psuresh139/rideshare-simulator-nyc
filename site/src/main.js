@@ -6,16 +6,12 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
   const press = (on, ...ids) => ids.forEach(id => $(id).setAttribute('aria-pressed', id === on));
   const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const icon = { yes: '<circle cx="11" cy="11" r="10" fill="currentColor"/>', no: '<circle cx="11" cy="11" r="8.5" fill="none" stroke="currentColor" stroke-width="3"/>', half: '<circle cx="11" cy="11" r="8.5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M11 2.5a8.5 8.5 0 000 17z" fill="currentColor"/>' };
-
   // ---------- parts that need no data ----------
   $('cases').innerHTML = C.cases.map(([id, w]) => `<button data-id="${id}">${w}</button>`).join('');
-  $('tests').innerHTML = C.tests.map(([r, q, v, k]) => `<div><svg viewBox="0 0 22 22" aria-hidden="true">${icon[k]}</svg><b>${r}</b><strong>${q}</strong><span>${v}</span></div>`).join('');
-  for (const k of ['done', 'part', 'open']) $(k).innerHTML = C[k].map(x => `<li>${x}</li>`).join('');
   const gpu = [['One graph', .60, 1.10], ['64 graphs', 146.9, 49.2], ['Whole city', 3918, 94.4]];
   const w = v => Math.max(2, Math.log10(v / .3) / Math.log10(3918 / .3) * 100) + '%', ms = v => v < 10 ? n(v, 2) : n(v);
   const bars = `<div class="gpu" role="img" aria-label="Median time, CPU against GPU">${gpu.map(([l, c, g]) => `<div><span>${l}</span><span><i class="c" style="--w:${w(c)}"></i><i style="--w:${w(g)}"></i><span class="v"><em>${ms(c)}</em> ms CPU, <em>${ms(g)}</em> ms GPU</span></span></div>`).join('')}<span>Bars use a log scale. Hollow is CPU, solid is GPU.</span></div>`;
-  $('work').innerHTML = C.work.map(p => `<li><div class="fig"><b>${p.fig}</b><span>${p.unit}</span></div><div><h3>${p.name}</h3><p>${p.what}</p></div><div><p>${p.hard}</p>${p.bars ? bars : ''}<small><b>${p.stack}</b><br>${p.path}</small></div></li>`).join('');
+  $('work').innerHTML = C.work.map(p => `<details name="work"><summary><span class="fig"><b>${p.fig}</b><span>${p.unit}</span></span><strong>${p.name}</strong></summary><p>${p.what}</p><p>${p.hard}</p>${p.bars ? bars : ''}<small><b>${p.stack}</b><br>${p.path}</small></details>`).join('');
   // ---------- the evening ----------
   await LAB.world.init();
   const W = LAB.world, core = W.core, split = await W.get('split');
@@ -29,7 +25,7 @@
   const rim = Object.values(W.zones).filter(z => z.eligible).flatMap(z => z.rings.flat());
   const places = I => {                                // names sit just off the Hudson shore
     const pts = I.up ? [] : rim.map(p => I.at(...p));
-    $('places').innerHTML = I.up ? '' : Object.entries(NAMES).map(([name, z]) => {
+    $('places').innerHTML = I.up ? '' : Object.entries(NAMES).filter(([name]) => name !== 'Harlem' || I.w > 1150).map(([name, z]) => {
       const x = Math.max(78, I.at(...W.zones[z].center)[0]), y = Math.min(...pts.filter(p => Math.abs(p[0] - x) < 60).map(p => p[1]));
       return x > I.w - 60 ? '' : `<span style="left:${x}px;top:${Math.max(12, y - 24)}px">${name}</span>`;
     }).join('');
@@ -43,48 +39,50 @@
     g.globalAlpha = .8; city.marks(old, false, city.r * 1.25, ink.ink); g.globalAlpha = 1; city.marks(fresh, false, city.r * 2.6, ink.ink);
     if (pick) { const [x, y] = city.at(...W.riderXY(pick)); g.beginPath(); g.arc(x, y, city.r * 4.5, 0, 7); g.lineWidth = 3; g.strokeStyle = ink.red; g.stroke(); }
     const c = W.counts(v, t);
-    $('n-clock').textContent = clock(t); $('n-served').textContent = n(c.served); $('n-wait').textContent = n(c.waiting); $('n-miss').textContent = n(c.missed);
+    $('n-served').textContent = n(c.served); $('n-miss').textContent = n(c.missed);
+    if (h_t) { h_t.textContent = clock(t); h_t.setAttribute('x', Math.min(0, $('curve').clientWidth - X(t) - 21)); document.querySelectorAll('#curve .hour').forEach(e => { e.style.opacity = Math.abs(e.dataset.x - X(t)) < 58 ? 0 : 1; }); }
     const h = $('head'); if (h) h.setAttribute('transform', `translate(${X(t)} 0)`);
     $('scrub').value = t; $('scrub').setAttribute('aria-valuetext', `${clock(t)}, ${n(c.missed)} never got a car`);
   };
-  let X = () => 0, pick = null;
+  let X = () => 0, pick = null, h_t = null;
   function curve() {                                   // waiting riders as ground, missed riders as line
-    const s = $('curve'), wd = s.clientWidth, h = 112, b = h - 22, a = split.series, p = worlds.pooled?.series;
+    const s = $('curve'), wd = s.clientWidth, h = s.clientHeight, b = h - 22, a = split.series, p = worlds.pooled?.series;
+    if (!wd) return;
     X = v => (v - 3600) / 7800 * wd; const Y = v => b - v / 3300 * (b - 12);
     const path = (d, m = 1) => [...d].map((v, k) => (k ? 'L' : 'M') + X(3600 + 10 * k).toFixed(1) + ' ' + Y(v * m).toFixed(1)).join('');
     const now = rule === 'pooled' && p ? p : a, other = rule === 'pooled' ? a : p, end = d => d[d.length - 1];
     s.innerHTML = `<path d="${path(now.waiting)}L${wd} ${b}L0 ${b}Z" fill="var(--rule)"/>${other ? `<path d="${path(other.missed)}" fill="none" stroke="var(--soft)" stroke-width="1.5" stroke-dasharray="2 5"/>` : ''}
       <path d="${path(now.missed)}" fill="none" stroke="var(--ink)" stroke-width="3"/><path d="M0 ${b}H${wd}" stroke="var(--ink)"/>
-      <text class="t" x="${wd}" y="${Y(end(now.missed)) - 9}" text-anchor="end">${n(end(now.missed))} never got a car</text><text x="${X(4300)}" y="${b - 8}">Waiting</text>
-      ${[0, 1, 2, 3, 4].map(k => `<text x="${X(3600 + 1800 * k)}" y="${h - 3}" ${k ? 'text-anchor="middle"' : ''}>${clock(3600 + 1800 * k)}</text>`).join('')}
-      <g id="head"><path d="M0 0V${b}" stroke="var(--red)" stroke-width="2.5"/><circle cy="${b}" r="6" fill="var(--red)"/></g>`;
+      ${[0, 2, 4].map(k => `<text class="hour" data-x="${X(3600 + 1800 * k)}" x="${X(3600 + 1800 * k)}" y="${h - 3}" ${k ? 'text-anchor="middle"' : ''}>${clock(3600 + 1800 * k)}</text>`).join('')}
+      <g id="head"><path d="M0 4V${b}" stroke="var(--red)" stroke-width="3"/><circle cy="${b}" r="11" fill="var(--red)" stroke="var(--paper)" stroke-width="4"/><text id="h-t" class="t" y="${h - 3}" text-anchor="middle"></text></g>`;
+    h_t = $('h-t');
   }
   const say = () => $('outcome').textContent = rule === 'split'
-    ? 'Each car answers one app. By the end, 3,161 of 28,102 riders never got one.'
-    : 'Same riders, same cars, one pool from 17:00. 1,385 people gain a ride, 1,167 lose theirs, and the city ends 218 ahead.';
-  const key = () => $('key').innerHTML = (rule === 'split' ? [['blue', 'Cars on Uber'], ['red', 'Cars on Lyft']] : [['ink', 'Cars open to everyone']]).map(([c, l]) => `<li><i class="dot" style="--c:var(--${c})"></i>${l}</li>`).join('') + '<li><i class="dot no"></i>Gave up after ten minutes</li>' + (rule === 'split' ? '<li>Tap a ring to see why</li>' : '');
+    ? t >= 11400 ? `${n(W.index.split.riders - W.index.split.served)} never got a car. Now try one pool.` : '6 February 2024, 4,000 simulated cars'
+    : '1,385 gain a ride, 1,167 lose theirs. The city is 218 ahead.';
   async function setRule(k) {
     if (k === 'pooled' && !worlds.pooled) worlds.pooled = await W.get('pooled');
-    rule = k; press('rule-' + k, 'rule-split', 'rule-pooled'); key(); say(); curve(); mix = still ? 1 : 0; wake();
+    rule = k; press('rule-' + k, 'rule-split', 'rule-pooled'); say(); curve(); mix = still ? 1 : 0; wake();
   }
   $('rule-split').onclick = () => setRule('split'); $('rule-pooled').onclick = () => setRule('pooled');
-  function play(on) { if (on && t >= 11400) t = 3600; playing = on; $('play').setAttribute('aria-label', on ? 'Pause' : 'Play'); $('play-icon').setAttribute('d', on ? 'M4 3h4v14H4zM12 3h4v14h-4z' : 'M5 3l12 7-12 7z'); wake(); }
+  function play(on) { if (on && t >= 11400) t = 3600; playing = on; say(); $('play').setAttribute('aria-label', on ? 'Pause' : 'Play'); $('play-icon').setAttribute('d', on ? 'M4 3h4v14H4zM12 3h4v14h-4z' : 'M5 3l12 7-12 7z'); wake(); }
   $('play').onclick = () => play(!playing);
-  $('scrub').oninput = e => { t = +e.target.value; wake(); };
+  $('scrub').oninput = e => { t = +e.target.value; say(); wake(); };
   let queued = false;
   const wake = () => { if (!queued) { queued = true; last = 0; requestAnimationFrame(frame); } };
   function frame(now) {
     queued = false; const dt = last ? Math.min(.1, (now - last) / 1000) : 0; last = now;
     if (mix < 1) mix = Math.min(1, mix + (dt || .016) * 2.5);
-    if (playing) { t = Math.min(11400, t + dt * 60); if (t >= 11400) play(false); }
+    if (playing) { t = Math.min(11400, t + dt * 180); if (t >= 11400) { play(false); say(); } }
     city.draw();
-    if ((playing || mix < 1) && seen) { queued = true; requestAnimationFrame(frame); }
+    seen = LAB.now() === 'evening'; if ((playing || mix < 1) && seen) { queued = true; requestAnimationFrame(frame); }
   }
-  new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen) wake(); }).observe($('city'));
+  LAB.on.evening = () => { seen = true; city.fit(); curve(); wake(); };
+  $('why').onclick = () => LAB.open('d-missed');
   $('city').onclick = e => {                           // nearest ring within reach of a finger
     const b = $('city').getBoundingClientRect(), px = e.clientX - b.left, py = e.clientY - b.top, k = worlds[rule] ? rule : 'split'; let best = null, d = 24;
     for (const i of misses(k)) { if (worlds[k]._end[i] > t) break; if (!graphs[i]) continue; const [x, y] = city.at(...W.riderXY(i)), q = Math.hypot(x - px, y - py); if (q < d) { d = q; best = i; } }
-    if (best !== null) { play(false); choose(best); $('missed').scrollIntoView(); }
+    if (best !== null) { play(false); pick = best; LAB.open('d-missed'); }
   };
 
   // ---------- one missed rider: from streets to graph ----------
@@ -142,7 +140,7 @@
   }
   $('g-graph').onclick = () => view(1); $('g-street').onclick = () => view(0);
   async function choose(id) {
-    pick = id; const g = graphs[id], z = W.zones[core.riderZone[id]]?.name;
+    pick = id; if (!$('d-missed').open) return; const g = graphs[id], z = W.zones[core.riderZone[id]]?.name;
     document.querySelectorAll('#cases button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.id === id));
     const cars = k => k === 1 ? '1 car' : `${n(k)} cars`;
     $('g-title').textContent = g.first === 'h' ? `${n(g.fs)} riders could reach only ${cars(g.fn)}` : g.first === 'r' ? `${cars(g.rm)} in reach, ${g.rm === 1 ? 'and it was' : 'all'} on the other app` : 'No car could get there within eight minutes';
@@ -153,10 +151,11 @@
     const r = W.rider(p, id, 11400); $('g-after').textContent = r.status === 'missed' ? 'With one pool from 17:00, this rider still misses out.' : `With one pool from 17:00, a car arrives after ${n(r.pickupT - core.riderT[id])} seconds.`;
     if (!curve.both) { curve.both = 1; curve(); }
   }
+  LAB.on['d-missed'] = () => choose(pick ?? 10291);
   $('cases').onclick = e => { const b = e.target.closest('button'); if (b) choose(+b.dataset.id); };
 
   // ---------- figures that need the packs ----------
-  LAB.versus((await LAB.data.load('evidence')).meta); LAB.lessons.luck();
+  LAB.versus((await LAB.data.load('evidence')).meta);
   const mi = LAB.moving(W), ei = LAB.edge(W);
 
   // ---------- ten more cars ----------
@@ -166,17 +165,21 @@
   $('zone').innerHTML = Object.entries(W.zones).filter(([id]) => W.index['plus10-' + id]).sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([id, z]) => `<option value="${id}">${esc(z.name)}</option>`).join('');
   async function add(id) {
     zone = $('zone').value = String(id); const v = await W.get('plus10-' + id), i = v.info; diff = W.diff(split, v); zi.paintBase(); zi.draw();
-    $('z-now').innerHTML = [[n(i.ownTrips), 'Trips by the ten cars'], [n(i.gained), '<i class="dot" style="--c:var(--blue)"></i>Gained a ride'], [n(i.lost), '<i class="dot no"></i>Lost a ride'], [signed(i.gained - i.lost), 'Net for the city']].map(([a, b]) => `<div><dt>${b}</dt><dd>${a}</dd></div>`).join('');
+const net = i.gained - i.lost; LAB.tick($('z-net'), net, v => signed(Math.round(v))); LAB.tick($('z-up'), i.gained); LAB.tick($('z-down'), i.lost);
+    $('z-say').textContent = `In ${W.zones[id].name} they make ${i.ownTrips} trips.`;
   }
   $('zone').onchange = e => add(e.target.value);
   $('zones').onclick = e => { const b = $('zones').getBoundingClientRect(), id = W.zoneAt(...zi.back(e.clientX - b.left, e.clientY - b.top)); if (id && W.index['plus10-' + id]) add(id); };
 
+  LAB.on.map = () => { zi.fit(); if (!diff) add(zone); };
+  $('surprise').onclick = () => { const o = [...$('zone').options].filter(x => x.value !== zone); add(o[Math.floor(Math.random() * o.length)].value); };
+
   // ---------- start ----------
-  key(); say(); curve(); await choose(10291); await add('163');
-  addEventListener('resize', () => { clearTimeout(curve.w); curve.w = setTimeout(() => { curve(); build(pick); pose(morph); wake(); }, 150); });
-  const theme = () => { inks(); city.paintBase(); zi.paintBase(); zi.draw(); mi.paintBase(); mi.draw(); ei.paintBase(); ei.draw(); wake(); };
+  say(); LAB.go(true);
+  addEventListener('resize', () => { clearTimeout(curve.w); curve.w = setTimeout(() => { if ($('d-missed').open) { build(pick); pose(morph); } }, 150); });
+  const theme = () => { inks(); city.paintBase(); zi.paintBase(); zi.draw(); mi.paintBase(); mi.draw(); ei.paintBase(); ei.draw(); LAB.repaint(); wake(); };
   matchMedia('(prefers-color-scheme:dark)').addEventListener('change', theme); new MutationObserver(theme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   LAB.debug = { setRule, choose, add, view, play, set t(v) { t = v; wake(); }, city, frame: () => { const a = performance.now(); city.draw(); return performance.now() - a; } };
   if (!still) play(true); else wake();
   document.body.dataset.ready = 'true';
-})().catch(e => { console.error(e); const p = Object.assign(document.createElement('p'), { className: 'err', textContent: 'The evening could not be loaded. ' + e.message }); document.querySelector('.map').prepend(p); });
+})().catch(e => { console.error(e); const p = Object.assign(document.createElement('p'), { className: 'err', textContent: 'The evening could not be loaded. ' + e.message }); document.querySelector('.say').append(p); });

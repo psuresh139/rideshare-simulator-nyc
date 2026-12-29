@@ -17,7 +17,7 @@ LAB.Island = class {
   fit() {
     const w = this.el.clientWidth, h = this.el.clientHeight, d = Math.min(2, devicePixelRatio || 1);
     if (!w || !h) return;
-    this.w = w; this.h = h; this.d = d; this.up = h > w * .9;
+    this.w = w; this.h = h; this.d = d; this.up = h > w * (this.opt.stand ?? .9);
     this.el.width = w * d; this.el.height = h * d;
     const core = LAB.world.core;
     if (!this.box) {                                   // the 61 zones in the study set the frame
